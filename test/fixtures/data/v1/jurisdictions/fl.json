@@ -1,0 +1,195 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/fl.json",
+    "html": "https://schoolchoicecompass.com/florida/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "FL",
+  "name": "Florida",
+  "page": "https://schoolchoicecompass.com/florida/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 4,
+    "programs_with_page": 4,
+    "schools_on_list": 2764,
+    "school_profiles_indexed": 27,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Florida Tax Credit Scholarship Program",
+      "short_name": "FTC",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/florida/ftc/",
+      "amount": {
+        "text": "For 2026-27, the amount depends on the county where the student lives and the grade: from $8,238 to $12,217 for kindergarten to 3rd grade, $7,654 to $11,617 for 4th to 8th grade and $7,463 to $11,421 for 9th to 12th grade. The Florida Legislature sets these amounts in the state budget each year.",
+        "sources": [
+          "https://go.stepupforstudents.org/hubfs/Scholarship%20Info/FTC-FES-EO-PEP-Award-Amounts.pdf"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Any Florida student who can attend public school, from kindergarten to 12th grade. Household income does not matter for applying.",
+        "sources": [
+          "https://www.stepupforstudents.org/scholarships/"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "For 2026-27, returning students had to renew between February 1 and April 30, 2026. New students can apply from February 1 to November 15, 2026 and must accept or decline by December 15, 2026. Children of active-duty military, children in foster care and students bullied at a public school can apply outside these dates.",
+        "sources": [
+          "https://go.stepupforstudents.org/hubfs/HANDBOOKS/Parent%20Handbooks/Private-School-Family-Handbook.pdf"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://www.stepupforstudents.org/scholarships/",
+      "schools_on_list": 2715,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Family Empowerment Scholarship for Educational Options",
+      "short_name": "FES-EO",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/florida/fes-eo/",
+      "amount": {
+        "text": "For 2026-27, the amount depends on the county where the student lives and the grade: from $8,238 to $12,217 for kindergarten to 3rd grade, $7,654 to $11,617 for 4th to 8th grade and $7,463 to $11,421 for 9th to 12th grade. The Florida Legislature sets these amounts in the state budget each year.",
+        "sources": [
+          "https://go.stepupforstudents.org/hubfs/Scholarship%20Info/FTC-FES-EO-PEP-Award-Amounts.pdf"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Florida residents, or children of active-duty military with orders to Florida, who can enroll in kindergarten to 12th grade in a Florida public school. Students from households at or below 185% of the federal poverty level, or in foster or out-of-home care, come first.",
+        "sources": [
+          "https://www.flsenate.gov/Laws/Statutes/2026/1002.394"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://www.stepupforstudents.org/scholarships/",
+      "schools_on_list": 2730,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Personalized Education Program (PEP)",
+      "short_name": "PEP",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/florida/pep/",
+      "amount": {
+        "text": "For 2026-27, the amount depends on the county where the student lives and the grade: from $8,238 to $12,217 for kindergarten to 3rd grade, $7,654 to $11,617 for 4th to 8th grade and $7,463 to $11,421 for 9th to 12th grade. The Florida Legislature sets these amounts in the state budget each year. The money goes into an education savings account for the family to spend on approved costs.",
+        "sources": [
+          "https://go.stepupforstudents.org/hubfs/Scholarship%20Info/FTC-FES-EO-PEP-Award-Amounts.pdf"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Florida residents, or children of active-duty military with orders to Florida, who could enroll in kindergarten to 12th grade in a Florida public school but will not attend a public or private school full time. The parent applies to a scholarship-funding organization. The number of students was capped at 20,000 in 2023-24, with up to 40,000 more allowed each year.",
+        "sources": [
+          "https://www.flsenate.gov/Laws/Statutes/2026/1002.395"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://www.stepupforstudents.org/scholarships/",
+      "schools_on_list": 382,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Family Empowerment Scholarship for Students with Unique Abilities",
+      "short_name": "FES-UA",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/florida/fes-ua/",
+      "amount": {
+        "text": "The amount depends on the student's school district, grade and level of need. For students with a Level I to III matrix of services, or a diagnosis, it equals the state's funding for a student in the basic exceptional student education program, plus certain extra funding shares. For Level IV or V students, it equals the higher funding for those levels.",
+        "sources": [
+          "https://www.flsenate.gov/Laws/Statutes/2026/1002.394"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Florida residents, or children of active-duty military with orders to Florida, aged 3 or 4 or able to enroll in kindergarten to 12th grade in a Florida public school, who have a disability named in the law, such as autism spectrum disorder, cerebral palsy, Down syndrome, an intellectual disability, a speech or language impairment, a specific learning disability or a hearing or visual impairment. They need an IEP (individualized education program) or a diagnosis from a licensed physician or psychologist.",
+        "sources": [
+          "https://www.flsenate.gov/Laws/Statutes/2026/1002.394"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://www.stepupforstudents.org/scholarships/",
+      "schools_on_list": 2670,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 2764,
+    "source": {
+      "publisher": "Florida Department of Education",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://web09.fldoe.org/PrivateSchoolDirectory/DownloadSchools",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/florida/schools/",
+    "school_profiles_indexed": 27,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/fl/schools.json"
+  },
+  "scholarship_organizations": null,
+  "tuition": {
+    "schools_with_yearly_price": 13,
+    "lowest_usd": 9000,
+    "highest_usd": 45520,
+    "median_usd": 18230,
+    "median_from": 10,
+    "checked": "2026-11-26",
+    "page": null,
+    "basis": "Yearly K-12 tuition each school publishes on its own website; a school counts with its lowest yearly price."
+  },
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": "https://schoolchoicecompass.com/federal-tax-credit/florida/"
+  }
+}

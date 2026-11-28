@@ -1,0 +1,149 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ut.json",
+    "html": "https://schoolchoicecompass.com/utah/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "UT",
+  "name": "Utah",
+  "page": "https://schoolchoicecompass.com/utah/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 3,
+    "programs_with_page": 3,
+    "schools_on_list": 83,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Utah Fits All Scholarship Program",
+      "short_name": "UFA",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/utah/utah-fits-all/",
+      "amount": {
+        "text": "Utah's State Board of Education says the scholarship has provided up to $8,000 per student since 2024-25 and that amounts differ for some student groups from 2025-26. The program administrator, Odyssey, publishes the current amounts.",
+        "sources": [
+          "https://schools.utah.gov/utahfitsallscholarship"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2024-25",
+          "2025-26"
+        ]
+      },
+      "eligibility": {
+        "text": "Utah students in kindergarten to 12th grade.",
+        "sources": [
+          "https://schools.utah.gov/utahfitsallscholarship"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://schools.utah.gov/utahfitsallscholarship",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Carson Smith Scholarship Program",
+      "short_name": "CSS",
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/utah/carson-smith-scholarship/",
+      "amount": {
+        "text": "The amount depends on how much special education service time the student needs under their IEP (individualized education program) or assessment. The State Board of Education publishes a funding schedule for 2026-27.",
+        "sources": [
+          "https://schools.utah.gov/specialeducation/programs/specialneedsscholarshipgrants"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Students with disabilities who have an IEP or an eligibility assessment and attend an eligible private school. A student can be in only one of Utah's scholarships at a time.",
+        "sources": [
+          "https://schools.utah.gov/specialeducation/programs/specialneedsscholarshipgrants"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://schools.utah.gov/specialeducation/programs/specialneedsscholarshipgrants",
+      "schools_on_list": 83,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Carson Smith Opportunity Scholarship",
+      "short_name": "CSOS",
+      "type": "tax-credit ESA",
+      "type_label": "Tax-credit education savings account",
+      "kind": "esa",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/utah/carson-smith-opportunity-scholarship/",
+      "amount": {
+        "text": "The amount depends on family income. A scholarship granting organization runs the program under a contract with the State Board of Education.",
+        "sources": [
+          "https://schools.utah.gov/specialeducation/programs/specialneedsscholarshipgrants"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Students with disabilities who attend an eligible private school. A student can be in only one of Utah's scholarships at a time.",
+        "sources": [
+          "https://schools.utah.gov/specialeducation/programs/specialneedsscholarshipgrants"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://schools.utah.gov/specialeducation/programs/specialneedsscholarshipgrants",
+      "schools_on_list": 83,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 83,
+    "source": {
+      "publisher": "Utah State Board of Education",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://schools.utah.gov/specialeducation/_specialeducation/_specialneedsscholarship/_carsonsmithscholarship/CSSLegacySchoolList.pdf",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/utah/schools/",
+    "school_profiles_indexed": 0,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ut/schools.json"
+  },
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": "https://schoolchoicecompass.com/federal-tax-credit/utah/"
+  }
+}

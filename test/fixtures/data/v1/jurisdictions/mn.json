@@ -1,0 +1,72 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/mn.json",
+    "html": "https://schoolchoicecompass.com/minnesota/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "MN",
+  "name": "Minnesota",
+  "page": "https://schoolchoicecompass.com/minnesota/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 1,
+    "programs_with_page": 1,
+    "schools_on_list": null,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "K-12 Education Credit and Education Expense Subtraction",
+      "short_name": "K-12 credit / subtraction",
+      "type": "refundable tax credit",
+      "type_label": "Refundable tax credit for families",
+      "kind": "credit",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/minnesota/k-12-education-credit/",
+      "amount": {
+        "text": "Minnesota offers two tax breaks. The K-12 Education Credit pays back 75% of qualifying education costs, up to $1,500 per child for families with income up to $70,000 (a figure the state adjusts for inflation each year), and less above that; it is refundable. The education expense subtraction lowers taxable income by up to $1,625 per child in kindergarten to 6th grade and $2,500 per child in grades 7 to 12.",
+        "sources": [
+          "https://www.revisor.mn.gov/statutes/cite/290.0674"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Private school tuition counts only for the subtraction, which has no income limit. The credit covers costs such as tutoring and classes outside the regular school day, has an income limit, and married parents must file a joint return to claim it.",
+        "sources": [
+          "https://www.revisor.mn.gov/statutes/cite/290.0132"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://www.revenue.state.mn.us/sites/default/files/2025-12/m1ed-25.pdf",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": null,
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": false,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

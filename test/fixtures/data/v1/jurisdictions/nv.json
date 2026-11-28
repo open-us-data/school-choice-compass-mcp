@@ -1,0 +1,141 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/nv.json",
+    "html": "https://schoolchoicecompass.com/nevada/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "NV",
+  "name": "Nevada",
+  "page": "https://schoolchoicecompass.com/nevada/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 1,
+    "programs_with_page": 1,
+    "schools_on_list": 99,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 5
+  },
+  "programs": [
+    {
+      "name": "Nevada Educational Choice Scholarship Program (Opportunity Scholarship)",
+      "short_name": "Opportunity Scholarship",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/nevada/opportunity-scholarship/",
+      "amount": {
+        "text": "For 2026-27, a student can get up to $10,367, adjusted each year for inflation. The money goes toward tuition, fees and transportation at participating licensed private schools.",
+        "sources": [
+          "https://doe.nv.gov/offices/office-of-student-and-school-supports/private-schools/nevada-educational-choice-scholarship-program-opportunity-scholarship"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Students in households earning at or below 300% of the federal poverty guidelines can get a state scholarship. From January 1, 2027, a second track funded by the federal tax credit covers K-12 students in households at or below 300% of the area median income.",
+        "sources": [
+          "https://doe.nv.gov/offices/office-of-student-and-school-supports/private-schools/nevada-educational-choice-scholarship-program-opportunity-scholarship"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "Families apply directly to a scholarship granting organization; the state education department does not take scholarship applications.",
+        "sources": [
+          "https://doe.nv.gov/offices/office-of-student-and-school-supports/private-schools/nevada-educational-choice-scholarship-program-opportunity-scholarship"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://doe.nv.gov/offices/office-of-student-and-school-supports/private-schools/nevada-educational-choice-scholarship-program-opportunity-scholarship",
+      "schools_on_list": 99,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 99,
+    "source": {
+      "publisher": "Nevada Department of Education",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/approved_registered_schools_b0d157f3b2.pdf",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/nevada/schools/",
+    "school_profiles_indexed": 0,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/nv/schools.json"
+  },
+  "scholarship_organizations": {
+    "source": {
+      "publisher": "Nevada Department of Education",
+      "school_year": null,
+      "retrieved": "2026-11-26",
+      "original": "https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/Registered_Scholarship_Organizations_af21ccf71e.pdf",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/nevada/#scholarship-organizations",
+    "organizations": [
+      {
+        "name": "AAA Scholarship Foundation - NV, LLC",
+        "city": "Henderson",
+        "state": "NV",
+        "phone": null,
+        "website": "https://www.aaascholarships.org"
+      },
+      {
+        "name": "Education Fund of Northern Nevada",
+        "city": "Reno",
+        "state": "NV",
+        "phone": null,
+        "website": "https://www.efnn.org"
+      },
+      {
+        "name": "Injured Police Officers Fund",
+        "city": "Las Vegas",
+        "state": "NV",
+        "phone": null,
+        "website": "https://www.ipof.vegas"
+      },
+      {
+        "name": "Silver State Scholarships",
+        "city": "Las Vegas",
+        "state": "NV",
+        "phone": null,
+        "website": "https://www.silverstatescholarships.org"
+      },
+      {
+        "name": "Student Choice Fund of Nevada",
+        "city": "Las Vegas",
+        "state": "NV",
+        "phone": null,
+        "website": "https://www.studentchoicefundofnevada.org"
+      }
+    ]
+  },
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": "https://schoolchoicecompass.com/federal-tax-credit/nevada/"
+  }
+}

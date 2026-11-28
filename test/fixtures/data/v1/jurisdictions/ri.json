@@ -1,0 +1,79 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ri.json",
+    "html": "https://schoolchoicecompass.com/rhode-island/",
+    "updated": "2026-11-26",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "RI",
+  "name": "Rhode Island",
+  "page": "https://schoolchoicecompass.com/rhode-island/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 1,
+    "programs_with_page": 1,
+    "schools_on_list": null,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Tax Credits for Contributions to Scholarship Organizations",
+      "short_name": null,
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/rhode-island/scholarship-tax-credit/",
+      "amount": {
+        "text": "Each scholarship organization sets its own tuition grants for nonpublic schools in Rhode Island. Organizations must spend at least 90% of their yearly revenue on scholarships.",
+        "sources": [
+          "https://webserver.rilegislature.gov/Statutes/TITLE44/44-62/44-62-2.htm"
+        ],
+        "checked": "2026-11-26",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "School-age students at a qualified Rhode Island nonpublic school whose household income is no more than 250% of the federal poverty guidelines.",
+        "sources": [
+          "https://webserver.rilegislature.gov/Statutes/TITLE44/44-62/44-62-2.htm"
+        ],
+        "checked": "2026-11-26"
+      },
+      "application_window": {
+        "text": "Families apply to a scholarship organization. Organizations file their yearly application with the state by December 31.",
+        "sources": [
+          "https://tax.ri.gov/tax-sections/credits/scholarship-credit"
+        ],
+        "checked": "2026-11-26",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://tax.ri.gov/tax-sections/credits/scholarship-credit",
+      "schools_on_list": null,
+      "checked": "2026-11-26"
+    }
+  ],
+  "school_list": null,
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": false,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

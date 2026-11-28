@@ -1,0 +1,90 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/sd.json",
+    "html": "https://schoolchoicecompass.com/south-dakota/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "SD",
+  "name": "South Dakota",
+  "page": "https://schoolchoicecompass.com/south-dakota/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 1,
+    "programs_with_page": 1,
+    "schools_on_list": null,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 1
+  },
+  "programs": [
+    {
+      "name": "Partners in Education Tax Credit Program",
+      "short_name": "PIETCP",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/south-dakota/partners-in-education-tax-credit/",
+      "amount": {
+        "text": "Each scholarship granting organization decides how many scholarships it gives and how large they are, depending on the donations it receives.",
+        "sources": [
+          "https://dlr.sd.gov/insurance/tax_credit_program.aspx"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Students must meet the organization's household income limit, live in South Dakota and be admitted to a qualifying nonpublic school: a school in South Dakota accredited by the Department of Education, including tribally controlled schools on a reservation. A student stays eligible for three years or through high school, with exceptions.",
+        "sources": [
+          "https://dlr.sd.gov/insurance/tax_credit_program.aspx"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://dlr.sd.gov/insurance/tax_credit_program.aspx",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": null,
+  "scholarship_organizations": {
+    "source": {
+      "publisher": "South Dakota Division of Insurance",
+      "school_year": null,
+      "retrieved": "2026-11-26",
+      "original": "https://dlr.sd.gov/insurance/tax_credit_program/documents/sgo_participation_list.pdf",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/south-dakota/#scholarship-organizations",
+    "organizations": [
+      {
+        "name": "South Dakota Partners in Education",
+        "city": "Sioux Falls",
+        "state": "",
+        "phone": "605-679-0112",
+        "website": "https://sdpartnersinedu.org"
+      }
+    ]
+  },
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": "https://schoolchoicecompass.com/federal-tax-credit/south-dakota/"
+  }
+}

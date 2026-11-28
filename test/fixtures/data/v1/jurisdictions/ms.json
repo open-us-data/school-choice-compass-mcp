@@ -1,0 +1,123 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ms.json",
+    "html": "https://schoolchoicecompass.com/mississippi/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "MS",
+  "name": "Mississippi",
+  "page": "https://schoolchoicecompass.com/mississippi/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 3,
+    "programs_with_page": 2,
+    "schools_on_list": null,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Equal Opportunity for Students with Special Needs Program (Education Scholarship Account)",
+      "short_name": "ESA",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": false,
+      "page": null,
+      "amount": null,
+      "eligibility": {
+        "text": "MS resident with active IEP within past 3 years; waitlist if funds short",
+        "sources": [
+          "https://www.law.cornell.edu/regulations/mississippi/7-Miss-Code-R-SS-3-74-21"
+        ],
+        "checked": "2026-11-11"
+      },
+      "application_window": null,
+      "official_site": "https://www.mdek12.org/OSE/ESA",
+      "schools_on_list": null,
+      "checked": "2026-11-11"
+    },
+    {
+      "name": "Dyslexia Therapy Scholarship for Students with Dyslexia Program",
+      "short_name": null,
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/mississippi/dyslexia-therapy-scholarship/",
+      "amount": {
+        "text": "The highest scholarship equals the base per-student cost in the state's school funding formula; for the 2024 fiscal year that was $6,062.50. It pays tuition only, at state-approved schools.",
+        "sources": [
+          "https://peer.ms.gov/sites/default/files/peer_publications/RPT_710.pdf"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Children diagnosed with dyslexia who attend an approved nonpublic school. There is no limit on the number of scholarships.",
+        "sources": [
+          "https://peer.ms.gov/sites/default/files/peer_publications/RPT_710.pdf"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": null,
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Nate Rogers Scholarship for Students with Disabilities Program",
+      "short_name": null,
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/mississippi/nate-rogers-scholarship/",
+      "amount": {
+        "text": "The highest scholarship equals the base per-student cost in the state's school funding formula; for the 2024 fiscal year that was $6,062.50. It pays tuition only, at state-approved schools.",
+        "sources": [
+          "https://peer.ms.gov/sites/default/files/peer_publications/RPT_710.pdf"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Students in kindergarten through 6th grade with a speech-language impairment who were enrolled in a public school the year before. There is no limit on the number of scholarships.",
+        "sources": [
+          "https://peer.ms.gov/sites/default/files/peer_publications/RPT_710.pdf"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": null,
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": null,
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/id.json",
+    "html": "https://schoolchoicecompass.com/idaho/",
+    "updated": "2026-11-26",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "ID",
+  "name": "Idaho",
+  "page": "https://schoolchoicecompass.com/idaho/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 1,
+    "programs_with_page": 1,
+    "schools_on_list": null,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Idaho Parental Choice Tax Credit",
+      "short_name": "PCTC",
+      "type": "refundable tax credit",
+      "type_label": "Refundable tax credit for families",
+      "kind": "credit",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/idaho/parental-choice-tax-credit/",
+      "amount": {
+        "text": "This is a refundable Idaho tax credit of up to $5,000 per student for qualified education costs. For a student with disabilities who needs extra support staff, the limit is $7,500, up to age 21.",
+        "sources": [
+          "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch30/sect63-3029n/"
+        ],
+        "checked": "2026-11-26",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Parents who file a full-year Idaho resident tax return can claim it for a dependent aged 5 to 18 who lives in Idaho (up to 21 for some students with disabilities). Qualified costs include private school tuition, microschools, tutoring, tests, textbooks, curricula and transportation. If requests exceed the money available, earlier recipients come first, then families with income at or below 300% of the federal poverty level.",
+        "sources": [
+          "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch30/sect63-3029n/"
+        ],
+        "checked": "2026-11-26"
+      },
+      "application_window": null,
+      "official_site": "https://tax.idaho.gov/pressrelease/parental-choice-tax-credit-application-period-now-closed/",
+      "schools_on_list": null,
+      "checked": "2026-11-26"
+    }
+  ],
+  "school_list": null,
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

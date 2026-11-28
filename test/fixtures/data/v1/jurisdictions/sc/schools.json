@@ -1,0 +1,1300 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/sc/schools.json",
+    "html": "https://schoolchoicecompass.com/south-carolina/schools/",
+    "updated": "2026-11-11",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "SC",
+  "name": "South Carolina",
+  "schools_on_list": 115,
+  "count": 115,
+  "scope": "Schools of the official list that have an indexed profile page. The list page names every school on the list.",
+  "source": {
+    "publisher": "South Carolina Education Oversight Committee",
+    "school_year": null,
+    "retrieved": "2026-11-11",
+    "original": "https://www.eoc.sc.gov/sites/eoc/files/Documents/Act%20247%20List%20of%20Qualifying%20Schools%2C%202026-27%20as%20of%20July%2022%2C%202026.pdf",
+    "archive_copy": true
+  },
+  "note": "Being on the list means the state accepted the school for a program; it says nothing about quality. Tuition is what the school published on its own website on the date shown; confirm with the school.",
+  "schools": [
+    {
+      "name": "St. Mary Help of Christians Catholic School",
+      "city": "Aiken",
+      "zip": "29801",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-mary-help-of-christians-catholic-school-aiken/",
+      "tuition": []
+    },
+    {
+      "name": "Anderson Christian School",
+      "city": "Anderson",
+      "zip": "29621",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/anderson-christian-school-anderson/",
+      "tuition": []
+    },
+    {
+      "name": "Montessori School of Anderson",
+      "city": "Anderson",
+      "zip": "29621",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/montessori-school-of-anderson-anderson/",
+      "tuition": []
+    },
+    {
+      "name": "St. Joseph Catholic School-Anderson",
+      "city": "Anderson",
+      "zip": "29621",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-joseph-catholic-school-anderson-anderson/",
+      "tuition": []
+    },
+    {
+      "name": "Trinity Christian Educational School",
+      "city": "Anderson",
+      "zip": "29654",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/trinity-christian-educational-school-anderson/",
+      "tuition": []
+    },
+    {
+      "name": "Beaufort Academy, Inc.",
+      "city": "Beaufort",
+      "zip": "29907",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/beaufort-academy-inc-beaufort/",
+      "tuition": []
+    },
+    {
+      "name": "St. Peter's Catholic School-Beaufort",
+      "city": "Beaufort",
+      "zip": "29907",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-peters-catholic-school-beaufort-beaufort/",
+      "tuition": []
+    },
+    {
+      "name": "Cross Schools, Inc.",
+      "city": "Bluffton",
+      "zip": "29910",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/cross-schools-inc-bluffton/",
+      "tuition": []
+    },
+    {
+      "name": "St. Gregory the Great Catholic School",
+      "city": "Bluffton",
+      "zip": "29909",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-gregory-the-great-catholic-school-bluffton/",
+      "tuition": []
+    },
+    {
+      "name": "Camden Military Academy",
+      "city": "Camden",
+      "zip": "29020",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/camden-military-academy-camden/",
+      "tuition": []
+    },
+    {
+      "name": "Addlestone Hebrew Academy",
+      "city": "Charleston",
+      "zip": "29407",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/addlestone-hebrew-academy-charleston/",
+      "tuition": []
+    },
+    {
+      "name": "Ashley Hall",
+      "city": "Charleston",
+      "zip": "29403",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/ashley-hall-charleston/",
+      "tuition": []
+    },
+    {
+      "name": "Bishop England High School",
+      "city": "Charleston",
+      "zip": "29492",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/bishop-england-high-school-charleston/",
+      "tuition": []
+    },
+    {
+      "name": "Blessed Sacrament School",
+      "city": "Charleston",
+      "zip": "29407",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/blessed-sacrament-school-charleston/",
+      "tuition": []
+    },
+    {
+      "name": "Charleston Day School",
+      "city": "Charleston",
+      "zip": "29401",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/charleston-day-school-charleston/",
+      "tuition": []
+    },
+    {
+      "name": "James Island Christian School",
+      "city": "Charleston",
+      "zip": "29412",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/james-island-christian-school-charleston/",
+      "tuition": []
+    },
+    {
+      "name": "Mason Preparatory School",
+      "city": "Charleston",
+      "zip": "29401",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/mason-preparatory-school-charleston/",
+      "tuition": []
+    },
+    {
+      "name": "Nativity Catholic School",
+      "city": "Charleston",
+      "zip": "29412",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/nativity-catholic-school-charleston/",
+      "tuition": []
+    },
+    {
+      "name": "Porter-Gaud School",
+      "city": "Charleston",
+      "zip": "29407",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/porter-gaud-school-charleston/",
+      "tuition": []
+    },
+    {
+      "name": "The Charleston Catholic School",
+      "city": "Charleston",
+      "zip": "29403",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/the-charleston-catholic-school-charleston/",
+      "tuition": []
+    },
+    {
+      "name": "The Cooper School",
+      "city": "Charleston",
+      "zip": "29407",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/the-cooper-school-charleston/",
+      "tuition": []
+    },
+    {
+      "name": "Hawthorne Christian Academy",
+      "city": "Chester",
+      "zip": "29706",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/hawthorne-christian-academy-chester/",
+      "tuition": []
+    },
+    {
+      "name": "Ben Lippen School",
+      "city": "Columbia",
+      "zip": "29203",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/ben-lippen-school-columbia/",
+      "tuition": []
+    },
+    {
+      "name": "Cardinal Newman School",
+      "city": "Columbia",
+      "zip": "29223",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/cardinal-newman-school-columbia/",
+      "tuition": []
+    },
+    {
+      "name": "Cutler Jewish Day School",
+      "city": "Columbia",
+      "zip": "29206",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/cutler-jewish-day-school-columbia/",
+      "tuition": []
+    },
+    {
+      "name": "Grace Community Academy of Columbia",
+      "city": "Columbia",
+      "zip": "29203",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/grace-community-academy-of-columbia-columbia/",
+      "tuition": []
+    },
+    {
+      "name": "Hammond School",
+      "city": "Columbia",
+      "zip": "29209",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/hammond-school-columbia/",
+      "tuition": []
+    },
+    {
+      "name": "Heathwood Hall Episcopal School",
+      "city": "Columbia",
+      "zip": "29201",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/heathwood-hall-episcopal-school-columbia/",
+      "tuition": []
+    },
+    {
+      "name": "Hope Christian Academy",
+      "city": "Columbia",
+      "zip": "29206",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/hope-christian-academy-columbia/",
+      "tuition": []
+    },
+    {
+      "name": "Sandhills School",
+      "city": "Columbia",
+      "zip": "29209",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/sandhills-school-columbia/",
+      "tuition": []
+    },
+    {
+      "name": "St. John Neumann Catholic School",
+      "city": "Columbia",
+      "zip": "29223",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-john-neumann-catholic-school-columbia/",
+      "tuition": []
+    },
+    {
+      "name": "St. Joseph Catholic School-Columbia",
+      "city": "Columbia",
+      "zip": "29205",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-joseph-catholic-school-columbia-columbia/",
+      "tuition": []
+    },
+    {
+      "name": "St. Martin de Porres Catholic School",
+      "city": "Columbia",
+      "zip": "29204",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-martin-de-porres-catholic-school-columbia/",
+      "tuition": []
+    },
+    {
+      "name": "St. Peter's Catholic School-Columbia",
+      "city": "Columbia",
+      "zip": "29201",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-peters-catholic-school-columbia-columbia/",
+      "tuition": []
+    },
+    {
+      "name": "The Timmerman School",
+      "city": "Columbia",
+      "zip": "29206",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/the-timmerman-school-columbia/",
+      "tuition": []
+    },
+    {
+      "name": "Patrick Henry Academy",
+      "city": "Estill",
+      "zip": "29918",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/patrick-henry-academy-estill/",
+      "tuition": []
+    },
+    {
+      "name": "All Saints' Episcopal Day School",
+      "city": "Florence",
+      "zip": "29501",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/all-saints-episcopal-day-school-florence/",
+      "tuition": []
+    },
+    {
+      "name": "Montessori School of Florence",
+      "city": "Florence",
+      "zip": "29501",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/montessori-school-of-florence-florence/",
+      "tuition": []
+    },
+    {
+      "name": "St. Anthony Catholic School-Florence",
+      "city": "Florence",
+      "zip": "29501",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-anthony-catholic-school-florence-florence/",
+      "tuition": []
+    },
+    {
+      "name": "The King's Academy",
+      "city": "Florence",
+      "zip": "29501",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/the-kings-academy-florence/",
+      "tuition": []
+    },
+    {
+      "name": "Palmetto Christian Academy of Gaffney",
+      "city": "Gaffney",
+      "zip": "29340",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/palmetto-christian-academy-of-gaffney-gaffney/",
+      "tuition": []
+    },
+    {
+      "name": "Dorchester Academy",
+      "city": "George",
+      "zip": "29477",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/dorchester-academy-george/",
+      "tuition": []
+    },
+    {
+      "name": "BEST Skills Academy",
+      "city": "Greenville",
+      "zip": "29605",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/best-skills-academy-greenville/",
+      "tuition": []
+    },
+    {
+      "name": "Bob Jones Academy",
+      "city": "Greenville",
+      "zip": "29614",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/bob-jones-academy-greenville/",
+      "tuition": []
+    },
+    {
+      "name": "Camperdown Academy",
+      "city": "Greenville",
+      "zip": "29607",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/camperdown-academy-greenville/",
+      "tuition": []
+    },
+    {
+      "name": "Christ Church Episcopal School",
+      "city": "Greenville",
+      "zip": "29607",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/christ-church-episcopal-school-greenville/",
+      "tuition": []
+    },
+    {
+      "name": "First Presbyterian Academy, Inc.",
+      "city": "Greenville",
+      "zip": "29615",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/first-presbyterian-academy-inc-greenville/",
+      "tuition": []
+    },
+    {
+      "name": "Hampton Park Christian School",
+      "city": "Greenville",
+      "zip": "29609",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/hampton-park-christian-school-greenville/",
+      "tuition": []
+    },
+    {
+      "name": "HOPE Academy",
+      "city": "Greenville",
+      "zip": "29607",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/hope-academy-greenville/",
+      "tuition": []
+    },
+    {
+      "name": "King's Classical School",
+      "city": "Greenville",
+      "zip": "29605",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/kings-classical-school-greenville/",
+      "tuition": []
+    },
+    {
+      "name": "Mitchell Road Christian Academy",
+      "city": "Greenville",
+      "zip": "29615",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/mitchell-road-christian-academy-greenville/",
+      "tuition": []
+    },
+    {
+      "name": "Our Lady of the Rosary Catholic School",
+      "city": "Greenville",
+      "zip": "29605",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/our-lady-of-the-rosary-catholic-school-greenville/",
+      "tuition": []
+    },
+    {
+      "name": "St. Anthony of Padua Catholic School",
+      "city": "Greenville",
+      "zip": "29611",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-anthony-of-padua-catholic-school-greenville/",
+      "tuition": []
+    },
+    {
+      "name": "St. Joseph's Catholic School-Greenville",
+      "city": "Greenville",
+      "zip": "29607",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-josephs-catholic-school-greenville-greenville/",
+      "tuition": []
+    },
+    {
+      "name": "The Chandler School",
+      "city": "Greenville",
+      "zip": "29605",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/the-chandler-school-greenville/",
+      "tuition": []
+    },
+    {
+      "name": "TrailheadCommunity Farm School",
+      "city": "Greenville",
+      "zip": "29617",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/trailheadcommunity-farm-school-greenville/",
+      "tuition": []
+    },
+    {
+      "name": "Selah Grey Academy",
+      "city": "Greer",
+      "zip": "29651",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/selah-grey-academy-greer/",
+      "tuition": []
+    },
+    {
+      "name": "Divine Redeemer Catholic School",
+      "city": "Hanahan",
+      "zip": "29406",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/divine-redeemer-catholic-school-hanahan/",
+      "tuition": []
+    },
+    {
+      "name": "Hilton Head Christian Academy",
+      "city": "Hilton Head Island",
+      "zip": "29926",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/hilton-head-christian-academy-hilton-head-island/",
+      "tuition": []
+    },
+    {
+      "name": "Hilton Head Preparatory School",
+      "city": "Hilton Head Island",
+      "zip": "29928",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/hilton-head-preparatory-school-hilton-head-island/",
+      "tuition": []
+    },
+    {
+      "name": "St. Francis by the Sea Catholic School",
+      "city": "Hilton Head Island",
+      "zip": "29926",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-francis-by-the-sea-catholic-school-hilton-head-island/",
+      "tuition": []
+    },
+    {
+      "name": "Mead Hall Episcopal School",
+      "city": "Iken",
+      "zip": "29801",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/mead-hall-episcopal-school-iken/",
+      "tuition": []
+    },
+    {
+      "name": "Charleston Collegiate School",
+      "city": "John's Island",
+      "zip": "29455",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/charleston-collegiate-school-johns-island/",
+      "tuition": []
+    },
+    {
+      "name": "Carolina Christian Academy",
+      "city": "Lancaster",
+      "zip": "29720",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/carolina-christian-academy-lancaster/",
+      "tuition": []
+    },
+    {
+      "name": "Northside Christian Academy",
+      "city": "Lexington",
+      "zip": "29072",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/northside-christian-academy-lexington/",
+      "tuition": []
+    },
+    {
+      "name": "Valorous Academy",
+      "city": "Little River",
+      "zip": "29566",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/valorous-academy-little-river/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Trinity Catholic School",
+      "city": "Longs",
+      "zip": "29568",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/holy-trinity-catholic-school-longs/",
+      "tuition": []
+    },
+    {
+      "name": "North Myrtle Beach Christian School",
+      "city": "Longs",
+      "zip": "29568",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/north-myrtle-beach-christian-school-longs/",
+      "tuition": []
+    },
+    {
+      "name": "Amen Always Community Academy",
+      "city": "Lugoff",
+      "zip": "29078",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/amen-always-community-academy-lugoff/",
+      "tuition": []
+    },
+    {
+      "name": "St. John's Christian Academy",
+      "city": "Moncks Corner",
+      "zip": "29461",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-johns-christian-academy-moncks-corner/",
+      "tuition": []
+    },
+    {
+      "name": "Christ Our King-Stella Maris Catholic School",
+      "city": "Mt. Pleasant",
+      "zip": "29464",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/christ-our-king-stella-maris-catholic-school-mt-pleasant/",
+      "tuition": []
+    },
+    {
+      "name": "Coastal Christian Preparatory School",
+      "city": "Mt. Pleasant",
+      "zip": "29464",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/coastal-christian-preparatory-school-mt-pleasant/",
+      "tuition": []
+    },
+    {
+      "name": "Crown Leadership Academy",
+      "city": "Mt. Pleasant",
+      "zip": "29464",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/crown-leadership-academy-mt-pleasant/",
+      "tuition": []
+    },
+    {
+      "name": "Palmetto Christian Academy-Mt. Pleasant",
+      "city": "Mt. Pleasant",
+      "zip": "29464",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/palmetto-christian-academy-mt-pleasant-mt-pleasant/",
+      "tuition": []
+    },
+    {
+      "name": "Trident Academy",
+      "city": "Mt. Pleasant",
+      "zip": "29464",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/trident-academy-mt-pleasant/",
+      "tuition": []
+    },
+    {
+      "name": "Pee Dee Academy",
+      "city": "Mullins",
+      "zip": "29574",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/pee-dee-academy-mullins/",
+      "tuition": []
+    },
+    {
+      "name": "St. Michael Catholic School",
+      "city": "Murrells Inlet",
+      "zip": "29576",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-michael-catholic-school-murrells-inlet/",
+      "tuition": []
+    },
+    {
+      "name": "Calvary Christian School-Myrtle Beach",
+      "city": "Myrtle Beach",
+      "zip": "29588",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/calvary-christian-school-myrtle-beach-myrtle-beach/",
+      "tuition": []
+    },
+    {
+      "name": "Christian Academy of Myrtle Beach",
+      "city": "Myrtle Beach",
+      "zip": "29579",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/christian-academy-of-myrtle-beach-myrtle-beach/",
+      "tuition": []
+    },
+    {
+      "name": "St. Andrew Catholic School",
+      "city": "Myrtle Beach",
+      "zip": "29577",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-andrew-catholic-school-myrtle-beach/",
+      "tuition": []
+    },
+    {
+      "name": "St. Elizabeth Ann Seton Catholic High School",
+      "city": "Myrtle Beach",
+      "zip": "29579",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-elizabeth-ann-seton-catholic-high-school-myrtle-beach/",
+      "tuition": []
+    },
+    {
+      "name": "Our Lady of Peace Catholic School",
+      "city": "N Augusta",
+      "zip": "29841",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/our-lady-of-peace-catholic-school-n-augusta/",
+      "tuition": []
+    },
+    {
+      "name": "St. John Catholic School-Charleston",
+      "city": "N. Charleston",
+      "zip": "29405",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-john-catholic-school-charleston-n-charleston/",
+      "tuition": []
+    },
+    {
+      "name": "Orangeburg Preparatory Schools, Inc.",
+      "city": "Orangeburg",
+      "zip": "29118",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/orangeburg-preparatory-schools-inc-orangeburg/",
+      "tuition": []
+    },
+    {
+      "name": "All Saints Classical Christian School",
+      "city": "Pawleys Island",
+      "zip": "29585",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/all-saints-classical-christian-school-pawleys-island/",
+      "tuition": []
+    },
+    {
+      "name": "Lowcountry Preparatory School",
+      "city": "Pawleys Island",
+      "zip": "29585",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/lowcountry-preparatory-school-pawleys-island/",
+      "tuition": []
+    },
+    {
+      "name": "The Complete Student",
+      "city": "Port Royal",
+      "zip": "29935",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/the-complete-student-port-royal/",
+      "tuition": []
+    },
+    {
+      "name": "Thomas Sumter Academy",
+      "city": "Rembert",
+      "zip": "29128",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/thomas-sumter-academy-rembert/",
+      "tuition": []
+    },
+    {
+      "name": "John Paul II Catholic School",
+      "city": "Ridgeland",
+      "zip": "29936",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/john-paul-ii-catholic-school-ridgeland/",
+      "tuition": []
+    },
+    {
+      "name": "Step of Faith Christian Academy",
+      "city": "Ridgeland",
+      "zip": "29936",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/step-of-faith-christian-academy-ridgeland/",
+      "tuition": []
+    },
+    {
+      "name": "Thomas Heyward Academy",
+      "city": "Ridgeland",
+      "zip": "29936",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/thomas-heyward-academy-ridgeland/",
+      "tuition": []
+    },
+    {
+      "name": "Providence Classical School of Rock Hill",
+      "city": "Rock Hill",
+      "zip": "29730",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/providence-classical-school-of-rock-hill-rock-hill/",
+      "tuition": []
+    },
+    {
+      "name": "St. Anne Catholic School-Rock Hill",
+      "city": "Rock Hill",
+      "zip": "29730",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-anne-catholic-school-rock-hill-rock-hill/",
+      "tuition": []
+    },
+    {
+      "name": "Westminster Catawba Christian School",
+      "city": "Rock Hill",
+      "zip": "29732",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/westminster-catawba-christian-school-rock-hill/",
+      "tuition": []
+    },
+    {
+      "name": "Oconee Christian Academy",
+      "city": "Seneca",
+      "zip": "29672",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/oconee-christian-academy-seneca/",
+      "tuition": []
+    },
+    {
+      "name": "Five Oaks Academy",
+      "city": "Simpsonville",
+      "zip": "29681",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/five-oaks-academy-simpsonville/",
+      "tuition": []
+    },
+    {
+      "name": "Greenville Classical Academy",
+      "city": "Simpsonville",
+      "zip": "29681",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/greenville-classical-academy-simpsonville/",
+      "tuition": []
+    },
+    {
+      "name": "Southside Christian School",
+      "city": "Simpsonville",
+      "zip": "29681",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/southside-christian-school-simpsonville/",
+      "tuition": []
+    },
+    {
+      "name": "Oakbrook Preparatory School",
+      "city": "Spartanburg",
+      "zip": "29301",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/oakbrook-preparatory-school-spartanburg/",
+      "tuition": []
+    },
+    {
+      "name": "Spartanburg Christian Academy",
+      "city": "Spartanburg",
+      "zip": "29316",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/spartanburg-christian-academy-spartanburg/",
+      "tuition": []
+    },
+    {
+      "name": "Spartanburg Day School",
+      "city": "Spartanburg",
+      "zip": "29307",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/spartanburg-day-school-spartanburg/",
+      "tuition": []
+    },
+    {
+      "name": "St. Paul the Apostle Catholic School",
+      "city": "Spartanburg",
+      "zip": "29302",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/st-paul-the-apostle-catholic-school-spartanburg/",
+      "tuition": []
+    },
+    {
+      "name": "Westgate Christian School",
+      "city": "Spartanburg",
+      "zip": "29301",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/westgate-christian-school-spartanburg/",
+      "tuition": []
+    },
+    {
+      "name": "Calhoun Academy",
+      "city": "St. Matthews",
+      "zip": "29135",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/calhoun-academy-st-matthews/",
+      "tuition": []
+    },
+    {
+      "name": "Clarendon Hall School",
+      "city": "Summerton",
+      "zip": "29148",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/clarendon-hall-school-summerton/",
+      "tuition": []
+    },
+    {
+      "name": "Harvest Community School",
+      "city": "Summerton",
+      "zip": "29148",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/harvest-community-school-summerton/",
+      "tuition": []
+    },
+    {
+      "name": "Summerville Catholic School",
+      "city": "Summerville",
+      "zip": "29485",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/summerville-catholic-school-summerville/",
+      "tuition": []
+    },
+    {
+      "name": "Sumter Christian School",
+      "city": "Sumter",
+      "zip": "29150",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/sumter-christian-school-sumter/",
+      "tuition": []
+    },
+    {
+      "name": "Temple Christian High School",
+      "city": "Sumter",
+      "zip": "29150",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/temple-christian-high-school-sumter/",
+      "tuition": []
+    },
+    {
+      "name": "Hidden Treasure Christian School",
+      "city": "Taylors",
+      "zip": "29687",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/hidden-treasure-christian-school-taylors/",
+      "tuition": []
+    },
+    {
+      "name": "Prince of Peace Catholic School",
+      "city": "Taylors",
+      "zip": "29687",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/prince-of-peace-catholic-school-taylors/",
+      "tuition": []
+    },
+    {
+      "name": "Colleton Preparatory Academy",
+      "city": "Walterboro",
+      "zip": "29488",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/colleton-preparatory-academy-walterboro/",
+      "tuition": []
+    },
+    {
+      "name": "Glenforest School",
+      "city": "West Columbia",
+      "zip": "29169",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/glenforest-school-west-columbia/",
+      "tuition": []
+    },
+    {
+      "name": "Grace ChristianSchool",
+      "city": "West Columbia",
+      "zip": "29169",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/grace-christianschool-west-columbia/",
+      "tuition": []
+    },
+    {
+      "name": "Cherokee Creek Boys School, Inc.",
+      "city": "Westminster",
+      "zip": "29693",
+      "grades": null,
+      "programs": [
+        "Educational Credit for Exceptional Needs Children"
+      ],
+      "profile": "https://schoolchoicecompass.com/south-carolina/schools/cherokee-creek-boys-school-inc-westminster/",
+      "tuition": []
+    }
+  ]
+}

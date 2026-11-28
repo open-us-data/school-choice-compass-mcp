@@ -1,0 +1,50 @@
+{
+  "name": "school-choice-compass-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for School Choice Compass open data: U.S. private school choice programs by state (ESAs, vouchers, tax-credit scholarships, tax credits), participating private schools and the federal scholarship tax credit.",
+  "mcpName": "io.github.open-us-data/school-choice-compass-mcp",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "school-choice-compass-mcp": "bin/school-choice-compass-mcp.js"
+  },
+  "main": "src/server.js",
+  "exports": {
+    ".": "./src/server.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/school-choice-compass-mcp.js",
+    "start:http": "node bin/school-choice-compass-mcp.js --http",
+    "test": "node --test test/*.test.js",
+    "test:live": "SCC_LIVE=1 node --test test/live.test.js",
+    "record-fixtures": "node scripts/record-fixtures.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "school-choice",
+    "education-savings-account",
+    "school-voucher",
+    "tax-credit-scholarship",
+    "private-school",
+    "open-data"
+  ],
+  "homepage": "https://schoolchoicecompass.com/open-data/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-us-data/school-choice-compass-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/mt.json",
+    "html": "https://schoolchoicecompass.com/montana/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "MT",
+  "name": "Montana",
+  "page": "https://schoolchoicecompass.com/montana/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 2,
+    "programs_with_page": 2,
+    "schools_on_list": null,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Special Needs Equal Opportunity Education Savings Account Program",
+      "short_name": "Montana special needs ESA",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/montana/special-needs-esa/",
+      "amount": {
+        "text": "The amount is set by the state school funding formula (ANB, average number belonging) and varies slightly by school district; the state publishes a table for 2025-26. The final amount is reduced by 5% to cover administration.",
+        "sources": [
+          "https://opi.mt.gov/Families-Students/Parent-Resources/Education-Savings-Account"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2025-26"
+        ]
+      },
+      "eligibility": {
+        "text": "Montana residents identified as a child with a disability under IDEA (the federal special education law), aged 5 to 19 on September 10. The student must have been counted for district funding the year before, been in certain listed programs, or be eligible for kindergarten. Students at the Montana School for the Deaf and Blind or in a youth corrections program cannot take part.",
+        "sources": [
+          "https://opi.mt.gov/Families-Students/Parent-Resources/Education-Savings-Account"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "A court stay announced on December 18, 2025 let the program keep running through June 30, 2026. The official page does not say whether it continues in 2026-27.",
+        "sources": [
+          "https://content.govdelivery.com/accounts/MTOPI/bulletins/400928c"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://opi.mt.gov/Families-Students/Parent-Resources/Education-Savings-Account",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Tax Credits for Contributions to Student Scholarship Organizations",
+      "short_name": "SSO tax credit",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/montana/sso-tax-credit/",
+      "amount": {
+        "text": "Each student scholarship organization sets its scholarships. A scholarship cannot be more than the average per-student spending of Montana public schools, which the state calculates.",
+        "sources": [
+          "https://revenuefiles.mt.gov/files/Forms/Tax-Credits-for-Qualified-Education-Contributions.pdf"
+        ],
+        "checked": "2026-11-26",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Montana students older than 5 on or before September 10 and no older than 19 in the school year, at a private school the parents choose. Home schools do not count.",
+        "sources": [
+          "https://revenuefiles.mt.gov/files/Forms/Tax-Credits-for-Qualified-Education-Contributions.pdf"
+        ],
+        "checked": "2026-11-26"
+      },
+      "application_window": {
+        "text": "Families apply to a student scholarship organization. On the donor side, the 2026 tax credits are fully claimed, and registration for 2027 preapprovals opens on January 20, 2027 at 10:00 a.m.",
+        "sources": [
+          "https://svc.mt.gov/dor/educationdonation2/"
+        ],
+        "checked": "2026-11-26",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://revenue.mt.gov/publications/tax-credits-for-qualified-education-contributions-guide",
+      "schools_on_list": null,
+      "checked": "2026-11-26"
+    }
+  ],
+  "school_list": null,
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": "https://schoolchoicecompass.com/federal-tax-credit/montana/"
+  }
+}

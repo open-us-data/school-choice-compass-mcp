@@ -1,0 +1,2125 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ia/schools.json",
+    "html": "https://schoolchoicecompass.com/iowa/schools/",
+    "updated": "2026-11-11",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "IA",
+  "name": "Iowa",
+  "schools_on_list": 235,
+  "count": 190,
+  "scope": "Schools of the official list that have an indexed profile page. The list page names every school on the list.",
+  "source": {
+    "publisher": "Iowa Department of Education",
+    "school_year": null,
+    "retrieved": "2026-11-11",
+    "original": "https://educate.iowa.gov/media/11647",
+    "archive_copy": false
+  },
+  "note": "Being on the list means the state accepted the school for a program; it says nothing about quality. Tuition is what the school published on its own website on the date shown; confirm with the school.",
+  "schools": [
+    {
+      "name": "Bishop Garrigan Campus",
+      "city": "Algona",
+      "zip": "50511",
+      "grades": "3-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/bishop-garrigan-campus-algona/",
+      "tuition": []
+    },
+    {
+      "name": "Seton Grade School",
+      "city": "Algona",
+      "zip": "50511",
+      "grades": "PK-2",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/seton-grade-school-algona/",
+      "tuition": []
+    },
+    {
+      "name": "The Classical Academy of Sioux Center",
+      "city": "Alton",
+      "zip": "51003",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/the-classical-academy-of-sioux-center-alton/",
+      "tuition": []
+    },
+    {
+      "name": "St Cecilia School",
+      "city": "Ames",
+      "zip": "50010",
+      "grades": "K-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-cecilia-school-ames/",
+      "tuition": []
+    },
+    {
+      "name": "St. Patrick School",
+      "city": "Anamosa",
+      "zip": "52205",
+      "grades": "PK-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-patrick-school-anamosa/",
+      "tuition": []
+    },
+    {
+      "name": "Ankeny Christian Academy",
+      "city": "Ankeny",
+      "zip": "50023",
+      "grades": "7-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/ankeny-christian-academy-ankeny/",
+      "tuition": []
+    },
+    {
+      "name": "Ankeny Christian Academy Elementary",
+      "city": "Ankeny",
+      "zip": "50023",
+      "grades": "K-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/ankeny-christian-academy-elementary-ankeny/",
+      "tuition": []
+    },
+    {
+      "name": "St Luke the Evangelist Catholic School",
+      "city": "Ankeny",
+      "zip": "50023",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-luke-the-evangelist-catholic-school-ankeny/",
+      "tuition": []
+    },
+    {
+      "name": "Tri-State Christian School (Elementary Campus)",
+      "city": "Asbury",
+      "zip": "52002",
+      "grades": "K-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/tri-state-christian-school-elementary-campus-asbury/",
+      "tuition": []
+    },
+    {
+      "name": "Morning Star Academy",
+      "city": "Bettendorf",
+      "zip": "52722",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/morning-star-academy-bettendorf/",
+      "tuition": []
+    },
+    {
+      "name": "New City Classical Academy",
+      "city": "Bettendorf",
+      "zip": "52722",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/new-city-classical-academy-bettendorf/",
+      "tuition": []
+    },
+    {
+      "name": "Rivermont Collegiate",
+      "city": "Bettendorf",
+      "zip": "52722",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/rivermont-collegiate-bettendorf/",
+      "tuition": []
+    },
+    {
+      "name": "Sacred Heart School",
+      "city": "Boone",
+      "zip": "50036",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/sacred-heart-school-boone/",
+      "tuition": []
+    },
+    {
+      "name": "Trinity Lutheran School",
+      "city": "Boone",
+      "zip": "50036",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/trinity-lutheran-school-boone/",
+      "tuition": []
+    },
+    {
+      "name": "Notre Dame Elementary School",
+      "city": "Burlington",
+      "zip": "52601",
+      "grades": "K-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/notre-dame-elementary-school-burlington/",
+      "tuition": []
+    },
+    {
+      "name": "Notre Dame High School",
+      "city": "Burlington",
+      "zip": "52601",
+      "grades": "6-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/notre-dame-high-school-burlington/",
+      "tuition": []
+    },
+    {
+      "name": "Kuemper Catholic Grade School",
+      "city": "Carroll",
+      "zip": "51401",
+      "grades": "PK-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/kuemper-catholic-grade-school-carroll/",
+      "tuition": []
+    },
+    {
+      "name": "Kuemper High School",
+      "city": "Carroll",
+      "zip": "51401",
+      "grades": "7-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/kuemper-high-school-carroll/",
+      "tuition": []
+    },
+    {
+      "name": "Aquin Elementary School",
+      "city": "Cascade",
+      "zip": "52033",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/aquin-elementary-school-cascade/",
+      "tuition": []
+    },
+    {
+      "name": "Cedar Ridge Christian School",
+      "city": "Cedar Falls",
+      "zip": "50613",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/cedar-ridge-christian-school-cedar-falls/",
+      "tuition": []
+    },
+    {
+      "name": "St Patrick School",
+      "city": "Cedar Falls",
+      "zip": "50613",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-patrick-school-cedar-falls/",
+      "tuition": []
+    },
+    {
+      "name": "All Saints School",
+      "city": "Cedar Rapids",
+      "zip": "52403",
+      "grades": "K-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/all-saints-school-cedar-rapids/",
+      "tuition": []
+    },
+    {
+      "name": "Calvary Christian Academy",
+      "city": "Cedar Rapids",
+      "zip": "52402",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/calvary-christian-academy-cedar-rapids/",
+      "tuition": []
+    },
+    {
+      "name": "Cedar Valley Christian School",
+      "city": "Cedar Rapids",
+      "zip": "52403",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/cedar-valley-christian-school-cedar-rapids/",
+      "tuition": []
+    },
+    {
+      "name": "ICCR Academy",
+      "city": "Cedar Rapids",
+      "zip": "52405",
+      "grades": "1-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/iccr-academy-cedar-rapids/",
+      "tuition": []
+    },
+    {
+      "name": "Isaac Newton Christian Academy",
+      "city": "Cedar Rapids",
+      "zip": "52402",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/isaac-newton-christian-academy-cedar-rapids/",
+      "tuition": []
+    },
+    {
+      "name": "LaSalle Catholic Elementary School",
+      "city": "Cedar Rapids",
+      "zip": "52405",
+      "grades": "K-4",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/lasalle-catholic-elementary-school-cedar-rapids/",
+      "tuition": []
+    },
+    {
+      "name": "LaSalle Catholic Middle School",
+      "city": "Cedar Rapids",
+      "zip": "52405",
+      "grades": "5-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/lasalle-catholic-middle-school-cedar-rapids/",
+      "tuition": []
+    },
+    {
+      "name": "Montessori School of Marion",
+      "city": "Cedar Rapids",
+      "zip": "52402",
+      "grades": "K-3",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/montessori-school-of-marion-cedar-rapids/",
+      "tuition": []
+    },
+    {
+      "name": "Regis Middle School",
+      "city": "Cedar Rapids",
+      "zip": "52402",
+      "grades": "6-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/regis-middle-school-cedar-rapids/",
+      "tuition": []
+    },
+    {
+      "name": "St Matthew School",
+      "city": "Cedar Rapids",
+      "zip": "52402",
+      "grades": "PK-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-matthew-school-cedar-rapids/",
+      "tuition": []
+    },
+    {
+      "name": "St Pius X School",
+      "city": "Cedar Rapids",
+      "zip": "52402",
+      "grades": "K-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-pius-x-school-cedar-rapids/",
+      "tuition": []
+    },
+    {
+      "name": "Summit Schools Inc",
+      "city": "Cedar Rapids",
+      "zip": "52402",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/summit-schools-inc-cedar-rapids/",
+      "tuition": []
+    },
+    {
+      "name": "Trinity Lutheran School",
+      "city": "Cedar Rapids",
+      "zip": "52404",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/trinity-lutheran-school-cedar-rapids/",
+      "tuition": []
+    },
+    {
+      "name": "Xavier High School",
+      "city": "Cedar Rapids",
+      "zip": "52411",
+      "grades": "9-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/xavier-high-school-cedar-rapids/",
+      "tuition": []
+    },
+    {
+      "name": "Immaculate Conception School",
+      "city": "Charles City",
+      "zip": "50616",
+      "grades": "K-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/immaculate-conception-school-charles-city/",
+      "tuition": []
+    },
+    {
+      "name": "Clarinda Lutheran School Association",
+      "city": "Clarinda",
+      "zip": "51632",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/clarinda-lutheran-school-association-clarinda/",
+      "tuition": []
+    },
+    {
+      "name": "Prince of Peace Catholic Elementary Building",
+      "city": "Clinton",
+      "zip": "52732",
+      "grades": "PK-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/prince-of-peace-catholic-elementary-building-clinton/",
+      "tuition": []
+    },
+    {
+      "name": "Prince of Peace Catholic High School",
+      "city": "Clinton",
+      "zip": "52732",
+      "grades": "6-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/prince-of-peace-catholic-high-school-clinton/",
+      "tuition": []
+    },
+    {
+      "name": "Hillside Christian School",
+      "city": "Coralville",
+      "zip": "52241",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/hillside-christian-school-coralville/",
+      "tuition": []
+    },
+    {
+      "name": "Heartland Christian School",
+      "city": "Council Bluffs",
+      "zip": "51501",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/heartland-christian-school-council-bluffs/",
+      "tuition": []
+    },
+    {
+      "name": "OneSchool Global - Council Bluffs",
+      "city": "Council Bluffs",
+      "zip": "51503",
+      "grades": "3-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/oneschool-global-council-bluffs-council-bluffs/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Albert School",
+      "city": "Council Bluffs",
+      "zip": "51503",
+      "grades": "PK-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/saint-albert-school-council-bluffs/",
+      "tuition": []
+    },
+    {
+      "name": "Notre Dame Elementary School",
+      "city": "Cresco",
+      "zip": "52136",
+      "grades": "PK-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/notre-dame-elementary-school-cresco/",
+      "tuition": []
+    },
+    {
+      "name": "Mayflower Heritage Christian School",
+      "city": "Creston",
+      "zip": "50801",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/mayflower-heritage-christian-school-creston/",
+      "tuition": []
+    },
+    {
+      "name": "St Malachy School",
+      "city": "Creston",
+      "zip": "50801",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-malachy-school-creston/",
+      "tuition": []
+    },
+    {
+      "name": "Danbury Catholic School",
+      "city": "Danbury",
+      "zip": "51019",
+      "grades": "PK-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/danbury-catholic-school-danbury/",
+      "tuition": []
+    },
+    {
+      "name": "All Saints Catholic School",
+      "city": "Davenport",
+      "zip": "52804",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/all-saints-catholic-school-davenport/",
+      "tuition": []
+    },
+    {
+      "name": "Assumption High School",
+      "city": "Davenport",
+      "zip": "52804",
+      "grades": "9-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/assumption-high-school-davenport/",
+      "tuition": []
+    },
+    {
+      "name": "John F Kennedy Catholic School",
+      "city": "Davenport",
+      "zip": "52806",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/john-f-kennedy-catholic-school-davenport/",
+      "tuition": []
+    },
+    {
+      "name": "St Paul The Apostle School",
+      "city": "Davenport",
+      "zip": "52803",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-paul-the-apostle-school-davenport/",
+      "tuition": []
+    },
+    {
+      "name": "Trinity Lutheran School",
+      "city": "Davenport",
+      "zip": "52804",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/trinity-lutheran-school-davenport/",
+      "tuition": []
+    },
+    {
+      "name": "St Joseph School",
+      "city": "De Witt",
+      "zip": "52742",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-joseph-school-de-witt/",
+      "tuition": []
+    },
+    {
+      "name": "St Benedict School",
+      "city": "Decorah",
+      "zip": "52101",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-benedict-school-decorah/",
+      "tuition": []
+    },
+    {
+      "name": "St Rose Of Lima School",
+      "city": "Denison",
+      "zip": "51442",
+      "grades": "PK-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-rose-of-lima-school-denison/",
+      "tuition": []
+    },
+    {
+      "name": "Unity Ridge Lutheran School",
+      "city": "Denison",
+      "zip": "51442",
+      "grades": "K-11",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/unity-ridge-lutheran-school-denison/",
+      "tuition": []
+    },
+    {
+      "name": "Bergman Academy",
+      "city": "Des Moines",
+      "zip": "50312",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/bergman-academy-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "Christ The King School",
+      "city": "Des Moines",
+      "zip": "50315",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/christ-the-king-school-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "Grand View Christian Elementary School",
+      "city": "Des Moines",
+      "zip": "50317",
+      "grades": "K-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/grand-view-christian-elementary-school-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "Grand View Christian High School",
+      "city": "Des Moines",
+      "zip": "50317",
+      "grades": "9-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/grand-view-christian-high-school-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "Grand View Christian Middle School",
+      "city": "Des Moines",
+      "zip": "50317",
+      "grades": "6-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/grand-view-christian-middle-school-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Family School",
+      "city": "Des Moines",
+      "zip": "50316",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/holy-family-school-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Trinity School",
+      "city": "Des Moines",
+      "zip": "50310",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/holy-trinity-school-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "Joshua Christian Academy (Main)",
+      "city": "Des Moines",
+      "zip": "50316",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/joshua-christian-academy-main-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "JW Reed Christian Academy",
+      "city": "Des Moines",
+      "zip": "50316",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/jw-reed-christian-academy-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "Mt Olive Lutheran School",
+      "city": "Des Moines",
+      "zip": "50310",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/mt-olive-lutheran-school-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "OneSchool Global - Des Moines",
+      "city": "Des Moines",
+      "zip": "50317",
+      "grades": "3-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/oneschool-global-des-moines-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "St Anthony School",
+      "city": "Des Moines",
+      "zip": "50315",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-anthony-school-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "St Augustin School",
+      "city": "Des Moines",
+      "zip": "50312",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-augustin-school-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "St Joseph Elementary School",
+      "city": "Des Moines",
+      "zip": "50317",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-joseph-elementary-school-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "St Theresa School",
+      "city": "Des Moines",
+      "zip": "50311",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-theresa-school-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Ghost",
+      "city": "Dubuque",
+      "zip": "52001",
+      "grades": "PK-PK",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/holy-ghost-dubuque/",
+      "tuition": []
+    },
+    {
+      "name": "Mazzuchelli Catholic Middle School",
+      "city": "Dubuque",
+      "zip": "52001",
+      "grades": "6-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/mazzuchelli-catholic-middle-school-dubuque/",
+      "tuition": []
+    },
+    {
+      "name": "Our Lady of Guadalupe",
+      "city": "Dubuque",
+      "zip": "52001",
+      "grades": "PK-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/our-lady-of-guadalupe-dubuque/",
+      "tuition": []
+    },
+    {
+      "name": "Resurrection Elementary",
+      "city": "Dubuque",
+      "zip": "52002",
+      "grades": "PK-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/resurrection-elementary-dubuque/",
+      "tuition": []
+    },
+    {
+      "name": "St Columbkille School",
+      "city": "Dubuque",
+      "zip": "52003",
+      "grades": "PK-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-columbkille-school-dubuque/",
+      "tuition": []
+    },
+    {
+      "name": "St Joseph The Worker School",
+      "city": "Dubuque",
+      "zip": "52001",
+      "grades": "PK-PK",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-joseph-the-worker-school-dubuque/",
+      "tuition": []
+    },
+    {
+      "name": "Tri-State Christian School (Secondary Campus)",
+      "city": "Dubuque",
+      "zip": "52002",
+      "grades": "7-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/tri-state-christian-school-secondary-campus-dubuque/",
+      "tuition": []
+    },
+    {
+      "name": "Wahlert Catholic High School",
+      "city": "Dubuque",
+      "zip": "52001",
+      "grades": "9-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/wahlert-catholic-high-school-dubuque/",
+      "tuition": []
+    },
+    {
+      "name": "Beckman Catholic High School",
+      "city": "Dyersville",
+      "zip": "52040",
+      "grades": "7-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/beckman-catholic-high-school-dyersville/",
+      "tuition": []
+    },
+    {
+      "name": "St Francis Xavier School",
+      "city": "Dyersville",
+      "zip": "52040",
+      "grades": "PK-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-francis-xavier-school-dyersville/",
+      "tuition": []
+    },
+    {
+      "name": "Emmetsburg Catholic School",
+      "city": "Emmetsburg",
+      "zip": "50536",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/emmetsburg-catholic-school-emmetsburg/",
+      "tuition": []
+    },
+    {
+      "name": "Maharishi School",
+      "city": "Fairfield",
+      "zip": "52556",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/maharishi-school-fairfield/",
+      "tuition": []
+    },
+    {
+      "name": "Seton Catholic Elem Sch Farley Center",
+      "city": "Farley",
+      "zip": "52046",
+      "grades": "6-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/seton-catholic-elem-sch-farley-center-farley/",
+      "tuition": []
+    },
+    {
+      "name": "Lighthouse Christian Academy",
+      "city": "Floyd",
+      "zip": "50435",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/lighthouse-christian-academy-floyd/",
+      "tuition": []
+    },
+    {
+      "name": "Community Christian School",
+      "city": "Fort Dodge",
+      "zip": "50501",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/community-christian-school-fort-dodge/",
+      "tuition": []
+    },
+    {
+      "name": "St Edmond Catholic",
+      "city": "Fort Dodge",
+      "zip": "50501",
+      "grades": "PK-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-edmond-catholic-fort-dodge/",
+      "tuition": []
+    },
+    {
+      "name": "St Paul Lutheran School",
+      "city": "Fort Dodge",
+      "zip": "50501",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-paul-lutheran-school-fort-dodge/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Trinity Jr-Sr High",
+      "city": "Fort Madison",
+      "zip": "52627",
+      "grades": "6-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/holy-trinity-jr-sr-high-fort-madison/",
+      "tuition": []
+    },
+    {
+      "name": "Don Bosco High School",
+      "city": "Gilbertville",
+      "zip": "50634",
+      "grades": "9-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/don-bosco-high-school-gilbertville/",
+      "tuition": []
+    },
+    {
+      "name": "Immaculate Conception",
+      "city": "Gilbertville",
+      "zip": "50634",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/immaculate-conception-gilbertville/",
+      "tuition": []
+    },
+    {
+      "name": "Central Iowa Christian School",
+      "city": "Grinnell",
+      "zip": "50112",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/central-iowa-christian-school-grinnell/",
+      "tuition": []
+    },
+    {
+      "name": "Shelby County Catholic School",
+      "city": "Harlan",
+      "zip": "51537",
+      "grades": "PK-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/shelby-county-catholic-school-harlan/",
+      "tuition": []
+    },
+    {
+      "name": "La Salle Catholic School",
+      "city": "Holy Cross",
+      "zip": "52053",
+      "grades": "PK-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/la-salle-catholic-school-holy-cross/",
+      "tuition": []
+    },
+    {
+      "name": "Hull Christian School",
+      "city": "Hull",
+      "zip": "51239",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/hull-christian-school-hull/",
+      "tuition": []
+    },
+    {
+      "name": "Hull Protestant Reformed Christian School",
+      "city": "Hull",
+      "zip": "51239",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/hull-protestant-reformed-christian-school-hull/",
+      "tuition": []
+    },
+    {
+      "name": "Trinity Christian High School",
+      "city": "Hull",
+      "zip": "51239",
+      "grades": "9-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/trinity-christian-high-school-hull/",
+      "tuition": []
+    },
+    {
+      "name": "Western Christian High School",
+      "city": "Hull",
+      "zip": "51239",
+      "grades": "9-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/western-christian-high-school-hull/",
+      "tuition": []
+    },
+    {
+      "name": "St Mary School",
+      "city": "Humboldt",
+      "zip": "50548",
+      "grades": "PK-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-mary-school-humboldt/",
+      "tuition": []
+    },
+    {
+      "name": "Liberty Christian School",
+      "city": "Independence",
+      "zip": "50644",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/liberty-christian-school-independence/",
+      "tuition": []
+    },
+    {
+      "name": "St John Elementary School",
+      "city": "Independence",
+      "zip": "50644",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-john-elementary-school-independence/",
+      "tuition": []
+    },
+    {
+      "name": "Strong Roots Christian School",
+      "city": "Indianola",
+      "zip": "50125",
+      "grades": "K-11",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/strong-roots-christian-school-indianola/",
+      "tuition": []
+    },
+    {
+      "name": "Victory Christian Academy",
+      "city": "Indianola",
+      "zip": "50125",
+      "grades": "K-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/victory-christian-academy-indianola/",
+      "tuition": []
+    },
+    {
+      "name": "Inwood Christian School",
+      "city": "Inwood",
+      "zip": "51240",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/inwood-christian-school-inwood/",
+      "tuition": []
+    },
+    {
+      "name": "Ehsan Islamic School",
+      "city": "Iowa City",
+      "zip": "52240",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/ehsan-islamic-school-iowa-city/",
+      "tuition": []
+    },
+    {
+      "name": "Faith Academy",
+      "city": "Iowa City",
+      "zip": "52240",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/faith-academy-iowa-city/",
+      "tuition": []
+    },
+    {
+      "name": "Iowa Conservatory",
+      "city": "Iowa City",
+      "zip": "52245",
+      "grades": "6-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/iowa-conservatory-iowa-city/",
+      "tuition": []
+    },
+    {
+      "name": "Regina Elementary School",
+      "city": "Iowa City",
+      "zip": "52245",
+      "grades": "K-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/regina-elementary-school-iowa-city/",
+      "tuition": []
+    },
+    {
+      "name": "Regina Jr Sr High School",
+      "city": "Iowa City",
+      "zip": "52245",
+      "grades": "7-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/regina-jr-sr-high-school-iowa-city/",
+      "tuition": []
+    },
+    {
+      "name": "Tamarack Discovery School",
+      "city": "Iowa City",
+      "zip": "52240",
+      "grades": "K-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/tamarack-discovery-school-iowa-city/",
+      "tuition": []
+    },
+    {
+      "name": "Willowwind School",
+      "city": "Iowa City",
+      "zip": "52245",
+      "grades": "K-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/willowwind-school-iowa-city/",
+      "tuition": []
+    },
+    {
+      "name": "Iowa Mennonite School dba Hillcrest Academy",
+      "city": "Kalona",
+      "zip": "52247",
+      "grades": "6-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/iowa-mennonite-school-dba-hillcrest-academy-kalona/",
+      "tuition": []
+    },
+    {
+      "name": "Keokuk Catholic Schools St. Vincent's School",
+      "city": "Keokuk",
+      "zip": "52632",
+      "grades": "PK-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/keokuk-catholic-schools-st-vincents-school-keokuk/",
+      "tuition": []
+    },
+    {
+      "name": "St Pauls Lutheran School",
+      "city": "Latimer",
+      "zip": "50452",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-pauls-lutheran-school-latimer/",
+      "tuition": []
+    },
+    {
+      "name": "Gehlen Catholic Elementary School",
+      "city": "Le Mars",
+      "zip": "51031",
+      "grades": "PK-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/gehlen-catholic-elementary-school-le-mars/",
+      "tuition": []
+    },
+    {
+      "name": "Gehlen Catholic High School",
+      "city": "Le Mars",
+      "zip": "51031",
+      "grades": "7-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/gehlen-catholic-high-school-le-mars/",
+      "tuition": []
+    },
+    {
+      "name": "St Marys School",
+      "city": "Manchester",
+      "zip": "52057",
+      "grades": "PK-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-marys-school-manchester/",
+      "tuition": []
+    },
+    {
+      "name": "Sacred Heart School",
+      "city": "Maquoketa",
+      "zip": "52060",
+      "grades": "PK-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/sacred-heart-school-maquoketa/",
+      "tuition": []
+    },
+    {
+      "name": "St Joseph School",
+      "city": "Marion",
+      "zip": "52302",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-joseph-school-marion/",
+      "tuition": []
+    },
+    {
+      "name": "Marshalltown Christian School",
+      "city": "Marshalltown",
+      "zip": "50158",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/marshalltown-christian-school-marshalltown/",
+      "tuition": []
+    },
+    {
+      "name": "St Francis Catholic School",
+      "city": "Marshalltown",
+      "zip": "50158",
+      "grades": "PK-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-francis-catholic-school-marshalltown/",
+      "tuition": []
+    },
+    {
+      "name": "Newman Catholic Elementary School",
+      "city": "Mason City",
+      "zip": "50401",
+      "grades": "K-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/newman-catholic-elementary-school-mason-city/",
+      "tuition": []
+    },
+    {
+      "name": "Newman Catholic High School",
+      "city": "Mason City",
+      "zip": "50401",
+      "grades": "6-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/newman-catholic-high-school-mason-city/",
+      "tuition": []
+    },
+    {
+      "name": "North Iowa Christian School",
+      "city": "Mason City",
+      "zip": "50401",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/north-iowa-christian-school-mason-city/",
+      "tuition": []
+    },
+    {
+      "name": "Sacred Heart Grade School",
+      "city": "Monticello",
+      "zip": "52310",
+      "grades": "PK-4",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/sacred-heart-grade-school-monticello/",
+      "tuition": []
+    },
+    {
+      "name": "Mount Pleasant Christian School",
+      "city": "Mount Pleasant",
+      "zip": "52641",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/mount-pleasant-christian-school-mount-pleasant/",
+      "tuition": []
+    },
+    {
+      "name": "Saints Mary and Mathias Catholic School",
+      "city": "Muscatine",
+      "zip": "52761",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/saints-mary-and-mathias-catholic-school-muscatine/",
+      "tuition": []
+    },
+    {
+      "name": "St Joseph Community School",
+      "city": "New Hampton",
+      "zip": "50659",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-joseph-community-school-new-hampton/",
+      "tuition": []
+    },
+    {
+      "name": "Central Lutheran School",
+      "city": "Newhall",
+      "zip": "52315",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/central-lutheran-school-newhall/",
+      "tuition": []
+    },
+    {
+      "name": "Newton Christian Day School",
+      "city": "Newton",
+      "zip": "50208",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/newton-christian-day-school-newton/",
+      "tuition": []
+    },
+    {
+      "name": "Heritage Christian",
+      "city": "North Liberty",
+      "zip": "52317",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/heritage-christian-north-liberty/",
+      "tuition": []
+    },
+    {
+      "name": "Main Street School",
+      "city": "Norwalk",
+      "zip": "50211",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/main-street-school-norwalk/",
+      "tuition": []
+    },
+    {
+      "name": "Orange City Christian School",
+      "city": "Orange City",
+      "zip": "51041",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/orange-city-christian-school-orange-city/",
+      "tuition": []
+    },
+    {
+      "name": "Unity Christian High School",
+      "city": "Orange City",
+      "zip": "51041",
+      "grades": "9-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/unity-christian-high-school-orange-city/",
+      "tuition": []
+    },
+    {
+      "name": "Oskaloosa Christian School",
+      "city": "Oskaloosa",
+      "zip": "52577",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/oskaloosa-christian-school-oskaloosa/",
+      "tuition": []
+    },
+    {
+      "name": "St Teresa of Calcutta School - Ossian",
+      "city": "Ossian",
+      "zip": "52161",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-teresa-of-calcutta-school-ossian-ossian/",
+      "tuition": []
+    },
+    {
+      "name": "Ottumwa Christian School",
+      "city": "Ottumwa",
+      "zip": "52501",
+      "grades": "K-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/ottumwa-christian-school-ottumwa/",
+      "tuition": []
+    },
+    {
+      "name": "Seton Catholic School",
+      "city": "Ottumwa",
+      "zip": "52501",
+      "grades": "PK-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/seton-catholic-school-ottumwa/",
+      "tuition": []
+    },
+    {
+      "name": "Zion-St. John Lutheran School",
+      "city": "Paullina",
+      "zip": "51046",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/zion-st-john-lutheran-school-paullina/",
+      "tuition": []
+    },
+    {
+      "name": "Pella Christian Grade School",
+      "city": "Pella",
+      "zip": "50219",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/pella-christian-grade-school-pella/",
+      "tuition": []
+    },
+    {
+      "name": "Pella Christian High School",
+      "city": "Pella",
+      "zip": "50219",
+      "grades": "9-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/pella-christian-high-school-pella/",
+      "tuition": []
+    },
+    {
+      "name": "Peoria Christian School",
+      "city": "Pella",
+      "zip": "50219",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/peoria-christian-school-pella/",
+      "tuition": []
+    },
+    {
+      "name": "Seton Catholic Elem Sch Peosta Center",
+      "city": "Peosta",
+      "zip": "52068",
+      "grades": "PK-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/seton-catholic-elem-sch-peosta-center-peosta/",
+      "tuition": []
+    },
+    {
+      "name": "St Patrick School",
+      "city": "Perry",
+      "zip": "50220",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-patrick-school-perry/",
+      "tuition": []
+    },
+    {
+      "name": "Pocahontas Catholic Grade School",
+      "city": "Pocahontas",
+      "zip": "50574",
+      "grades": "K-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/pocahontas-catholic-grade-school-pocahontas/",
+      "tuition": []
+    },
+    {
+      "name": "Trinity Catholic School",
+      "city": "Protivin",
+      "zip": "52163",
+      "grades": "K-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/trinity-catholic-school-protivin/",
+      "tuition": []
+    },
+    {
+      "name": "Community Lutheran School",
+      "city": "Readlyn",
+      "zip": "50668",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/community-lutheran-school-readlyn/",
+      "tuition": []
+    },
+    {
+      "name": "St Mary's Grade School - RSM",
+      "city": "Remsen",
+      "zip": "51050",
+      "grades": "K-4",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-marys-grade-school-rsm-remsen/",
+      "tuition": []
+    },
+    {
+      "name": "St Marys High School - RSM",
+      "city": "Remsen",
+      "zip": "51050",
+      "grades": "5-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-marys-high-school-rsm-remsen/",
+      "tuition": []
+    },
+    {
+      "name": "Rock Valley Christian School",
+      "city": "Rock Valley",
+      "zip": "51247",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/rock-valley-christian-school-rock-valley/",
+      "tuition": []
+    },
+    {
+      "name": "Sanborn Christian School",
+      "city": "Sanborn",
+      "zip": "51248",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/sanborn-christian-school-sanborn/",
+      "tuition": []
+    },
+    {
+      "name": "Sheldon Christian School",
+      "city": "Sheldon",
+      "zip": "51201",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/sheldon-christian-school-sheldon/",
+      "tuition": []
+    },
+    {
+      "name": "St Patrick's School",
+      "city": "Sheldon",
+      "zip": "51201",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-patricks-school-sheldon/",
+      "tuition": []
+    },
+    {
+      "name": "Sioux Center Christian School",
+      "city": "Sioux Center",
+      "zip": "51250",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/sioux-center-christian-school-sioux-center/",
+      "tuition": []
+    },
+    {
+      "name": "Bishop Heelan Catholic High School",
+      "city": "Sioux City",
+      "zip": "51103",
+      "grades": "9-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/bishop-heelan-catholic-high-school-sioux-city/",
+      "tuition": []
+    },
+    {
+      "name": "Cathedral Dual Language Academy",
+      "city": "Sioux City",
+      "zip": "51105",
+      "grades": "PK-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/cathedral-dual-language-academy-sioux-city/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Cross Blessed Sacrament School",
+      "city": "Sioux City",
+      "zip": "51104",
+      "grades": "3-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/holy-cross-blessed-sacrament-school-sioux-city/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Cross St Michael School",
+      "city": "Sioux City",
+      "zip": "51108",
+      "grades": "PK-2",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/holy-cross-st-michael-school-sioux-city/",
+      "tuition": []
+    },
+    {
+      "name": "Mater Dei Sch Immaculate Conception Center",
+      "city": "Sioux City",
+      "zip": "51106",
+      "grades": "PK-4",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/mater-dei-sch-immaculate-conception-center-sioux-city/",
+      "tuition": []
+    },
+    {
+      "name": "Mater Dei School Nativity Center",
+      "city": "Sioux City",
+      "zip": "51106",
+      "grades": "5-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/mater-dei-school-nativity-center-sioux-city/",
+      "tuition": []
+    },
+    {
+      "name": "Sacred Heart School",
+      "city": "Sioux City",
+      "zip": "51103",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/sacred-heart-school-sioux-city/",
+      "tuition": []
+    },
+    {
+      "name": "Siouxland Christian Secondary School",
+      "city": "Sioux City",
+      "zip": "51106",
+      "grades": "7-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/siouxland-christian-secondary-school-sioux-city/",
+      "tuition": []
+    },
+    {
+      "name": "Siouxland Community Christian School",
+      "city": "Sioux City",
+      "zip": "51106",
+      "grades": "K-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/siouxland-community-christian-school-sioux-city/",
+      "tuition": []
+    },
+    {
+      "name": "St Pauls Lutheran School",
+      "city": "Sioux City",
+      "zip": "51101",
+      "grades": "K-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-pauls-lutheran-school-sioux-city/",
+      "tuition": []
+    },
+    {
+      "name": "Iowa Great Lakes Lutheran School",
+      "city": "Spencer",
+      "zip": "51301",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/iowa-great-lakes-lutheran-school-spencer/",
+      "tuition": []
+    },
+    {
+      "name": "Sacred Heart Catholic School",
+      "city": "Spencer",
+      "zip": "51301",
+      "grades": "PK-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/sacred-heart-catholic-school-spencer/",
+      "tuition": []
+    },
+    {
+      "name": "St Teresa of Calcutta School - Spillville",
+      "city": "Spillville",
+      "zip": "52168",
+      "grades": "2-4",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-teresa-of-calcutta-school-spillville-spillville/",
+      "tuition": []
+    },
+    {
+      "name": "St Mary's High School",
+      "city": "Storm Lake",
+      "zip": "50588",
+      "grades": "6-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-marys-high-school-storm-lake/",
+      "tuition": []
+    },
+    {
+      "name": "St. Mary's Elementary-Storm Lake",
+      "city": "Storm Lake",
+      "zip": "50588",
+      "grades": "PK-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-marys-elementary-storm-lake-storm-lake/",
+      "tuition": []
+    },
+    {
+      "name": "Sully Christian School",
+      "city": "Sully",
+      "zip": "50251",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/sully-christian-school-sully/",
+      "tuition": []
+    },
+    {
+      "name": "Des Moines Christian Elementary School",
+      "city": "Urbandale",
+      "zip": "50323",
+      "grades": "K-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/des-moines-christian-elementary-school-urbandale/",
+      "tuition": []
+    },
+    {
+      "name": "Des Moines Christian Secondary School",
+      "city": "Urbandale",
+      "zip": "50323",
+      "grades": "6-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/des-moines-christian-secondary-school-urbandale/",
+      "tuition": []
+    },
+    {
+      "name": "St Pius X Catholic School",
+      "city": "Urbandale",
+      "zip": "50322",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-pius-x-catholic-school-urbandale/",
+      "tuition": []
+    },
+    {
+      "name": "St James Elem School",
+      "city": "Washington",
+      "zip": "52353",
+      "grades": "K-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-james-elem-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Blessed Maria Assunta Pallotta Middle School",
+      "city": "Waterloo",
+      "zip": "50702",
+      "grades": "6-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/blessed-maria-assunta-pallotta-middle-school-waterloo/",
+      "tuition": []
+    },
+    {
+      "name": "Columbus Catholic High School",
+      "city": "Waterloo",
+      "zip": "50702",
+      "grades": "9-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/columbus-catholic-high-school-waterloo/",
+      "tuition": []
+    },
+    {
+      "name": "Royal Legacy Christian Academy",
+      "city": "Waterloo",
+      "zip": "50702",
+      "grades": "K-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/royal-legacy-christian-academy-waterloo/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Edward Elementary School",
+      "city": "Waterloo",
+      "zip": "50702",
+      "grades": "K-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/saint-edward-elementary-school-waterloo/",
+      "tuition": []
+    },
+    {
+      "name": "St Patrick School",
+      "city": "Waukon",
+      "zip": "52172",
+      "grades": "PK-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-patrick-school-waukon/",
+      "tuition": []
+    },
+    {
+      "name": "St Pauls Lutheran School",
+      "city": "Waverly",
+      "zip": "50677",
+      "grades": "PK-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-pauls-lutheran-school-waverly/",
+      "tuition": []
+    },
+    {
+      "name": "Waverly Christian School",
+      "city": "Waverly",
+      "zip": "50677",
+      "grades": "K-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/waverly-christian-school-waverly/",
+      "tuition": []
+    },
+    {
+      "name": "St Thomas Aquinas School",
+      "city": "Webster City",
+      "zip": "50595",
+      "grades": "PK-6",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-thomas-aquinas-school-webster-city/",
+      "tuition": []
+    },
+    {
+      "name": "Timothy Christian School",
+      "city": "Wellsburg",
+      "zip": "50680",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/timothy-christian-school-wellsburg/",
+      "tuition": []
+    },
+    {
+      "name": "Scattergood Friends School",
+      "city": "West Branch",
+      "zip": "52358",
+      "grades": "6-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/scattergood-friends-school-west-branch/",
+      "tuition": []
+    },
+    {
+      "name": "AlRazi Academy",
+      "city": "West Des Moines",
+      "zip": "50265",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/alrazi-academy-west-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "Dowling Catholic High School",
+      "city": "West Des Moines",
+      "zip": "50265",
+      "grades": "9-12",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/dowling-catholic-high-school-west-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "Sacred Heart School",
+      "city": "West Des Moines",
+      "zip": "50265",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/sacred-heart-school-west-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "St Francis of Assisi School",
+      "city": "West Des Moines",
+      "zip": "50266",
+      "grades": "K-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/st-francis-of-assisi-school-west-des-moines/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Trinity Elementary",
+      "city": "West Point",
+      "zip": "52656",
+      "grades": "K-5",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/holy-trinity-elementary-west-point/",
+      "tuition": []
+    },
+    {
+      "name": "Lutheran Interparish School",
+      "city": "Williamsburg",
+      "zip": "52361",
+      "grades": "PK-8",
+      "programs": [
+        "Students First Education Savings Accounts"
+      ],
+      "profile": "https://schoolchoicecompass.com/iowa/schools/lutheran-interparish-school-williamsburg/",
+      "tuition": []
+    }
+  ]
+}

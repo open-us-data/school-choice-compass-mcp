@@ -1,0 +1,34 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/pa/schools.json",
+    "html": "https://schoolchoicecompass.com/pennsylvania/schools/",
+    "updated": "2026-11-11",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "PA",
+  "name": "Pennsylvania",
+  "schools_on_list": 405,
+  "count": 0,
+  "scope": "Schools of the official list that have an indexed profile page. The list page names every school on the list.",
+  "source": {
+    "publisher": "Pennsylvania Department of Education",
+    "school_year": null,
+    "retrieved": "2026-11-11",
+    "original": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/school-guidance-and-resources/opportunity-scholarship-tax-credit-program/2026-27%20sy%20list%20of%20schools%20that%20accept%20ostcp%20students.xlsx",
+    "archive_copy": false
+  },
+  "note": "Being on the list means the state accepted the school for a program; it says nothing about quality. Tuition is what the school published on its own website on the date shown; confirm with the school.",
+  "schools": []
+}

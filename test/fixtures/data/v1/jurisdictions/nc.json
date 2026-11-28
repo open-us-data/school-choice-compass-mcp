@@ -1,0 +1,131 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/nc.json",
+    "html": "https://schoolchoicecompass.com/north-carolina/",
+    "updated": "2026-11-11",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "NC",
+  "name": "North Carolina",
+  "page": "https://schoolchoicecompass.com/north-carolina/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 2,
+    "programs_with_page": 2,
+    "schools_on_list": 821,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Opportunity Scholarship Program",
+      "short_name": "Opportunity Scholarship",
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/north-carolina/opportunity-scholarship/",
+      "amount": {
+        "text": "For 2026-27, the yearly maximum depends on household income: $7,942 (tier 1), $7,148 (tier 2), $4,766 (tier 3) or $3,574 (tier 4, income above tier 3 or not reported). Half is paid each semester, and the award can't be more than the school's required tuition and fees.",
+        "sources": [
+          "https://k12.ncseaa.edu/media/lumhswnx/scholarship-award-amount-chart.pdf"
+        ],
+        "checked": "2026-11-11",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Any North Carolina student who can attend public school, from kindergarten to 12th grade. Household income does not decide who can apply; it sets the award tier.",
+        "sources": [
+          "https://k12.ncseaa.edu/media/boadvxj3/award-tiers.pdf"
+        ],
+        "checked": "2026-11-11"
+      },
+      "application_window": {
+        "text": "The priority window for 2026-27 ran from February 2 to March 2, 2026. The last offers went out on August 21, 2026, and applications for 2026-27 are closed. The 2027-28 application opens on the first Monday in February 2027.",
+        "sources": [
+          "https://www.k12.ncseaa.edu/opportunity-scholarship/"
+        ],
+        "checked": "2026-11-11",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://k12.ncseaa.edu/opportunity-scholarship/",
+      "schools_on_list": 821,
+      "checked": "2026-11-11"
+    },
+    {
+      "name": "Education Student Accounts (ESA+)",
+      "short_name": "ESA+",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/north-carolina/esa-plus/",
+      "amount": {
+        "text": "The account holds $9,000 a year. Students with certain designated disabilities can get $17,000 a year.",
+        "sources": [
+          "https://k12.ncseaa.edu/the-education-student-accounts/"
+        ],
+        "checked": "2026-11-11",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "North Carolina students with a disability who need special education services. Families send an eligibility determination from a North Carolina public school dated within the last three years; an IEP (individualized education program) is not required.",
+        "sources": [
+          "https://k12.ncseaa.edu/the-education-student-accounts/"
+        ],
+        "checked": "2026-11-11"
+      },
+      "application_window": {
+        "text": "Applications are open from the first Monday in February to the first Monday in March. For 2026-27 that was February 2 to March 2, 2026, and the program is closed to new students. The 2027-28 application opens on the first Monday in February 2027.",
+        "sources": [
+          "https://k12.ncseaa.edu/the-education-student-accounts/"
+        ],
+        "checked": "2026-11-11",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://k12.ncseaa.edu/the-education-student-accounts/",
+      "schools_on_list": 821,
+      "checked": "2026-11-11"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 821,
+    "source": {
+      "publisher": "North Carolina State Education Assistance Authority",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://myportal.ncseaa.edu/NC/NonpublicSchools.aspx",
+      "archive_copy": true
+    },
+    "page": "https://schoolchoicecompass.com/north-carolina/schools/",
+    "school_profiles_indexed": 0,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/nc/schools.json"
+  },
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

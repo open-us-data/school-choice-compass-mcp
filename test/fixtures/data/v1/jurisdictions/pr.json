@@ -1,0 +1,72 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/pr.json",
+    "html": "https://schoolchoicecompass.com/puerto-rico/",
+    "updated": "2026-11-26",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "PR",
+  "name": "Puerto Rico",
+  "page": "https://schoolchoicecompass.com/puerto-rico/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 1,
+    "programs_with_page": 1,
+    "schools_on_list": null,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Programa de Libre Selección de Escuelas (Free School Selection Program)",
+      "short_name": "vales educativos",
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/puerto-rico/vales-educativos/",
+      "amount": {
+        "text": "Each year the Department of Education's Programa de Libre Selección de Escuelas sets the certificate amount according to the funds available. A certificate cannot be more than 80% of the total budget assigned per student (Law 85-2018, Article 14.01).",
+        "sources": [
+          "https://bvirtualogp.pr.gov/ogp/BVirtual/LeyesOrganicas/pdf/85-2018.pdf"
+        ],
+        "checked": "2026-11-26",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Students from second grade up who have studied at least two years in public school, moving from a public school to a private school or the other way round. Priority goes to low-income students, students with severe disabilities, adopted, sheltered or foster children, victims of bullying or sexual harassment, gifted students and children of domestic-violence victims. The program can take up to 3% of enrolled students, and the income limit is set by regulation.",
+        "sources": [
+          "https://bvirtualogp.pr.gov/ogp/BVirtual/LeyesOrganicas/pdf/85-2018.pdf"
+        ],
+        "checked": "2026-11-26"
+      },
+      "application_window": null,
+      "official_site": null,
+      "schools_on_list": null,
+      "checked": "2026-11-26"
+    }
+  ],
+  "school_list": null,
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": false,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

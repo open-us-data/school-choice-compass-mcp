@@ -1,0 +1,321 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/dc/schools.json",
+    "html": "https://schoolchoicecompass.com/district-of-columbia/schools/",
+    "updated": "2026-11-11",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "DC",
+  "name": "District of Columbia",
+  "schools_on_list": 35,
+  "count": 26,
+  "scope": "Schools of the official list that have an indexed profile page. The list page names every school on the list.",
+  "source": {
+    "publisher": "Serving Our Children (DC OSP administrator)",
+    "school_year": null,
+    "retrieved": "2026-11-11",
+    "original": "https://servingourchildrendc.org/wp-content/uploads/2026/09/School-Directory-Sept-2026.pdf",
+    "archive_copy": false
+  },
+  "note": "Being on the list means the state accepted the school for a program; it says nothing about quality. Tuition is what the school published on its own website on the date shown; confirm with the school.",
+  "schools": [
+    {
+      "name": "Aidan Montessori School",
+      "city": "Washington",
+      "zip": "20008",
+      "grades": "K-6",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/aidan-montessori-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Annunciation Catholic School",
+      "city": "Washington",
+      "zip": "20016",
+      "grades": "K-8",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/annunciation-catholic-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Archbishop Carroll High School",
+      "city": "Washington",
+      "zip": "20017",
+      "grades": "9-12",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/archbishop-carroll-high-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Bishop John T. Walker School for Boys",
+      "city": "Washington",
+      "zip": "20020",
+      "grades": "K-6",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/bishop-john-t-walker-school-for-boys-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Cornerstone School",
+      "city": "Washington",
+      "zip": "20019",
+      "grades": "K-12",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/cornerstone-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Edmund Burke School",
+      "city": "Washington",
+      "zip": "20008",
+      "grades": "6-12",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/edmund-burke-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Georgetown Visitation Preparatory",
+      "city": "Washington",
+      "zip": "20007",
+      "grades": "9-12",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/georgetown-visitation-preparatory-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Gonzaga College High School",
+      "city": "Washington",
+      "zip": "20001",
+      "grades": "9-12",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/gonzaga-college-high-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Trinity School",
+      "city": "Washington",
+      "zip": "20007",
+      "grades": "K-8",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/holy-trinity-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Howard University Early Learning Program",
+      "city": "Washington",
+      "zip": "20059",
+      "grades": "K",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/howard-university-early-learning-program-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Kuumba Preparatory School of the Arts",
+      "city": "Washington",
+      "zip": "20032",
+      "grades": "K-12",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/kuumba-preparatory-school-of-the-arts-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Lowell School",
+      "city": "Washington",
+      "zip": "20012",
+      "grades": "K-8",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/lowell-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Milton Gottesman Jewish Day School of the Nation's Capital",
+      "city": "Washington",
+      "zip": "20011",
+      "grades": "K-8",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/milton-gottesman-jewish-day-school-of-the-nations-capital-washington/",
+      "tuition": []
+    },
+    {
+      "name": "National Presbyterian School",
+      "city": "Washington",
+      "zip": "20016",
+      "grades": "K-6",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/national-presbyterian-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Oak Grove Montessori",
+      "city": "Washington",
+      "zip": "20011",
+      "grades": "K-8",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/oak-grove-montessori-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Our Lady of Victory School",
+      "city": "Washington",
+      "zip": "20007",
+      "grades": "K-8",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/our-lady-of-victory-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Parkmont School",
+      "city": "Washington",
+      "zip": "20011",
+      "grades": "6-12",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/parkmont-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "San Miguel School",
+      "city": "Washington",
+      "zip": "20012",
+      "grades": "6-8",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/san-miguel-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Sheridan School",
+      "city": "Washington",
+      "zip": "20008",
+      "grades": "K-8",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/sheridan-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Sidwell Friends School",
+      "city": "Washington",
+      "zip": "20016",
+      "grades": "K-12",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/sidwell-friends-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "St. Anselm's Abbey School",
+      "city": "Washington",
+      "zip": "20017",
+      "grades": "6-12",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/st-anselms-abbey-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "St. Anthony School",
+      "city": "Washington",
+      "zip": "20017",
+      "grades": "K-8",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/st-anthony-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "St. John's College High School",
+      "city": "Washington",
+      "zip": "20015",
+      "grades": "9-12",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/st-johns-college-high-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Templeton Academy",
+      "city": "Washington",
+      "zip": "20001",
+      "grades": "6-12",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/templeton-academy-washington/",
+      "tuition": []
+    },
+    {
+      "name": "The Monroe School",
+      "city": "Washington",
+      "zip": "20017",
+      "grades": "6-12",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/the-monroe-school-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Washington Jesuit Academy",
+      "city": "Washington",
+      "zip": "20017",
+      "grades": "4-8",
+      "programs": [
+        "D.C. Opportunity Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/district-of-columbia/schools/washington-jesuit-academy-washington/",
+      "tuition": []
+    }
+  ]
+}

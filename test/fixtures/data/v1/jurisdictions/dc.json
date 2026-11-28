@@ -1,0 +1,95 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/dc.json",
+    "html": "https://schoolchoicecompass.com/district-of-columbia/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "DC",
+  "name": "District of Columbia",
+  "page": "https://schoolchoicecompass.com/district-of-columbia/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 1,
+    "programs_with_page": 1,
+    "schools_on_list": 35,
+    "school_profiles_indexed": 26,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "D.C. Opportunity Scholarship Program",
+      "short_name": "OSP",
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/district-of-columbia/opportunity-scholarship/",
+      "amount": {
+        "text": "For 2026-27, scholarships are worth up to $10,000 for elementary and middle school and up to $15,000 for high school.",
+        "sources": [
+          "https://servingourchildrendc.org/"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "District of Columbia residents from a household that gets SNAP food benefits or has income at or below 185% of the poverty line. Students who took part the year before can stay with income up to 300% of the poverty line.",
+        "sources": [
+          "https://code.dccouncil.gov/us/dc/council/code/sections/38-1853.13"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "The application for 2027-28 is open; the program site does not show a closing date.",
+        "sources": [
+          "https://servingourchildrendc.org/"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://servingourchildrendc.org/",
+      "schools_on_list": 35,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 35,
+    "source": {
+      "publisher": "Serving Our Children (DC OSP administrator)",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://servingourchildrendc.org/wp-content/uploads/2026/09/School-Directory-Sept-2026.pdf",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/district-of-columbia/schools/",
+    "school_profiles_indexed": 26,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/dc/schools.json"
+  },
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": false,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

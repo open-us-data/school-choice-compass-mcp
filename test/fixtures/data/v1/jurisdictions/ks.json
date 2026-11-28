@@ -1,0 +1,209 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ks.json",
+    "html": "https://schoolchoicecompass.com/kansas/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "KS",
+  "name": "Kansas",
+  "page": "https://schoolchoicecompass.com/kansas/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 1,
+    "programs_with_page": 1,
+    "schools_on_list": 152,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 16
+  },
+  "programs": [
+    {
+      "name": "Tax Credit for Low Income Students Scholarship Program",
+      "short_name": "TCLISSP",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/kansas/tax-credit-scholarship/",
+      "amount": {
+        "text": "A student can get up to $8,000 in scholarships per school year. Donors get a Kansas tax credit of 75% of their gift, on gifts up to $500,000 a year, and all credits together are capped at $10 million a year.",
+        "sources": [
+          "https://ksrevisor.gov/statutes/chapters/ch72/072_043_0053.html"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Kansas children from families with income at or below 250% of the federal poverty guidelines. In the first year, the child must have attended a Kansas public school in kindergarten to 8th grade the year before, or be eligible for public school and 7 or younger. Students who already received a scholarship can keep it until they graduate or turn 21.",
+        "sources": [
+          "https://ksrevisor.gov/statutes/chapters/ch72/072_043_0052.html"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://www.ksde.gov/student-success/access-and-opportunity-in-education/tax-credit-for-low-income-students-scholarship-program",
+      "schools_on_list": 152,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 152,
+    "source": {
+      "publisher": "Kansas Tax Credit for Low Income Students Scholarship Program - Participating Qualified Schools (Kansas State Department of Education)",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://www.ksde.gov/docs/default-source/sf/list-of-pqs-for-webpage---updated-october-2026.xlsx",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/kansas/schools/",
+    "school_profiles_indexed": 0,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ks/schools.json"
+  },
+  "scholarship_organizations": {
+    "source": {
+      "publisher": "Kansas State Department of Education",
+      "school_year": null,
+      "retrieved": "2026-11-26",
+      "original": "https://www.ksde.gov/docs/default-source/sf/sgo-directory-10132026.pdf",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/kansas/#scholarship-organizations",
+    "organizations": [
+      {
+        "name": "ACE Scholarships SGO, Kansas LLC",
+        "city": "Greenwood Village",
+        "state": "",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Catholic Education Foundation",
+        "city": "Kansas City",
+        "state": "KS",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Center for Behavioral and Academic Research",
+        "city": "Wichita",
+        "state": "KS",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Christian Faith Centre, Inc.",
+        "city": "Wichita",
+        "state": "KS",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Cornerstone Charitable Foundation",
+        "city": "Beloit",
+        "state": "KS",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Golden Belt Community Foundation",
+        "city": "Great Bend",
+        "state": "KS",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Kansas Lutheran Schools Scholarship Foundation, Inc.",
+        "city": "Topeka",
+        "state": "KS",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Prime Fit Youth Foundation SGO",
+        "city": "Wichita",
+        "state": "KS",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Renew Scholarships",
+        "city": "Vinton",
+        "state": "",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Renewanation",
+        "city": "Vinton",
+        "state": "",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Scholarship Granting Fund for Catholic Diocese of Salina",
+        "city": "Salina",
+        "state": "KS",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Scholarships for Catholic Schools, Inc.",
+        "city": "Dodge City",
+        "state": "KS",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "St. Paul Lutheran School Foundation",
+        "city": "Leavenworth",
+        "state": "KS",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Support for Catholic Schools, Inc.",
+        "city": "Wichita",
+        "state": "KS",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "The Independent School",
+        "city": "Wichita",
+        "state": "KS",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Word of Life Ministries and Schools Inc.",
+        "city": "Wichita",
+        "state": "KS",
+        "phone": null,
+        "website": null
+      }
+    ]
+  },
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": "https://schoolchoicecompass.com/federal-tax-credit/kansas/"
+  }
+}

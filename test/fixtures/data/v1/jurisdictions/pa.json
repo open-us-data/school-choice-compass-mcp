@@ -1,0 +1,1731 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/pa.json",
+    "html": "https://schoolchoicecompass.com/pennsylvania/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "PA",
+  "name": "Pennsylvania",
+  "page": "https://schoolchoicecompass.com/pennsylvania/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 2,
+    "programs_with_page": 2,
+    "schools_on_list": 405,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 228
+  },
+  "programs": [
+    {
+      "name": "Educational Improvement Tax Credit Program",
+      "short_name": "EITC",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/pennsylvania/eitc/",
+      "amount": {
+        "text": "Each scholarship organization sets its own scholarship amounts. Businesses that donate get a Pennsylvania tax credit of 75% of the donation, or 90% if they give the same amount two years in a row, up to $750,000 a year.",
+        "sources": [
+          "https://dced.pa.gov/programs/educational-improvement-tax-credit-program-eitc/"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Students whose household income is no more than $122,322 a year, plus $21,531 for each dependent in the household.",
+        "sources": [
+          "https://dced.pa.gov/programs/educational-improvement-tax-credit-program-eitc/"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://dced.pa.gov/programs/educational-improvement-tax-credit-program-eitc/",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Opportunity Scholarship Tax Credit Program",
+      "short_name": "OSTC",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/pennsylvania/ostc/",
+      "amount": {
+        "text": "For 2025-26 the largest scholarship is $8,500 for a student without special education needs and $15,000 for a special education student. The program page lists only 2025-26 figures.",
+        "sources": [
+          "https://dced.pa.gov/programs/opportunity-scholarship-tax-credit-program-ostc/"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2025-26"
+        ]
+      },
+      "eligibility": {
+        "text": "Students who live in the attendance area of a low-achieving public school (one of the lowest 15% of elementary or secondary schools, on a list the Department of Education publishes each year) and whose household income is no more than $122,322 plus $21,531 for each dependent.",
+        "sources": [
+          "https://www.pa.gov/agencies/education/programs-and-services/schools/school-services/opportunity-scholarship-tax-credit-program"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "Families apply to an opportunity scholarship organization. The Department of Education posts the list of participating schools by June 6 each year.",
+        "sources": [
+          "https://www.pa.gov/agencies/education/programs-and-services/schools/school-services/opportunity-scholarship-tax-credit-program"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://dced.pa.gov/programs/opportunity-scholarship-tax-credit-program-ostc/",
+      "schools_on_list": 405,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 405,
+    "source": {
+      "publisher": "Pennsylvania Department of Education",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/school-guidance-and-resources/opportunity-scholarship-tax-credit-program/2026-27%20sy%20list%20of%20schools%20that%20accept%20ostcp%20students.xlsx",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/pennsylvania/schools/",
+    "school_profiles_indexed": 0,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/pa/schools.json"
+  },
+  "scholarship_organizations": {
+    "source": {
+      "publisher": "Pennsylvania Department of Community and Economic Development",
+      "school_year": null,
+      "retrieved": "2026-11-26",
+      "original": "https://dced.pa.gov/wp-content/themes/business2015/csv/eitc_so_list.csv",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/pennsylvania/#scholarship-organizations",
+    "organizations": [
+      {
+        "name": "Abington Friends School",
+        "city": "Jenkintown",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.abingtonfriends.net"
+      },
+      {
+        "name": "Academy in Manayunk d/b/a AIM Academy",
+        "city": "Conshohocken",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.aimpa.org"
+      },
+      {
+        "name": "Academy of Notre Dame de Namur",
+        "city": "Villanova",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.ndapa.org"
+      },
+      {
+        "name": "ACSI Children's Education Fund d/b/a Children's Tuition Fund of Pennsylvania - SO",
+        "city": "Colorado Springs",
+        "state": "CO",
+        "phone": null,
+        "website": "https://www.childrenstuitionfund.org"
+      },
+      {
+        "name": "Agnes Irwin School",
+        "city": "Bryn Mawr",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.agnesirwin.org"
+      },
+      {
+        "name": "Aquinas Academy",
+        "city": "Gibsonia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.aquinasacademy-pittsburgh.org"
+      },
+      {
+        "name": "Armstrong County Community Foundation - SO",
+        "city": "Kittanning",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.servingtheheart.org"
+      },
+      {
+        "name": "Athletic Club of Fairhill Inc.",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.acfairhilll.com"
+      },
+      {
+        "name": "Benchmark School",
+        "city": "Media",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.benchmarkschool.org"
+      },
+      {
+        "name": "Berks County Community Foundation - SO",
+        "city": "Reading",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.bccf.org"
+      },
+      {
+        "name": "Blue & White Scholastic Foundation, Inc.",
+        "city": "Bangor",
+        "state": "PA",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Bravo Foundation, Inc. - SO",
+        "city": "Harrisburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.thebravofoundation.org"
+      },
+      {
+        "name": "Bridge Educational Foundation - SO",
+        "city": "Harrisburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.bridgeedu.org"
+      },
+      {
+        "name": "Bryn Athyn Church of the New Jerusalem",
+        "city": "Bryn Athyn",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.brynathynchurch.org"
+      },
+      {
+        "name": "Buckingham Friends School",
+        "city": "Lahaska",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.bfs.org"
+      },
+      {
+        "name": "Business Leadership Organized for Catholic Schools (BLOCS) - SO",
+        "city": "King of Prussia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.blocs.org"
+      },
+      {
+        "name": "Buxmont Academy - SO",
+        "city": "Bethlehem",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.csfbuxmont.org"
+      },
+      {
+        "name": "Byerschool Foundation - SO",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.byerschool.org"
+      },
+      {
+        "name": "C.B. Community Schools",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.communityschools.org"
+      },
+      {
+        "name": "Calvary Christian Academy - SO",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.cca.ccphilly.org"
+      },
+      {
+        "name": "Camphill Special School, Inc.",
+        "city": "Glenmoore",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.camphillschool.org/"
+      },
+      {
+        "name": "Carnegie Mellon University - SO",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.cmu.edu/dietrich/psychology/cs/index.html"
+      },
+      {
+        "name": "Carroll Patriot Educational Fund",
+        "city": "Radnor",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.jcarroll.org"
+      },
+      {
+        "name": "Center School",
+        "city": "Abington",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.centerschoolpa.org"
+      },
+      {
+        "name": "Central Pennsylvania Scholarship Fund - SO",
+        "city": "Tyrone",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.pennsylvaniaeitc.org"
+      },
+      {
+        "name": "Chabad Jewish Scholarship Foundation - SO",
+        "city": "Fort Washington",
+        "state": "PA",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Chabad Lubavitch of Chester County - SO",
+        "city": "Devon",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.jewishchestercounty.com"
+      },
+      {
+        "name": "Children First America Delaware County - SO",
+        "city": "Chester",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.cfadelco.org"
+      },
+      {
+        "name": "Children's Scholarship Fund of Pennsylvania - SO",
+        "city": "Clarion",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.csfofpa.org"
+      },
+      {
+        "name": "Children's Scholarship Fund Philadelphia - SO",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.csfphiladelphia.org"
+      },
+      {
+        "name": "Christian Life Academy Scholarship Fund - SO",
+        "city": "Seneca",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.christianlifeacademy.org"
+      },
+      {
+        "name": "Christian School Association of Greater Harrisburg, Inc.",
+        "city": "Harrisburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.csagh.org"
+      },
+      {
+        "name": "Christian School Association of York - SO",
+        "city": "York",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.csyonline.com"
+      },
+      {
+        "name": "Commonwealth Charitable Management, Inc. - SO",
+        "city": "Montrose",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.commonwealthcharitable.org"
+      },
+      {
+        "name": "Community Country Day School",
+        "city": "Erie",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.ccdserie.com"
+      },
+      {
+        "name": "Community Foundation of Fayette County - SO",
+        "city": "Uniontown",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.cffayettepa.org"
+      },
+      {
+        "name": "Community Foundation of Greene County - SO",
+        "city": "Waynesburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.cfgcpa.org"
+      },
+      {
+        "name": "Community Foundation of Western PA and Eastern OH - SO",
+        "city": "Sharon",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.comm-foundation.org"
+      },
+      {
+        "name": "Community Partnership School - SO",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.communitypartnershipschool.org"
+      },
+      {
+        "name": "Comprehensive Learning Center, Inc. - SO",
+        "city": "Warminster",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.clcschoolprograms.org"
+      },
+      {
+        "name": "Cornerstone Christian Academy",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.wearecornerstone.com"
+      },
+      {
+        "name": "Crispus Attucks Association, Inc. - SO",
+        "city": "York",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.crispusattucks.org"
+      },
+      {
+        "name": "Cristo Rey Philadelphia High School",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.cristoreyphiladelphia.org"
+      },
+      {
+        "name": "Crossroads Foundation",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.crossroadsfoundation.org"
+      },
+      {
+        "name": "Dayspring Christian Academy - SO",
+        "city": "Mountville",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.dayspringchristian.com"
+      },
+      {
+        "name": "Delaware Valley Friends School",
+        "city": "Paoli",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.dvfriends.org"
+      },
+      {
+        "name": "dePaul School in Northeastern Pennsylvania",
+        "city": "Scranton",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.depaulschoolnepa.org"
+      },
+      {
+        "name": "Devon Preparatory School",
+        "city": "Devon",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.devonprep.com"
+      },
+      {
+        "name": "Diocese of Scranton Scholarship Foundation - SO",
+        "city": "Scranton",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.dioceseofscranton.org"
+      },
+      {
+        "name": "Discovery MI Preschool d/b/a Discovery Montessori",
+        "city": "Scranton",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.discoverypa.org"
+      },
+      {
+        "name": "Drexel Neumann Academy",
+        "city": "Chester",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.drexelneumannacademy.net"
+      },
+      {
+        "name": "Eastern Pennsylvania Scholarship Foundation - Diocese of Allentown - SO",
+        "city": "Allentown",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.allentowndiocese.org"
+      },
+      {
+        "name": "Erie Day School, Inc. - SO",
+        "city": "Erie",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.eriedayschool.org"
+      },
+      {
+        "name": "Evangelical Lutheran Church in America - SO",
+        "city": "Erie",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.luthermemorialacademy.org"
+      },
+      {
+        "name": "Everence Foundation, Inc. d/b/a Mennonite Foundation - SO",
+        "city": "Goshen",
+        "state": "IN",
+        "phone": null,
+        "website": "https://www.everence.com"
+      },
+      {
+        "name": "Extra Mile Education Foundation, Inc.",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.extramilefdn.org"
+      },
+      {
+        "name": "Faith Builders Educational Programs, Inc. - SO",
+        "city": "Guys Mills",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.fbscholarship.org"
+      },
+      {
+        "name": "Faith Christian School Association of Monroe County, Inc.",
+        "city": "Roseto",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.fcslions.org"
+      },
+      {
+        "name": "Falk Laboratory School of the University of Pittsburgh",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.falkschool.pitt.edu/"
+      },
+      {
+        "name": "Family Choice Scholarship Program of the PA Family Institute - SO",
+        "city": "Harrisburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.myfamilychoice.org"
+      },
+      {
+        "name": "First Regular Baptist Church of Northumberland",
+        "city": "Northumberland",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.norrychristian.net"
+      },
+      {
+        "name": "First Tee Greater Philadelphia - SO",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.firstteephiladelphia.org"
+      },
+      {
+        "name": "Foundation for Catholic Education - SO",
+        "city": "West Chester",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.foundationforcatholiceducation.org"
+      },
+      {
+        "name": "Foundation for Jewish Day Schools of Greater Philadelphia - SO",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.jewishphilly.org"
+      },
+      {
+        "name": "Frankford Friends School",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.frankfordfriends.org"
+      },
+      {
+        "name": "French International School of Philadelphia - SO",
+        "city": "Bala Cynwyd",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.frenchschoolphila.org"
+      },
+      {
+        "name": "Friends Council on Education - SO",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.friendscouncil.org"
+      },
+      {
+        "name": "Friends School Haverford - SO",
+        "city": "Haverford",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.friendshaverford.org"
+      },
+      {
+        "name": "Friends Select School",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.friends-select.org"
+      },
+      {
+        "name": "Friends' Central School",
+        "city": "Wynnewood",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.friendscentral.org"
+      },
+      {
+        "name": "Fund for Girard College",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.girardcollege.edu/support/fund/"
+      },
+      {
+        "name": "Fund for the Advancement of Minorities through Education, Inc. (FAME)",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.famefund.org"
+      },
+      {
+        "name": "George Junior Republic - SO",
+        "city": "Grove City",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.GJR.org"
+      },
+      {
+        "name": "George School",
+        "city": "Newtown",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.georgeschool.org"
+      },
+      {
+        "name": "Germantown Academy (Public School of Germantown) - SO",
+        "city": "Fort Washington",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.germantownacademy.net"
+      },
+      {
+        "name": "Gesu School, Inc. - SO",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.gesuschool.org"
+      },
+      {
+        "name": "Gladwyne Montessori School - SO",
+        "city": "Gladwyne",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.gladwyne.org"
+      },
+      {
+        "name": "Goals and Assists Foundation",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.sniderhockey.org"
+      },
+      {
+        "name": "Greene Street Friends School - SO",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.greenestreetfriends.org"
+      },
+      {
+        "name": "Greene Towne School - SO",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.gtms.org"
+      },
+      {
+        "name": "Grier Foundation d/b/a Grier School",
+        "city": "Tyrone",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.grier.org"
+      },
+      {
+        "name": "Gwynedd Mercy Academy High School",
+        "city": "Lower Gwynedd",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.gmahs.org"
+      },
+      {
+        "name": "Harrisburg Academy",
+        "city": "Wormleysburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.harrisburgacademy.org"
+      },
+      {
+        "name": "Heritage Community Initiatives - SO",
+        "city": "Braddock",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.heritageserves.org"
+      },
+      {
+        "name": "High Point Classical Academy",
+        "city": "Larksville",
+        "state": "PA",
+        "phone": null,
+        "website": "https://highpointclassicalacademy.com"
+      },
+      {
+        "name": "Hill School",
+        "city": "Pottstown",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.thehill.org"
+      },
+      {
+        "name": "HMS School for Children with Cerebral Palsy",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.hmsschool.org"
+      },
+      {
+        "name": "Holy Child Academy - SO",
+        "city": "Drexel Hill",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.holychildacademy.com"
+      },
+      {
+        "name": "Holy Child School at Rosemont - SO",
+        "city": "Bryn Mawr",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.rosemontschool.org"
+      },
+      {
+        "name": "Holy Family Foundation - SO",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.hfi-pgh.org"
+      },
+      {
+        "name": "Hope Ignites Pittsburgh",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.hopeignitespittsburgh.org"
+      },
+      {
+        "name": "Hope Partnership for Education",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.hope-partnership.org"
+      },
+      {
+        "name": "House of Hope York, PA",
+        "city": "Jacobus",
+        "state": "PA",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "IFA Foundation",
+        "city": "Fort Washington",
+        "state": "PA",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Imani Christian Academy - SO",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.imanipgh.org"
+      },
+      {
+        "name": "Independence Mission Schools",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://imsphila.org/"
+      },
+      {
+        "name": "Indian Creek Valley Christian Family and Children's Center - SO",
+        "city": "Champion",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.champion.org"
+      },
+      {
+        "name": "Jewish Community Alliance of Northeastern Pennsylvania - SO",
+        "city": "Kingston",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.jewishwilkes-barre.org"
+      },
+      {
+        "name": "Jewish Federation of the Lehigh Valley - SO",
+        "city": "Allentown",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.jewishlehighvalley.org"
+      },
+      {
+        "name": "Joey F. Casey Memorial Foundation",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.joeycasey.com"
+      },
+      {
+        "name": "Junior Achievement of Western PA - SO",
+        "city": "Bridgeville",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.jawesternpa.org"
+      },
+      {
+        "name": "Keystone Christian Education Association - SO",
+        "city": "Harrisburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://KCEA.com"
+      },
+      {
+        "name": "KidsPeace Corp.",
+        "city": "Schnecksville",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.kidspeace.com"
+      },
+      {
+        "name": "Kimberton Waldorf School - SO",
+        "city": "Phoenixville",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.kimberton.org"
+      },
+      {
+        "name": "Kiskiminetas Springs School",
+        "city": "Saltsburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.kiski.org"
+      },
+      {
+        "name": "La Salle Academy",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.lasalleacademy.net"
+      },
+      {
+        "name": "La Salle College High School Scholarship Fund",
+        "city": "Wyndmoor",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.lschs.org"
+      },
+      {
+        "name": "Lancaster Country Day School - SO",
+        "city": "Lancaster",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.lancastercountryday.org"
+      },
+      {
+        "name": "Lancaster County Career & Technology Foundation - SO",
+        "city": "Mt. Joy",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.lcctf.org"
+      },
+      {
+        "name": "Lancaster County Christian School",
+        "city": "Lancaster",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.lccs.cc"
+      },
+      {
+        "name": "Lancaster Friends School - SO",
+        "city": "Lancaster",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.lancasterfriends.org"
+      },
+      {
+        "name": "Liguori Academy, Inc.",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.liguoriacademy.org"
+      },
+      {
+        "name": "Linden Hall School for Girls",
+        "city": "Lititz",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.lindenhall.org"
+      },
+      {
+        "name": "LOGAN Hope - SO",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.loganhope.org"
+      },
+      {
+        "name": "Logos Academy (Harrisburg) - SO",
+        "city": "Harrisburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.logosHBG.org"
+      },
+      {
+        "name": "Logos Academy Scholarship Organization",
+        "city": "York",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.logosyork.org"
+      },
+      {
+        "name": "LogosWorks d/b/a The Open Door Scholarship Fund - SO",
+        "city": "York",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.logosyork.org"
+      },
+      {
+        "name": "Londonderry School - SO",
+        "city": "Harrisburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.thelondonderryschool.org"
+      },
+      {
+        "name": "Lycoming Learning Group d/b/a Fern Hill School - SO",
+        "city": "Milton",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.fernhillschoolpa.org"
+      },
+      {
+        "name": "Malvern Preparatory School",
+        "city": "Malvern",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.malvernprep.org"
+      },
+      {
+        "name": "McGlynn Center",
+        "city": "Wilkes-Barre",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.mcglynncenter.org"
+      },
+      {
+        "name": "Meadowbrook Christian School Scholarship Organization K-12",
+        "city": "Milton",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.mcslions.org"
+      },
+      {
+        "name": "Media-Providence Friends School, Inc. - SO",
+        "city": "Media",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.mpfs.org"
+      },
+      {
+        "name": "Mercersburg Academy",
+        "city": "Mercersburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.mercersburg.edu"
+      },
+      {
+        "name": "Mercy Vocational High School",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.mercyvocational.org"
+      },
+      {
+        "name": "Mercyhurst Preparatory School",
+        "city": "Erie",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.mpslakers.com"
+      },
+      {
+        "name": "Merion Mercy Academy",
+        "city": "Merion Station",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.merion-mercy.com"
+      },
+      {
+        "name": "Michael P. Selvaggio Memorial Foundation",
+        "city": "Bethlehem",
+        "state": "PA",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "MMI Preparatory School",
+        "city": "Freeland",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.mmiprep.org"
+      },
+      {
+        "name": "Montessori Academy of Chambersburg - SO",
+        "city": "Chambersburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.montacad.org"
+      },
+      {
+        "name": "Montessori Academy of Lancaster - SO",
+        "city": "Lancaster",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.montlanc.com"
+      },
+      {
+        "name": "Montgomery County Scholarships, Inc. - SO",
+        "city": "Jenkintown",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.pataxcredits.org/"
+      },
+      {
+        "name": "Moravian Academy",
+        "city": "Bethlehem",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.moravianacademy.org"
+      },
+      {
+        "name": "Mount Saint Joseph Academy",
+        "city": "Flourtown",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.msjacad.org"
+      },
+      {
+        "name": "Nativity School of Harrisburg",
+        "city": "Harrisburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.nativityharrisburg.org"
+      },
+      {
+        "name": "NativityMiguel School of Scranton",
+        "city": "Scranton",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.nativitymiguelscranton.org"
+      },
+      {
+        "name": "Neumann Scholarship Foundation - SO",
+        "city": "Harrisburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.hbgdiocese.org"
+      },
+      {
+        "name": "New School Montessori - SO",
+        "city": "Lancaster",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.newschool.net"
+      },
+      {
+        "name": "Newtown Friends School",
+        "city": "Newtown",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.newtownfriends.org"
+      },
+      {
+        "name": "OnFire Youth Ministries, Inc. - SO",
+        "city": "Myerstown",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.onfireyouthministry.org"
+      },
+      {
+        "name": "Our Lady of the Sacred Heart High School",
+        "city": "Coraopolis",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.olsh.org"
+      },
+      {
+        "name": "Our Promise Inc.",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "PA Youth Scholarship Fund",
+        "city": "Harleysville",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.payouthscholarships.com"
+      },
+      {
+        "name": "Pen Ryn School",
+        "city": "Fairless Hills",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.penryn.org"
+      },
+      {
+        "name": "Penn-Mont Academy - SO",
+        "city": "Hollidaysburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.pennmontacademy.com"
+      },
+      {
+        "name": "Penngift Foundation, Inc. - SO",
+        "city": "Elverson",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.penngift.org"
+      },
+      {
+        "name": "Perkiomen School",
+        "city": "Pennsburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.perkiomen.org"
+      },
+      {
+        "name": "Phase 4 Learning Center, Inc. - SO",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.phase4learningcenter.org"
+      },
+      {
+        "name": "Philadelphia Christian Center",
+        "city": "Bensalem",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.pccaog.org"
+      },
+      {
+        "name": "Philadelphia School of Democracy, Inc.",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.phillyfreeschool.org"
+      },
+      {
+        "name": "Pittsburgh Jewish Educational Improvement Foundation",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.jewishpgh.org"
+      },
+      {
+        "name": "PJHS Scholarship Organization (St. Joe's Prep & Scranton Prep)",
+        "city": "Scranton",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.scrantonprep.com"
+      },
+      {
+        "name": "Plymouth Meeting Friends School - SO",
+        "city": "Plymouth Meeting",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.pmfs1780.org"
+      },
+      {
+        "name": "Pocono Mountains United Way - SO",
+        "city": "Stroudsburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.poconounitedway.org"
+      },
+      {
+        "name": "Poise Foundation - SO",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.poisefoundation.org"
+      },
+      {
+        "name": "Quaker School at Horsham",
+        "city": "Horsham",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.quakerschool.org"
+      },
+      {
+        "name": "Revolution School Corporation",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.revolutionschool.org"
+      },
+      {
+        "name": "Sacred Heart Academy Bryn Mawr",
+        "city": "Bryn Mawr",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.shabrynmawr.org"
+      },
+      {
+        "name": "Saint James School",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.stjamesphila.org"
+      },
+      {
+        "name": "Salvaggio Academy",
+        "city": "Allentown",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.salvaggioacademy.org"
+      },
+      {
+        "name": "Scholarship Partners Foundation - SO",
+        "city": "Greensburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.dioceseofgreensburg.org"
+      },
+      {
+        "name": "Scholastic Opportunity Scholarship Fund (SOS) - SO",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.diopitt.org"
+      },
+      {
+        "name": "Sewickley Academy",
+        "city": "Sewickley",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.sewickley.org"
+      },
+      {
+        "name": "Shady Side Academy - SO",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.shadysideacademy.org"
+      },
+      {
+        "name": "Silverback Educational Foundation for the Arts, Dance & Athletics - SO",
+        "city": "Newtown Square",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.silverback-sefada.org"
+      },
+      {
+        "name": "Solebury School",
+        "city": "New Hope",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.solebury.org"
+      },
+      {
+        "name": "Spanish Scholarship Fund",
+        "city": "Darby",
+        "state": "PA",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "Springside Chestnut Hill Academy",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.sch.org"
+      },
+      {
+        "name": "St. Edmund's Academy - SO",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.stedmunds.net"
+      },
+      {
+        "name": "St. Stephen's Episcopal School",
+        "city": "Harrisburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.sseschool.org"
+      },
+      {
+        "name": "State College Friends School - SO",
+        "city": "State College",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.scfriends.org"
+      },
+      {
+        "name": "Stratford Friends School",
+        "city": "Newtown Square",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.stratfordfriends.org"
+      },
+      {
+        "name": "Susquehanna Waldorf School - SO",
+        "city": "Marietta",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.susquehannawaldorf.org"
+      },
+      {
+        "name": "Talk Institute and School a/k/a Talk, Inc. - SO",
+        "city": "Newtown Square",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.talkinc.org"
+      },
+      {
+        "name": "The Baldwin School",
+        "city": "Bryn Mawr",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.baldwinschool.org"
+      },
+      {
+        "name": "The Campus Laboratory School of Carlow University - SO",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.carlow.edu/cls"
+      },
+      {
+        "name": "The Church Farm School",
+        "city": "Exton",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.gocfs.net"
+      },
+      {
+        "name": "The Circle School - SO",
+        "city": "Harrisburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.circleschool.org"
+      },
+      {
+        "name": "The Concept School",
+        "city": "Westtown",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.theconceptschool.org"
+      },
+      {
+        "name": "The Ellis School - SO",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.theellisschool.org"
+      },
+      {
+        "name": "The Episcopal Academy",
+        "city": "Newtown Square",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.episcopalacademy.org"
+      },
+      {
+        "name": "The Glen Montessori School - SO",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.glenmontessori.org"
+      },
+      {
+        "name": "The Grayson School - SO",
+        "city": "Radnor",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.thegraysonschool.org"
+      },
+      {
+        "name": "The Haverford School - SO",
+        "city": "Haverford",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.haverford.org"
+      },
+      {
+        "name": "The Hill Top Preparatory School, Inc.",
+        "city": "Bryn Mawr",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.hilltopprep.org"
+      },
+      {
+        "name": "The Hillside School",
+        "city": "Macungie",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.hillsideschool.org"
+      },
+      {
+        "name": "The Janus School",
+        "city": "Mount Joy",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.thejanusschool.org"
+      },
+      {
+        "name": "The Joshua Group - SO",
+        "city": "Harrisburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.joshuagroup.org"
+      },
+      {
+        "name": "The Learning Lamp, Inc. - SO",
+        "city": "Johnstown",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.thelearninglamp.org"
+      },
+      {
+        "name": "The Meadowbrook School - SO",
+        "city": "Meadowbrook",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.themeadowbrookschool.org"
+      },
+      {
+        "name": "The Neighborhood Academy - SO",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.theneighborhoodacademy.org"
+      },
+      {
+        "name": "The Phelps School",
+        "city": "Malvern",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.thephelpsschool.org"
+      },
+      {
+        "name": "The Samuel School - SO",
+        "city": "Camp Hill",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.samuelschool.com"
+      },
+      {
+        "name": "The School at McGuire Memorial - SO",
+        "city": "Moon Township",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.mcguirememorial.org"
+      },
+      {
+        "name": "The School in Rose Valley - SO",
+        "city": "Rose Valley",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.theschoolinrosevalley.org"
+      },
+      {
+        "name": "The Shipley School",
+        "city": "Bryn Mawr",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.shipleyschool.org"
+      },
+      {
+        "name": "The Swain School, Inc. - SO",
+        "city": "Allentown",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.moravianacademy.org"
+      },
+      {
+        "name": "The Vista School - SO",
+        "city": "Hershey",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.thevistaschool.org"
+      },
+      {
+        "name": "The Woodlynde School Corporation",
+        "city": "Strafford",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.woodlynde.org"
+      },
+      {
+        "name": "Tom Johnson Boys Academy d/b/a Mon Valley Boys Academy",
+        "city": "West Mifflin",
+        "state": "PA",
+        "phone": null,
+        "website": "https://mytjba.org"
+      },
+      {
+        "name": "Trinity Lutheran Church & School - SO",
+        "city": "Wellsboro",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.trinitylutheranwellsboro.org"
+      },
+      {
+        "name": "United Disabilities Services",
+        "city": "Lancaster",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.udservices.org/school"
+      },
+      {
+        "name": "United Way of Lackawanna and Wayne Counties - SO",
+        "city": "Scranton",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.uwlc.net"
+      },
+      {
+        "name": "United Way of Wyoming Valley - SO",
+        "city": "Wilkes-Barre",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.unitedwaywb.org"
+      },
+      {
+        "name": "Upland Country Day School",
+        "city": "Kennett Square",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.uplandcds.org"
+      },
+      {
+        "name": "Valley School of Ligonier",
+        "city": "Ligonier",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.valleyschoolofligonier.org"
+      },
+      {
+        "name": "Villa Joseph Marie High School",
+        "city": "Holland",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.vjmhs.org"
+      },
+      {
+        "name": "Villa Maria Academy (Malvern)",
+        "city": "Malvern",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.vmahs.org"
+      },
+      {
+        "name": "Villa Maria Academy Lower School",
+        "city": "Malvern",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.villamaria.org"
+      },
+      {
+        "name": "Villa Maria Cathedral Preparatory Catholic School System",
+        "city": "Erie",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.cathedralprep.com"
+      },
+      {
+        "name": "Waldorf School of Pittsburgh",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.waldorfpittsburgh.org"
+      },
+      {
+        "name": "Waldron Mercy Academy",
+        "city": "Merion Station",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.waldronmercy.org"
+      },
+      {
+        "name": "Washington County Community Foundation - SO",
+        "city": "Eighty Four",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.wccf.net"
+      },
+      {
+        "name": "Water Street Ministries - SO",
+        "city": "Lancaster",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.wsm.org"
+      },
+      {
+        "name": "Watson Institute - SO",
+        "city": "Sewickley",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.thewatsoninstitute.org"
+      },
+      {
+        "name": "West Chester Friends School - SO",
+        "city": "West Chester",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.wcfriends.org"
+      },
+      {
+        "name": "Western Pennsylvania Montessori School - SO",
+        "city": "Allison Park",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.wpms.edu"
+      },
+      {
+        "name": "Westtown School",
+        "city": "West Chester",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.westtown.edu"
+      },
+      {
+        "name": "William Penn Charter School - SO",
+        "city": "Philadelphia",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.penncharter.com"
+      },
+      {
+        "name": "Winchester Thurston School - SO",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.winchesterthurston.org"
+      },
+      {
+        "name": "WPA K-12 Education Scholarship Fund",
+        "city": "Butler",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.cmawpa.org"
+      },
+      {
+        "name": "Wyoming Seminary - SO",
+        "city": "Kingston",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.wyomingseminary.org"
+      },
+      {
+        "name": "Wyoming Valley Children's Association - SO",
+        "city": "Forty Fort",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.wvcakids.org"
+      },
+      {
+        "name": "Wyoming Valley Montessori Association, Inc. - SO",
+        "city": "Kingston",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.wvms.org"
+      },
+      {
+        "name": "Yeshiva Academy of Harrisburg Foundation",
+        "city": "Harrisburg",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.silveracademypa.org"
+      },
+      {
+        "name": "Yeshiva Beth Moshe NEPA Jewish Educational Scholarship Fund",
+        "city": "Scranton",
+        "state": "PA",
+        "phone": null,
+        "website": null
+      },
+      {
+        "name": "York College of Pennsylvania - SO",
+        "city": "York",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.ycds.org"
+      },
+      {
+        "name": "YSC Academy",
+        "city": "Chester",
+        "state": "PA",
+        "phone": null,
+        "website": "https://www.yscacademy.com"
+      }
+    ]
+  },
+  "tuition": null,
+  "federal_credit": {
+    "participant": false,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

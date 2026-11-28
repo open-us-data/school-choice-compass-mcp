@@ -1,0 +1,55 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/dataset.json",
+    "html": "https://schoolchoicecompass.com/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "description": "Private school choice programs of U.S. states and territories (education savings accounts, vouchers, tax-credit scholarships, family tax credits, town tuitioning), the participating private schools that have a profile page, and the federal scholarship tax credit. Static files rebuilt with the site; no key.",
+  "totals": {
+    "jurisdictions": 36,
+    "programs": 79,
+    "programs_with_page": 67,
+    "school_lists_shown": 21,
+    "schools_on_lists": 9815,
+    "school_profiles_indexed": 3089,
+    "scholarship_organizations": 307,
+    "federal_credit_jurisdictions": 31
+  },
+  "files": [
+    {
+      "path": "jurisdictions.json",
+      "holds": "Every jurisdiction with a program: counts and links to its files."
+    },
+    {
+      "path": "jurisdictions/{code}.json",
+      "holds": "One jurisdiction ({code} = lowercase postal code, e.g. tx, dc, pr): programs with amount, eligibility and application window, each with its official source and check date; school list, scholarship organizations, published tuition, federal credit status."
+    },
+    {
+      "path": "jurisdictions/{code}/schools.json",
+      "holds": "Participating private schools that have an indexed profile page: town, ZIP, grades, programs, tuition the school publishes with its source. Only for jurisdictions whose official list is shown."
+    },
+    {
+      "path": "federal-credit.json",
+      "holds": "Federal scholarship tax credit (26 U.S.C. 25F): rules with sources, the IRS list of participating jurisdictions, timeline."
+    },
+    {
+      "path": "openapi.json",
+      "holds": "OpenAPI 3.1 description of these files."
+    }
+  ],
+  "openapi": "https://schoolchoicecompass.com/data/v1/openapi.json",
+  "api_catalog": "https://schoolchoicecompass.com/.well-known/api-catalog"
+}

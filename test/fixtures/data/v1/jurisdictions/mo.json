@@ -1,0 +1,79 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/mo.json",
+    "html": "https://schoolchoicecompass.com/missouri/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "MO",
+  "name": "Missouri",
+  "page": "https://schoolchoicecompass.com/missouri/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 1,
+    "programs_with_page": 1,
+    "schools_on_list": null,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Missouri Empowerment Scholarship Accounts Program (MOScholars)",
+      "short_name": "MOScholars",
+      "type": "tax-credit ESA",
+      "type_label": "Tax-credit education savings account",
+      "kind": "esa",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/missouri/moscholars/",
+      "amount": {
+        "text": "The scholarship is based on the State Adequacy Target, a per-student amount the state education department sets each year. Students with a current IEP (individualized education program) can get up to 175% of it, students learning English up to 160%, students eligible for free or reduced-price lunch up to 125%, and other students up to the target itself.",
+        "sources": [
+          "https://treasurer.mo.gov/pdfnew/ParentHandbook.pdf"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Missouri students with an IEP or a service plan dated within the last 36 months can apply. Other students need a household income no higher than 300% of the free and reduced-price lunch limit, and must also have spent at least one semester in public school in the last 12 months, be starting kindergarten or first grade, or be the sibling of a current recipient.",
+        "sources": [
+          "https://treasurer.mo.gov/MOScholars/FAQs"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "Families apply through a certified education assistance organization. The official pages do not publish a single application window for families.",
+        "sources": [
+          "https://www.treasurer.mo.gov/MOScholars/EAOs"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://treasurer.mo.gov/MOScholars/",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": null,
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": "https://schoolchoicecompass.com/federal-tax-credit/missouri/"
+  }
+}

@@ -1,0 +1,4409 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/in/schools.json",
+    "html": "https://schoolchoicecompass.com/indiana/schools/",
+    "updated": "2026-11-11",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "IN",
+  "name": "Indiana",
+  "schools_on_list": 468,
+  "count": 368,
+  "scope": "Schools of the official list that have an indexed profile page. The list page names every school on the list.",
+  "source": {
+    "publisher": "Indiana Department of Education",
+    "school_year": null,
+    "retrieved": "2026-11-11",
+    "original": "https://spreadsheets.google.com/feeds/download/spreadsheets/Export?key=1zxpMDUIQ6g3RcFGuiwncMlz6kYg-jiGC2u1uFpoULo0&exportFormat=xlsx&pli=1",
+    "archive_copy": false
+  },
+  "note": "Being on the list means the state accepted the school for a program; it says nothing about quality. Tuition is what the school published on its own website on the date shown; confirm with the school.",
+  "schools": [
+    {
+      "name": "Saint Mary School",
+      "city": "Alexandria",
+      "zip": "46001",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-mary-school-alexandria/",
+      "tuition": []
+    },
+    {
+      "name": "Anderson Christian School",
+      "city": "Anderson",
+      "zip": "46013",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/anderson-christian-school-anderson/",
+      "tuition": []
+    },
+    {
+      "name": "Cross Street Christian School",
+      "city": "Anderson",
+      "zip": "46011",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/cross-street-christian-school-anderson/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Cross School",
+      "city": "Anderson",
+      "zip": "46016",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/holy-cross-school-anderson/",
+      "tuition": []
+    },
+    {
+      "name": "Indiana Christian Academy",
+      "city": "Anderson",
+      "zip": "46012",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/indiana-christian-academy-anderson/",
+      "tuition": []
+    },
+    {
+      "name": "Liberty Christian Elementary",
+      "city": "Anderson",
+      "zip": "46012",
+      "grades": "PK-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/liberty-christian-elementary-anderson/",
+      "tuition": []
+    },
+    {
+      "name": "Liberty Christian School",
+      "city": "Anderson",
+      "zip": "46016",
+      "grades": "7-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/liberty-christian-school-anderson/",
+      "tuition": []
+    },
+    {
+      "name": "Lakewood Park Christian School",
+      "city": "Auburn",
+      "zip": "46706",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/lakewood-park-christian-school-auburn/",
+      "tuition": []
+    },
+    {
+      "name": "Fiat Classical Academy",
+      "city": "Aurora",
+      "zip": "47001",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/fiat-classical-academy-aurora/",
+      "tuition": []
+    },
+    {
+      "name": "Saint John Ev Lutheran School",
+      "city": "Aurora",
+      "zip": "47001",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-john-ev-lutheran-school-aurora/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Mary Elementary School",
+      "city": "Avilla",
+      "zip": "46710",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-mary-elementary-school-avilla/",
+      "tuition": []
+    },
+    {
+      "name": "Indy West Early Learning Center",
+      "city": "Avon",
+      "zip": "46123",
+      "grades": "PK-1",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/indy-west-early-learning-center-avon/",
+      "tuition": []
+    },
+    {
+      "name": "Our Shepherd Lutheran School",
+      "city": "Avon",
+      "zip": "46123",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/our-shepherd-lutheran-school-avon/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Louis School",
+      "city": "Batesville",
+      "zip": "47006",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-louis-school-batesville/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Vincent DePaul School",
+      "city": "Bedford",
+      "zip": "47421",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-vincent-depaul-school-bedford/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Name Catholic School",
+      "city": "Beech Grove",
+      "zip": "46107",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/holy-name-catholic-school-beech-grove/",
+      "tuition": []
+    },
+    {
+      "name": "Adventist Christian Elementary",
+      "city": "Bloomington",
+      "zip": "47408",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/adventist-christian-elementary-bloomington/",
+      "tuition": []
+    },
+    {
+      "name": "Clear Creek Christian School",
+      "city": "Bloomington",
+      "zip": "47403",
+      "grades": "K-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/clear-creek-christian-school-bloomington/",
+      "tuition": []
+    },
+    {
+      "name": "Covenant Christian School",
+      "city": "Bloomington",
+      "zip": "47401",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/covenant-christian-school-bloomington/",
+      "tuition": []
+    },
+    {
+      "name": "Lighthouse Christian Academy",
+      "city": "Bloomington",
+      "zip": "47403",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/lighthouse-christian-academy-bloomington/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Charles Borromeo School",
+      "city": "Bloomington",
+      "zip": "47401",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-charles-borromeo-school-bloomington/",
+      "tuition": []
+    },
+    {
+      "name": "Kingdom Academy of Bluffton Inc",
+      "city": "Bluffton",
+      "zip": "46714",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/kingdom-academy-of-bluffton-inc-bluffton/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Paul Lutheran School",
+      "city": "Bremen",
+      "zip": "46506",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-paul-lutheran-school-bremen/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Michael School",
+      "city": "Brookville",
+      "zip": "47012",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-michael-school-brookville/",
+      "tuition": []
+    },
+    {
+      "name": "Bethesda Christian School",
+      "city": "Brownsburg",
+      "zip": "46112",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/bethesda-christian-school-brownsburg/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Malachy School",
+      "city": "Brownsburg",
+      "zip": "46112",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-malachy-school-brownsburg/",
+      "tuition": []
+    },
+    {
+      "name": "Lutheran Central School",
+      "city": "Brownstown",
+      "zip": "47220",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/lutheran-central-school-brownstown/",
+      "tuition": []
+    },
+    {
+      "name": "Coram Deo Academy",
+      "city": "Carmel",
+      "zip": "46032",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/coram-deo-academy-carmel/",
+      "tuition": []
+    },
+    {
+      "name": "Northpoint Christian Academy",
+      "city": "Carmel",
+      "zip": "46280",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/northpoint-christian-academy-carmel/",
+      "tuition": []
+    },
+    {
+      "name": "Our Lady of Mt Carmel School",
+      "city": "Carmel",
+      "zip": "46032",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/our-lady-of-mt-carmel-school-carmel/",
+      "tuition": []
+    },
+    {
+      "name": "University High School of Indiana",
+      "city": "Carmel",
+      "zip": "46032",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/university-high-school-of-indiana-carmel/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Patrick School",
+      "city": "Chesterton",
+      "zip": "46304",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-patrick-school-chesterton/",
+      "tuition": []
+    },
+    {
+      "name": "Cicero Adventist School",
+      "city": "Cicero",
+      "zip": "46034",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/cicero-adventist-school-cicero/",
+      "tuition": []
+    },
+    {
+      "name": "Indiana Academy",
+      "city": "Cicero",
+      "zip": "46034",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/indiana-academy-cicero/",
+      "tuition": []
+    },
+    {
+      "name": "Our Lady of Providence High School",
+      "city": "Clarksville",
+      "zip": "47129",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/our-lady-of-providence-high-school-clarksville/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Anthony of Padua",
+      "city": "Clarksville",
+      "zip": "47129",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-anthony-of-padua-clarksville/",
+      "tuition": []
+    },
+    {
+      "name": "T.R.O.Y. Center",
+      "city": "Columbia City",
+      "zip": "46725",
+      "grades": "6-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/t-r-o-y-center-columbia-city/",
+      "tuition": []
+    },
+    {
+      "name": "ABC - Stewart School",
+      "city": "Columbus",
+      "zip": "47201",
+      "grades": "PK-6",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/abc-stewart-school-columbus/",
+      "tuition": []
+    },
+    {
+      "name": "Columbus Christian School",
+      "city": "Columbus",
+      "zip": "47201",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/columbus-christian-school-columbus/",
+      "tuition": []
+    },
+    {
+      "name": "Liberty Academy of Columbus",
+      "city": "Columbus",
+      "zip": "47201",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/liberty-academy-of-columbus-columbus/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Bartholomew School",
+      "city": "Columbus",
+      "zip": "47201",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-bartholomew-school-columbus/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Peter's Lutheran School",
+      "city": "Columbus",
+      "zip": "47201",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-peters-lutheran-school-columbus/",
+      "tuition": []
+    },
+    {
+      "name": "White Creek Lutheran School",
+      "city": "Columbus",
+      "zip": "47201",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/white-creek-lutheran-school-columbus/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Gabriel Catholic School",
+      "city": "Connersville",
+      "zip": "47331",
+      "grades": "PK-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-gabriel-catholic-school-connersville/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Joseph School",
+      "city": "Corydon",
+      "zip": "47112",
+      "grades": "PK-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-joseph-school-corydon/",
+      "tuition": []
+    },
+    {
+      "name": "Covington Christian School",
+      "city": "Covington",
+      "zip": "47932",
+      "grades": "PK-5",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/covington-christian-school-covington/",
+      "tuition": []
+    },
+    {
+      "name": "Indiana Horizon Academy",
+      "city": "Crown Point",
+      "zip": "46307",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/indiana-horizon-academy-crown-point/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Mary Catholic Comm School",
+      "city": "Crown Point",
+      "zip": "46307",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-mary-catholic-comm-school-crown-point/",
+      "tuition": []
+    },
+    {
+      "name": "Trinity Lutheran School",
+      "city": "Crown Point",
+      "zip": "46307",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/trinity-lutheran-school-crown-point/",
+      "tuition": []
+    },
+    {
+      "name": "Dana Christian School Corporation",
+      "city": "Dana",
+      "zip": "47847",
+      "grades": "PK-10",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/dana-christian-school-corporation-dana/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Joseph School",
+      "city": "Decatur",
+      "zip": "46733",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-joseph-school-decatur/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Peter - Immanuel Lutheran School",
+      "city": "Decatur",
+      "zip": "46733",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-peter-immanuel-lutheran-school-decatur/",
+      "tuition": []
+    },
+    {
+      "name": "Three Oaks Christian School",
+      "city": "Decatur",
+      "zip": "46733",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/three-oaks-christian-school-decatur/",
+      "tuition": []
+    },
+    {
+      "name": "DeMotte Christian Middle/High School",
+      "city": "Demotte",
+      "zip": "46310",
+      "grades": "6-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/demotte-christian-middle-high-school-demotte/",
+      "tuition": []
+    },
+    {
+      "name": "DeMotte Christian School",
+      "city": "Demotte",
+      "zip": "46310",
+      "grades": "PK-5",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/demotte-christian-school-demotte/",
+      "tuition": []
+    },
+    {
+      "name": "Illiana High School",
+      "city": "Dyer",
+      "zip": "46311",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/illiana-high-school-dyer/",
+      "tuition": []
+    },
+    {
+      "name": "St Stanislaus School",
+      "city": "East Chicago",
+      "zip": "46312",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/st-stanislaus-school-east-chicago/",
+      "tuition": []
+    },
+    {
+      "name": "Elkhart Christian Academy",
+      "city": "Elkhart",
+      "zip": "46517",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/elkhart-christian-academy-elkhart/",
+      "tuition": []
+    },
+    {
+      "name": "Genai Excellence Academy",
+      "city": "Elkhart",
+      "zip": "46516",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/genai-excellence-academy-elkhart/",
+      "tuition": []
+    },
+    {
+      "name": "St Thomas The Apostle School",
+      "city": "Elkhart",
+      "zip": "46514",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/st-thomas-the-apostle-school-elkhart/",
+      "tuition": []
+    },
+    {
+      "name": "St Vincent de Paul School",
+      "city": "Elkhart",
+      "zip": "46516",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/st-vincent-de-paul-school-elkhart/",
+      "tuition": []
+    },
+    {
+      "name": "The Crossing Educational Center",
+      "city": "Elkhart",
+      "zip": "46516",
+      "grades": "6-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/the-crossing-educational-center-elkhart/",
+      "tuition": []
+    },
+    {
+      "name": "The Early Learning Center at Hubbard Hill",
+      "city": "Elkhart",
+      "zip": "46517",
+      "grades": "PK-K",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/the-early-learning-center-at-hubbard-hill-elkhart/",
+      "tuition": []
+    },
+    {
+      "name": "Trinity Lutheran School",
+      "city": "Elkhart",
+      "zip": "46514",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/trinity-lutheran-school-elkhart/",
+      "tuition": []
+    },
+    {
+      "name": "Annuc Cthlc Sch @ Christ the King",
+      "city": "Evansville",
+      "zip": "47714",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/annuc-cthlc-sch-christ-the-king-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Annunciation Cthlc at Holy Spirit",
+      "city": "Evansville",
+      "zip": "47714",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/annunciation-cthlc-at-holy-spirit-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Corpus Christi School",
+      "city": "Evansville",
+      "zip": "47712",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/corpus-christi-school-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Evansville Adventist Academy",
+      "city": "Evansville",
+      "zip": "47710",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/evansville-adventist-academy-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Evansville Christian School",
+      "city": "Evansville",
+      "zip": "47715",
+      "grades": "7-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/evansville-christian-school-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Evansville Day School",
+      "city": "Evansville",
+      "zip": "47715",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/evansville-day-school-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Evansville Lutheran School",
+      "city": "Evansville",
+      "zip": "47711",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/evansville-lutheran-school-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Faithway Christian Academy",
+      "city": "Evansville",
+      "zip": "47714",
+      "grades": "PK-9",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/faithway-christian-academy-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Good Shepherd School",
+      "city": "Evansville",
+      "zip": "47715",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/good-shepherd-school-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Redeemer School",
+      "city": "Evansville",
+      "zip": "47710",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/holy-redeemer-school-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Rosary School",
+      "city": "Evansville",
+      "zip": "47715",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/holy-rosary-school-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Mater Dei High School",
+      "city": "Evansville",
+      "zip": "47720",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/mater-dei-high-school-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Micro School Powered by Huntington Learning Center of Evansville",
+      "city": "Evansville",
+      "zip": "47715",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/micro-school-powered-by-huntington-learning-center-of-evansville-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Reitz Memorial High School",
+      "city": "Evansville",
+      "zip": "47714",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/reitz-memorial-high-school-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Resurrection School",
+      "city": "Evansville",
+      "zip": "47720",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/resurrection-school-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Joseph Catholic School",
+      "city": "Evansville",
+      "zip": "47720",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-joseph-catholic-school-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "St. Benedict Cathedral School",
+      "city": "Evansville",
+      "zip": "47714",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/st-benedict-cathedral-school-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Westside Catholic School",
+      "city": "Evansville",
+      "zip": "47712",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/westside-catholic-school-evansville/",
+      "tuition": []
+    },
+    {
+      "name": "Eman Schools",
+      "city": "Fishers",
+      "zip": "46038",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/eman-schools-fishers/",
+      "tuition": []
+    },
+    {
+      "name": "Fishers Christian Academy",
+      "city": "Fishers",
+      "zip": "46038",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/fishers-christian-academy-fishers/",
+      "tuition": []
+    },
+    {
+      "name": "Mission Christian Academy",
+      "city": "Fishers",
+      "zip": "46038",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/mission-christian-academy-fishers/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Louis de Montfort School",
+      "city": "Fishers",
+      "zip": "46038",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-louis-de-montfort-school-fishers/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Mary of the Knobs Catholic School",
+      "city": "Floyds Knobs",
+      "zip": "47119",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-mary-of-the-knobs-catholic-school-floyds-knobs/",
+      "tuition": []
+    },
+    {
+      "name": "Aboite Christian School",
+      "city": "Fort Wayne",
+      "zip": "46818",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/aboite-christian-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Abundant Life Classical Academy",
+      "city": "Fort Wayne",
+      "zip": "46805",
+      "grades": "K-11",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/abundant-life-classical-academy-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Alyssum Montessori School",
+      "city": "Fort Wayne",
+      "zip": "46807",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/alyssum-montessori-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Ascension Lutheran School",
+      "city": "Fort Wayne",
+      "zip": "46835",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/ascension-lutheran-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Bishop Dwenger High School",
+      "city": "Fort Wayne",
+      "zip": "46825",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/bishop-dwenger-high-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Bishop Luers High School",
+      "city": "Fort Wayne",
+      "zip": "46816",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/bishop-luers-high-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Blackhawk Christian School",
+      "city": "Fort Wayne",
+      "zip": "46815",
+      "grades": "7-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/blackhawk-christian-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Blackhawk Christian School",
+      "city": "Fort Wayne",
+      "zip": "46815",
+      "grades": "K-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/blackhawk-christian-school-fort-wayne-46815/",
+      "tuition": []
+    },
+    {
+      "name": "Central Christian School",
+      "city": "Fort Wayne",
+      "zip": "46835",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/central-christian-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Chesterton Academy of Saint Scholastica",
+      "city": "Fort Wayne",
+      "zip": "46825",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/chesterton-academy-of-saint-scholastica-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Concordia Lutheran Elementary School",
+      "city": "Fort Wayne",
+      "zip": "46815",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/concordia-lutheran-elementary-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Concordia Lutheran High School",
+      "city": "Fort Wayne",
+      "zip": "46805",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/concordia-lutheran-high-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Cornerstone College Prep School",
+      "city": "Fort Wayne",
+      "zip": "46808",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/cornerstone-college-prep-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Emmanuel Christian School of Fort Wayne",
+      "city": "Fort Wayne",
+      "zip": "46814",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/emmanuel-christian-school-of-fort-wayne-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Emmanuel St. Michael Lutheran School",
+      "city": "Fort Wayne",
+      "zip": "46802",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/emmanuel-st-michael-lutheran-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Emmaus Lutheran School",
+      "city": "Fort Wayne",
+      "zip": "46804",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/emmaus-lutheran-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Cross Lutheran School",
+      "city": "Fort Wayne",
+      "zip": "46805",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/holy-cross-lutheran-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Lutheran South Unity School",
+      "city": "Fort Wayne",
+      "zip": "46807",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/lutheran-south-unity-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Martin Luther King Montessori School",
+      "city": "Fort Wayne",
+      "zip": "46816",
+      "grades": "PK-3",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/martin-luther-king-montessori-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Most Precious Blood School",
+      "city": "Fort Wayne",
+      "zip": "46808",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/most-precious-blood-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Our Lady School",
+      "city": "Fort Wayne",
+      "zip": "46835",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/our-lady-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Queen of Angels School",
+      "city": "Fort Wayne",
+      "zip": "46808",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/queen-of-angels-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Charles Borromeo School",
+      "city": "Fort Wayne",
+      "zip": "46815",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-charles-borromeo-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Elizabeth Ann Seton Catholic School",
+      "city": "Fort Wayne",
+      "zip": "46804",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-elizabeth-ann-seton-catholic-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Saint John The Baptist School",
+      "city": "Fort Wayne",
+      "zip": "46807",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-john-the-baptist-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Joseph Catholic - Fort Wayne",
+      "city": "Fort Wayne",
+      "zip": "46802",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-joseph-catholic-fort-wayne-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Jude Elementary School",
+      "city": "Fort Wayne",
+      "zip": "46805",
+      "grades": "KG-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-jude-elementary-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Paul Lutheran School",
+      "city": "Fort Wayne",
+      "zip": "46802",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-paul-lutheran-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Peter's Lutheran School",
+      "city": "Fort Wayne",
+      "zip": "46815",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-peters-lutheran-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Therese School",
+      "city": "Fort Wayne",
+      "zip": "46819",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-therese-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Vincent DePaul School",
+      "city": "Fort Wayne",
+      "zip": "46825",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-vincent-depaul-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "St Joseph Hessen Cassel Catholic School",
+      "city": "Fort Wayne",
+      "zip": "46816",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/st-joseph-hessen-cassel-catholic-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Suburban Bethlehem Lutheran School",
+      "city": "Fort Wayne",
+      "zip": "46818",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/suburban-bethlehem-lutheran-school-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "The Academic Conservatory at Project Ballet",
+      "city": "Fort Wayne",
+      "zip": "46805",
+      "grades": "46185.0",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/the-academic-conservatory-at-project-ballet-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Wild Roots Academy",
+      "city": "Fort Wayne",
+      "zip": "46802",
+      "grades": "K-6",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/wild-roots-academy-fort-wayne/",
+      "tuition": []
+    },
+    {
+      "name": "Sacred Heart School",
+      "city": "Fowler",
+      "zip": "47944",
+      "grades": "K-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/sacred-heart-school-fowler/",
+      "tuition": []
+    },
+    {
+      "name": "Frankfort Christian Academy",
+      "city": "Frankfort",
+      "zip": "46041",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/frankfort-christian-academy-frankfort/",
+      "tuition": []
+    },
+    {
+      "name": "Victory Christian Academy",
+      "city": "Frankfort",
+      "zip": "46041",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/victory-christian-academy-frankfort/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Rose of Lima School",
+      "city": "Franklin",
+      "zip": "46131",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-rose-of-lima-school-franklin/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Joseph School - Garrett",
+      "city": "Garrett",
+      "zip": "46738",
+      "grades": "PK-5",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-joseph-school-garrett-garrett/",
+      "tuition": []
+    },
+    {
+      "name": "Ambassador Christian Academy",
+      "city": "Gary",
+      "zip": "46408",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/ambassador-christian-academy-gary/",
+      "tuition": []
+    },
+    {
+      "name": "Israel School of Excellence",
+      "city": "Gary",
+      "zip": "46406",
+      "grades": "K-5",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/israel-school-of-excellence-gary/",
+      "tuition": []
+    },
+    {
+      "name": "Life Christian STEAM Academy",
+      "city": "Gary",
+      "zip": "46408",
+      "grades": "K-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/life-christian-steam-academy-gary/",
+      "tuition": []
+    },
+    {
+      "name": "Bethany Christian School",
+      "city": "Goshen",
+      "zip": "46526",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/bethany-christian-school-goshen/",
+      "tuition": []
+    },
+    {
+      "name": "Clinton Christian School",
+      "city": "Goshen",
+      "zip": "46528",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/clinton-christian-school-goshen/",
+      "tuition": []
+    },
+    {
+      "name": "Saint John the Evangelist",
+      "city": "Goshen",
+      "zip": "46526",
+      "grades": "PK-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-john-the-evangelist-goshen/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Pius X Catholic School",
+      "city": "Granger",
+      "zip": "46530",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-pius-x-catholic-school-granger/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Michael School",
+      "city": "Greenfield",
+      "zip": "46140",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-michael-school-greenfield/",
+      "tuition": []
+    },
+    {
+      "name": "Good Shepherd Christian Academy",
+      "city": "Greensburg",
+      "zip": "47240",
+      "grades": "PK-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/good-shepherd-christian-academy-greensburg/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Mary's School",
+      "city": "Greensburg",
+      "zip": "47240",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-marys-school-greensburg/",
+      "tuition": []
+    },
+    {
+      "name": "Greenwood Christian Academy",
+      "city": "Greenwood",
+      "zip": "46143",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/greenwood-christian-academy-greenwood/",
+      "tuition": []
+    },
+    {
+      "name": "Our Lady of the Greenwood School",
+      "city": "Greenwood",
+      "zip": "46143",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/our-lady-of-the-greenwood-school-greenwood/",
+      "tuition": []
+    },
+    {
+      "name": "Saints Francis and Clare Catholic School",
+      "city": "Greenwood",
+      "zip": "46143",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saints-francis-and-clare-catholic-school-greenwood/",
+      "tuition": []
+    },
+    {
+      "name": "Calumet Christian School",
+      "city": "Griffith",
+      "zip": "46319",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/calumet-christian-school-griffith/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Mary School",
+      "city": "Griffith",
+      "zip": "46319",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-mary-school-griffith/",
+      "tuition": []
+    },
+    {
+      "name": "Bishop Noll Institute",
+      "city": "Hammond",
+      "zip": "46327",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/bishop-noll-institute-hammond/",
+      "tuition": []
+    },
+    {
+      "name": "Hammond Riverside Christian School",
+      "city": "Hammond",
+      "zip": "46327",
+      "grades": "K-5",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/hammond-riverside-christian-school-hammond/",
+      "tuition": []
+    },
+    {
+      "name": "Israel School of Excellence Prep",
+      "city": "Hammond",
+      "zip": "46323",
+      "grades": "6-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/israel-school-of-excellence-prep-hammond/",
+      "tuition": []
+    },
+    {
+      "name": "Morning Star Academy",
+      "city": "Hammond",
+      "zip": "46323",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/morning-star-academy-hammond/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Casimir School",
+      "city": "Hammond",
+      "zip": "46327",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-casimir-school-hammond/",
+      "tuition": []
+    },
+    {
+      "name": "Saint John Bosco School",
+      "city": "Hammond",
+      "zip": "46324",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-john-bosco-school-hammond/",
+      "tuition": []
+    },
+    {
+      "name": "Saint James School",
+      "city": "Haubstadt",
+      "zip": "47639",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-james-school-haubstadt/",
+      "tuition": []
+    },
+    {
+      "name": "Saints Peter and Paul School",
+      "city": "Haubstadt",
+      "zip": "47639",
+      "grades": "PK-5",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saints-peter-and-paul-school-haubstadt/",
+      "tuition": []
+    },
+    {
+      "name": "Bible Baptist School",
+      "city": "Highland",
+      "zip": "46322",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/bible-baptist-school-highland/",
+      "tuition": []
+    },
+    {
+      "name": "Highland Christian School",
+      "city": "Highland",
+      "zip": "46322",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/highland-christian-school-highland/",
+      "tuition": []
+    },
+    {
+      "name": "Our Lady Of Grace School",
+      "city": "Highland",
+      "zip": "46322",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/our-lady-of-grace-school-highland/",
+      "tuition": []
+    },
+    {
+      "name": "Montessori Academy in the Oaks",
+      "city": "Hobart",
+      "zip": "46342",
+      "grades": "PK-3",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/montessori-academy-in-the-oaks-hobart/",
+      "tuition": []
+    },
+    {
+      "name": "Trinity Lutheran School",
+      "city": "Hobart",
+      "zip": "46342",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/trinity-lutheran-school-hobart/",
+      "tuition": []
+    },
+    {
+      "name": "Huntington Catholic School",
+      "city": "Huntington",
+      "zip": "46750",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/huntington-catholic-school-huntington/",
+      "tuition": []
+    },
+    {
+      "name": "Al-Haqq Foundation Academy",
+      "city": "Indianapolis",
+      "zip": "46254",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/al-haqq-foundation-academy-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Apogee School for the Gifted",
+      "city": "Indianapolis",
+      "zip": "46260",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/apogee-school-for-the-gifted-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Bishop Chatard High School",
+      "city": "Indianapolis",
+      "zip": "46220",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/bishop-chatard-high-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Brebeuf Jesuit Preparatory School",
+      "city": "Indianapolis",
+      "zip": "46268",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/brebeuf-jesuit-preparatory-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Burge Terrace Christian School",
+      "city": "Indianapolis",
+      "zip": "46239",
+      "grades": "PK-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/burge-terrace-christian-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Calvary Christian School",
+      "city": "Indianapolis",
+      "zip": "46227",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/calvary-christian-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Calvary Lutheran School",
+      "city": "Indianapolis",
+      "zip": "46227",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/calvary-lutheran-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Capitol City SDA Church School",
+      "city": "Indianapolis",
+      "zip": "46202",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/capitol-city-sda-church-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Cardinal Ritter High School",
+      "city": "Indianapolis",
+      "zip": "46222",
+      "grades": "7-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/cardinal-ritter-high-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Cathedral High School",
+      "city": "Indianapolis",
+      "zip": "46226",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/cathedral-high-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Central Catholic School",
+      "city": "Indianapolis",
+      "zip": "46203",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/central-catholic-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Central Christian Academy",
+      "city": "Indianapolis",
+      "zip": "46203",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/central-christian-academy-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Chapel Hill Christian School",
+      "city": "Indianapolis",
+      "zip": "46214",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/chapel-hill-christian-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Christ The King School",
+      "city": "Indianapolis",
+      "zip": "46220",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/christ-the-king-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Colonial Christian School",
+      "city": "Indianapolis",
+      "zip": "46240",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/colonial-christian-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Cornerstone Baptist Academy",
+      "city": "Indianapolis",
+      "zip": "46235",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/cornerstone-baptist-academy-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Covenant Christian High School",
+      "city": "Indianapolis",
+      "zip": "46214",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/covenant-christian-high-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Crosspointe Christian Academy",
+      "city": "Indianapolis",
+      "zip": "46234",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/crosspointe-christian-academy-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Curtis Wilson Primary School",
+      "city": "Indianapolis",
+      "zip": "46237",
+      "grades": "PK-6",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/curtis-wilson-primary-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Faith Community Christian School",
+      "city": "Indianapolis",
+      "zip": "46227",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/faith-community-christian-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Gray Road Christian School",
+      "city": "Indianapolis",
+      "zip": "46237",
+      "grades": "PK-6",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/gray-road-christian-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Guidance Islamic School",
+      "city": "Indianapolis",
+      "zip": "46278",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/guidance-islamic-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Hasten Hebrew Academy of Indianapolis",
+      "city": "Indianapolis",
+      "zip": "46260",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/hasten-hebrew-academy-of-indianapolis-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Heritage Christian School",
+      "city": "Indianapolis",
+      "zip": "46250",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/heritage-christian-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Angels Catholic School",
+      "city": "Indianapolis",
+      "zip": "46208",
+      "grades": "PK-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/holy-angels-catholic-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Cross Lutheran School",
+      "city": "Indianapolis",
+      "zip": "46236",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/holy-cross-lutheran-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Spirit School",
+      "city": "Indianapolis",
+      "zip": "46219",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/holy-spirit-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Horizon Christian School",
+      "city": "Indianapolis",
+      "zip": "46236",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/horizon-christian-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Immaculate Heart of Mary School",
+      "city": "Indianapolis",
+      "zip": "46220",
+      "grades": "KG-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/immaculate-heart-of-mary-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Indianapolis Junior Academy",
+      "city": "Indianapolis",
+      "zip": "46220",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/indianapolis-junior-academy-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Indianapolis Southside Christian Academy",
+      "city": "Indianapolis",
+      "zip": "46237",
+      "grades": "1-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/indianapolis-southside-christian-academy-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Indy West Christian School",
+      "city": "Indianapolis",
+      "zip": "46234",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/indy-west-christian-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "International Sch of IN (PK-5)",
+      "city": "Indianapolis",
+      "zip": "46208",
+      "grades": "PK-5",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/international-sch-of-in-pk-5-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "International School of Indiana (6-8)",
+      "city": "Indianapolis",
+      "zip": "46208",
+      "grades": "6-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/international-school-of-indiana-6-8-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "International School of Indiana High School (9-12)",
+      "city": "Indianapolis",
+      "zip": "46208",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/international-school-of-indiana-high-school-9-12-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Legacy Learning Center",
+      "city": "Indianapolis",
+      "zip": "46202",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/legacy-learning-center-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Lutheran High School",
+      "city": "Indianapolis",
+      "zip": "46237",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/lutheran-high-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "MTI School of Knowledge",
+      "city": "Indianapolis",
+      "zip": "46224",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/mti-school-of-knowledge-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "My Virtual Academy of Indiana",
+      "city": "Indianapolis",
+      "zip": "46202",
+      "grades": "46185.0",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/my-virtual-academy-of-indiana-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Nativity Catholic School",
+      "city": "Indianapolis",
+      "zip": "46239",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/nativity-catholic-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "OpenEd Academy of Indiana",
+      "city": "Indianapolis",
+      "zip": "46203",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/opened-academy-of-indiana-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Our Lady of Lourdes School",
+      "city": "Indianapolis",
+      "zip": "46219",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/our-lady-of-lourdes-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Providence Cristo Rey High School",
+      "city": "Indianapolis",
+      "zip": "46225",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/providence-cristo-rey-high-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Roncalli High School",
+      "city": "Indianapolis",
+      "zip": "46227",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/roncalli-high-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Anthony Catholic School",
+      "city": "Indianapolis",
+      "zip": "46222",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-anthony-catholic-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Barnabus School",
+      "city": "Indianapolis",
+      "zip": "46217",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-barnabus-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Christopher School",
+      "city": "Indianapolis",
+      "zip": "46224",
+      "grades": "PK-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-christopher-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Joan of Arc Catholic School",
+      "city": "Indianapolis",
+      "zip": "46205",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-joan-of-arc-catholic-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint John Ev Lutheran School",
+      "city": "Indianapolis",
+      "zip": "46203",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-john-ev-lutheran-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Jude Catholic School",
+      "city": "Indianapolis",
+      "zip": "46227",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-jude-catholic-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Lawrence School",
+      "city": "Indianapolis",
+      "zip": "46226",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-lawrence-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Luke School",
+      "city": "Indianapolis",
+      "zip": "46260",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-luke-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Mark School",
+      "city": "Indianapolis",
+      "zip": "46227",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-mark-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Matthew School",
+      "city": "Indianapolis",
+      "zip": "46220",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-matthew-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Michael Saint Gabriel Archangels School",
+      "city": "Indianapolis",
+      "zip": "46222",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-michael-saint-gabriel-archangels-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Monica School",
+      "city": "Indianapolis",
+      "zip": "46228",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-monica-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Philip Neri School",
+      "city": "Indianapolis",
+      "zip": "46201",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-philip-neri-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Pius X School",
+      "city": "Indianapolis",
+      "zip": "46240",
+      "grades": "KG-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-pius-x-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Roch Catholic School",
+      "city": "Indianapolis",
+      "zip": "46217",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-roch-catholic-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Simon the Apostle School",
+      "city": "Indianapolis",
+      "zip": "46238",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-simon-the-apostle-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Thomas Aquinas School",
+      "city": "Indianapolis",
+      "zip": "46208",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-thomas-aquinas-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Scecina Memorial High School",
+      "city": "Indianapolis",
+      "zip": "46201",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/scecina-memorial-high-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "School for Community Learning",
+      "city": "Indianapolis",
+      "zip": "46222",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/school-for-community-learning-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Shepherd Community Academy",
+      "city": "Indianapolis",
+      "zip": "46201",
+      "grades": "PK-5",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/shepherd-community-academy-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Smarty Pants Learning Academy",
+      "city": "Indianapolis",
+      "zip": "46216",
+      "grades": "K",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/smarty-pants-learning-academy-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "St. Therese Little Flower School",
+      "city": "Indianapolis",
+      "zip": "46201",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/st-therese-little-flower-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Suburban Christian School",
+      "city": "Indianapolis",
+      "zip": "46227",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/suburban-christian-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Takesprout Christian School",
+      "city": "Indianapolis",
+      "zip": "46218",
+      "grades": "PK-1",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/takesprout-christian-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "The CTM Academy",
+      "city": "Indianapolis",
+      "zip": "46260",
+      "grades": "7-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/the-ctm-academy-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "The Independence Academy",
+      "city": "Indianapolis",
+      "zip": "46278",
+      "grades": "46093.0",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/the-independence-academy-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "The Oaks Acacademy - Fall Creek",
+      "city": "Indianapolis",
+      "zip": "46205",
+      "grades": "K-5",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/the-oaks-acacademy-fall-creek-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "The Oaks Academy - Brookside",
+      "city": "Indianapolis",
+      "zip": "46218",
+      "grades": "K-5",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/the-oaks-academy-brookside-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "The Oaks Academy - Middle School",
+      "city": "Indianapolis",
+      "zip": "46202",
+      "grades": "PK, K, 6-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/the-oaks-academy-middle-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "TP Schools",
+      "city": "Indianapolis",
+      "zip": "46226",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/tp-schools-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Trinity Christian School",
+      "city": "Indianapolis",
+      "zip": "46201",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/trinity-christian-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Trinity Lutheran School",
+      "city": "Indianapolis",
+      "zip": "46219",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/trinity-lutheran-school-indianapolis/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Trinity Catholic School",
+      "city": "Jasper",
+      "zip": "47546",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/holy-trinity-catholic-school-jasper/",
+      "tuition": []
+    },
+    {
+      "name": "Sacred Heart Catholic School",
+      "city": "Jeffersonville",
+      "zip": "47130",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/sacred-heart-catholic-school-jeffersonville/",
+      "tuition": []
+    },
+    {
+      "name": "The King's Academy",
+      "city": "Jonesboro",
+      "zip": "46938",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/the-kings-academy-jonesboro/",
+      "tuition": []
+    },
+    {
+      "name": "Islamic Academy of Kendallville",
+      "city": "Kendallville",
+      "zip": "46755",
+      "grades": "K-7",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/islamic-academy-of-kendallville-kendallville/",
+      "tuition": []
+    },
+    {
+      "name": "St John Lutheran School",
+      "city": "Kendallville",
+      "zip": "46755",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/st-john-lutheran-school-kendallville/",
+      "tuition": []
+    },
+    {
+      "name": "Redeemer Lutheran School",
+      "city": "Kokomo",
+      "zip": "46902",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/redeemer-lutheran-school-kokomo/",
+      "tuition": []
+    },
+    {
+      "name": "Saints Joan of Arc & Patrick School",
+      "city": "Kokomo",
+      "zip": "46902",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saints-joan-of-arc-and-patrick-school-kokomo/",
+      "tuition": []
+    },
+    {
+      "name": "Central Catholic Jr-Sr High School",
+      "city": "Lafayette",
+      "zip": "47909",
+      "grades": "7-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/central-catholic-jr-sr-high-school-lafayette/",
+      "tuition": []
+    },
+    {
+      "name": "Faith Christian School",
+      "city": "Lafayette",
+      "zip": "47905",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/faith-christian-school-lafayette/",
+      "tuition": []
+    },
+    {
+      "name": "Lafayette Christian School",
+      "city": "Lafayette",
+      "zip": "47904",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/lafayette-christian-school-lafayette/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Boniface School",
+      "city": "Lafayette",
+      "zip": "47901",
+      "grades": "4-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-boniface-school-lafayette/",
+      "tuition": []
+    },
+    {
+      "name": "Saint James Lutheran School",
+      "city": "Lafayette",
+      "zip": "47901",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-james-lutheran-school-lafayette/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Lawrence Elementary School",
+      "city": "Lafayette",
+      "zip": "47904",
+      "grades": "K-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-lawrence-elementary-school-lafayette/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Mary Cathedral School",
+      "city": "Lafayette",
+      "zip": "47901",
+      "grades": "K-3",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-mary-cathedral-school-lafayette/",
+      "tuition": []
+    },
+    {
+      "name": "School Alive",
+      "city": "Lafayette",
+      "zip": "47909",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/school-alive-lafayette/",
+      "tuition": []
+    },
+    {
+      "name": "Saint John Lutheran School",
+      "city": "Lanesville",
+      "zip": "47136",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-john-lutheran-school-lanesville/",
+      "tuition": []
+    },
+    {
+      "name": "La Lumiere School",
+      "city": "LaPorte",
+      "zip": "46350",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/la-lumiere-school-laporte/",
+      "tuition": []
+    },
+    {
+      "name": "Saint John's Lutheran School",
+      "city": "LaPorte",
+      "zip": "46350",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-johns-lutheran-school-laporte/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Lawrence School",
+      "city": "Lawrenceburg",
+      "zip": "47025",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-lawrence-school-lawrenceburg/",
+      "tuition": []
+    },
+    {
+      "name": "Christian Academy of Madison",
+      "city": "Madison",
+      "zip": "47250",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/christian-academy-of-madison-madison/",
+      "tuition": []
+    },
+    {
+      "name": "Pope John XXIII Elementary School",
+      "city": "Madison",
+      "zip": "47250",
+      "grades": "PK-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/pope-john-xxiii-elementary-school-madison/",
+      "tuition": []
+    },
+    {
+      "name": "Shawe Memorial High School",
+      "city": "Madison",
+      "zip": "47250",
+      "grades": "7-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/shawe-memorial-high-school-madison/",
+      "tuition": []
+    },
+    {
+      "name": "Lakeview Christian School",
+      "city": "Marion",
+      "zip": "46953",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/lakeview-christian-school-marion/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Paul Parish School",
+      "city": "Marion",
+      "zip": "46952",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-paul-parish-school-marion/",
+      "tuition": []
+    },
+    {
+      "name": "Tabernacle Christian School",
+      "city": "Martinsville",
+      "zip": "46151",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/tabernacle-christian-school-martinsville/",
+      "tuition": []
+    },
+    {
+      "name": "Andrean High School",
+      "city": "Merrillville",
+      "zip": "46410",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/andrean-high-school-merrillville/",
+      "tuition": []
+    },
+    {
+      "name": "Aquinas School at St Andrew's",
+      "city": "Merrillville",
+      "zip": "46410",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/aquinas-school-at-st-andrews-merrillville/",
+      "tuition": []
+    },
+    {
+      "name": "Marquette Catholic High School",
+      "city": "Michigan City",
+      "zip": "46360",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/marquette-catholic-high-school-michigan-city/",
+      "tuition": []
+    },
+    {
+      "name": "Notre Dame Catholic School",
+      "city": "Michigan City",
+      "zip": "46360",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/notre-dame-catholic-school-michigan-city/",
+      "tuition": []
+    },
+    {
+      "name": "Queen Of All Saints School",
+      "city": "Michigan City",
+      "zip": "46360",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/queen-of-all-saints-school-michigan-city/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Stanislaus Kostka School",
+      "city": "Michigan City",
+      "zip": "46360",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-stanislaus-kostka-school-michigan-city/",
+      "tuition": []
+    },
+    {
+      "name": "Covenant Christian School",
+      "city": "Mishawaka",
+      "zip": "46545",
+      "grades": "PK-10",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/covenant-christian-school-mishawaka/",
+      "tuition": []
+    },
+    {
+      "name": "International Soccer Academy of America",
+      "city": "Mishawaka",
+      "zip": "46545",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/international-soccer-academy-of-america-mishawaka/",
+      "tuition": []
+    },
+    {
+      "name": "Marian High School",
+      "city": "Mishawaka",
+      "zip": "46544",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/marian-high-school-mishawaka/",
+      "tuition": []
+    },
+    {
+      "name": "Mishawaka Catholic School",
+      "city": "Mishawaka",
+      "zip": "46544",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/mishawaka-catholic-school-mishawaka/",
+      "tuition": []
+    },
+    {
+      "name": "New Vision Christian Academy",
+      "city": "Mishawaka",
+      "zip": "46545",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/new-vision-christian-academy-mishawaka/",
+      "tuition": []
+    },
+    {
+      "name": "Queen of Peace Catholic School",
+      "city": "Mishawaka",
+      "zip": "46544",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/queen-of-peace-catholic-school-mishawaka/",
+      "tuition": []
+    },
+    {
+      "name": "Saint John - Emmanuel Lutheran School",
+      "city": "Monroeville",
+      "zip": "46773",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-john-emmanuel-lutheran-school-monroeville/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Rose of Lima School",
+      "city": "Monroeville",
+      "zip": "46773",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-rose-of-lima-school-monroeville/",
+      "tuition": []
+    },
+    {
+      "name": "Mooresville Christian Academy",
+      "city": "Mooresville",
+      "zip": "46158",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/mooresville-christian-academy-mooresville/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Philip School",
+      "city": "Mount Vernon",
+      "zip": "47620",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-philip-school-mount-vernon/",
+      "tuition": []
+    },
+    {
+      "name": "St. Matthew School",
+      "city": "Mount Vernon",
+      "zip": "47620",
+      "grades": "K-5",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/st-matthew-school-mount-vernon/",
+      "tuition": []
+    },
+    {
+      "name": "Heritage Hall Christian School",
+      "city": "Muncie",
+      "zip": "47304",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/heritage-hall-christian-school-muncie/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Michael Catholic School",
+      "city": "Muncie",
+      "zip": "47303",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-michael-catholic-school-muncie/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Thomas More School",
+      "city": "Munster",
+      "zip": "46321",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-thomas-more-school-munster/",
+      "tuition": []
+    },
+    {
+      "name": "St Paul's Lutheran School",
+      "city": "Munster",
+      "zip": "46321",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/st-pauls-lutheran-school-munster/",
+      "tuition": []
+    },
+    {
+      "name": "Christian Academy of Indiana",
+      "city": "New Albany",
+      "zip": "47150",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/christian-academy-of-indiana-new-albany/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Family School",
+      "city": "New Albany",
+      "zip": "47150",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/holy-family-school-new-albany/",
+      "tuition": []
+    },
+    {
+      "name": "Our Lady of Perpetual Help School",
+      "city": "New Albany",
+      "zip": "47150",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/our-lady-of-perpetual-help-school-new-albany/",
+      "tuition": []
+    },
+    {
+      "name": "Central Lutheran School",
+      "city": "New Haven",
+      "zip": "46774",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/central-lutheran-school-new-haven/",
+      "tuition": []
+    },
+    {
+      "name": "Saint John the Baptist Catholic",
+      "city": "New Haven",
+      "zip": "46774",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-john-the-baptist-catholic-new-haven/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Louis Besancon Catholic School",
+      "city": "New Haven",
+      "zip": "46774",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-louis-besancon-catholic-school-new-haven/",
+      "tuition": []
+    },
+    {
+      "name": "Zion Lutheran School",
+      "city": "New Palestine",
+      "zip": "46163",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/zion-lutheran-school-new-palestine/",
+      "tuition": []
+    },
+    {
+      "name": "Evansville Christian School - Newburgh",
+      "city": "Newburgh",
+      "zip": "47630",
+      "grades": "PK-6 & 9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/evansville-christian-school-newburgh-newburgh/",
+      "tuition": []
+    },
+    {
+      "name": "Evansville Crescent School",
+      "city": "Newburgh",
+      "zip": "47630",
+      "grades": "K-1",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/evansville-crescent-school-newburgh/",
+      "tuition": []
+    },
+    {
+      "name": "Saint John the Baptist Catholic School",
+      "city": "Newburgh",
+      "zip": "47630",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-john-the-baptist-catholic-school-newburgh/",
+      "tuition": []
+    },
+    {
+      "name": "Guerin Catholic High School",
+      "city": "Noblesville",
+      "zip": "46062",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/guerin-catholic-high-school-noblesville/",
+      "tuition": []
+    },
+    {
+      "name": "Legacy Christian School",
+      "city": "Noblesville",
+      "zip": "46060",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/legacy-christian-school-noblesville/",
+      "tuition": []
+    },
+    {
+      "name": "Our Lady Of Grace School",
+      "city": "Noblesville",
+      "zip": "46060",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/our-lady-of-grace-school-noblesville/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Peter Lutheran School",
+      "city": "North Judson",
+      "zip": "46366",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-peter-lutheran-school-north-judson/",
+      "tuition": []
+    },
+    {
+      "name": "North Liberty Christian School",
+      "city": "North Liberty",
+      "zip": "46554",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/north-liberty-christian-school-north-liberty/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Mary's School",
+      "city": "North Vernon",
+      "zip": "47265",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-marys-school-north-vernon/",
+      "tuition": []
+    },
+    {
+      "name": "Oldenburg Academy",
+      "city": "Oldenburg",
+      "zip": "47036",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/oldenburg-academy-oldenburg/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Susanna School",
+      "city": "Plainfield",
+      "zip": "46168",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-susanna-school-plainfield/",
+      "tuition": []
+    },
+    {
+      "name": "Grace Baptist Christian School",
+      "city": "Plymouth",
+      "zip": "46563",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/grace-baptist-christian-school-plymouth/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Michael School",
+      "city": "Plymouth",
+      "zip": "46563",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-michael-school-plymouth/",
+      "tuition": []
+    },
+    {
+      "name": "Nativity of Our Savior School",
+      "city": "Portage",
+      "zip": "46368",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/nativity-of-our-savior-school-portage/",
+      "tuition": []
+    },
+    {
+      "name": "Portage Christian School",
+      "city": "Portage",
+      "zip": "46368",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/portage-christian-school-portage/",
+      "tuition": []
+    },
+    {
+      "name": "Jay County Christian Academy",
+      "city": "Portland",
+      "zip": "47371",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/jay-county-christian-academy-portland/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Joseph Catholic School",
+      "city": "Princeton",
+      "zip": "47670",
+      "grades": "PK-5",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-joseph-catholic-school-princeton/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Augustine School",
+      "city": "Rensselaer",
+      "zip": "47978",
+      "grades": "PK-5",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-augustine-school-rensselaer/",
+      "tuition": []
+    },
+    {
+      "name": "Community Christian School",
+      "city": "Richmond",
+      "zip": "47375",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/community-christian-school-richmond/",
+      "tuition": []
+    },
+    {
+      "name": "Seton Catholic High School",
+      "city": "Richmond",
+      "zip": "47374",
+      "grades": "7-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/seton-catholic-high-school-richmond/",
+      "tuition": []
+    },
+    {
+      "name": "Seton Catholic Intermediate School",
+      "city": "Richmond",
+      "zip": "47374",
+      "grades": "3-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/seton-catholic-intermediate-school-richmond/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Bernard Catholic School",
+      "city": "Rockport",
+      "zip": "47635",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-bernard-catholic-school-rockport/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Mary Elementary School",
+      "city": "Rushville",
+      "zip": "46173",
+      "grades": "PK-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-mary-elementary-school-rushville/",
+      "tuition": []
+    },
+    {
+      "name": "Forest Ridge Academy",
+      "city": "Schererville",
+      "zip": "46375",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/forest-ridge-academy-schererville/",
+      "tuition": []
+    },
+    {
+      "name": "Hammond Baptist Schools",
+      "city": "Schererville",
+      "zip": "46375",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/hammond-baptist-schools-schererville/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Michael School",
+      "city": "Schererville",
+      "zip": "46375",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-michael-school-schererville/",
+      "tuition": []
+    },
+    {
+      "name": "St John Paul II Catholic School",
+      "city": "Sellersburg",
+      "zip": "47172",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/st-john-paul-ii-catholic-school-sellersburg/",
+      "tuition": []
+    },
+    {
+      "name": "Immanuel Lutheran School",
+      "city": "Seymour",
+      "zip": "47274",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/immanuel-lutheran-school-seymour/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Ambrose School",
+      "city": "Seymour",
+      "zip": "47274",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-ambrose-school-seymour/",
+      "tuition": []
+    },
+    {
+      "name": "Saint John Lutheran School",
+      "city": "Seymour",
+      "zip": "47274",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-john-lutheran-school-seymour/",
+      "tuition": []
+    },
+    {
+      "name": "Sandy Creek Christian Academy",
+      "city": "Seymour",
+      "zip": "47274",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/sandy-creek-christian-academy-seymour/",
+      "tuition": []
+    },
+    {
+      "name": "Trinity Lutheran High School",
+      "city": "Seymour",
+      "zip": "47274",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/trinity-lutheran-high-school-seymour/",
+      "tuition": []
+    },
+    {
+      "name": "Zion Lutheran School",
+      "city": "Seymour",
+      "zip": "47274",
+      "grades": "PK-4",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/zion-lutheran-school-seymour/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Joseph School",
+      "city": "Shelbyville",
+      "zip": "46176",
+      "grades": "PK-5",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-joseph-school-shelbyville/",
+      "tuition": []
+    },
+    {
+      "name": "Bais Yaakov High School of Indiana",
+      "city": "South Bend",
+      "zip": "46614",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/bais-yaakov-high-school-of-indiana-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Christ The King School",
+      "city": "South Bend",
+      "zip": "46637",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/christ-the-king-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Community Baptist Christian School",
+      "city": "South Bend",
+      "zip": "46614",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/community-baptist-christian-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Corpus Christi School",
+      "city": "South Bend",
+      "zip": "46628",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/corpus-christi-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Good Shepherd Montessori School",
+      "city": "South Bend",
+      "zip": "46617",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/good-shepherd-montessori-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Cross School",
+      "city": "South Bend",
+      "zip": "46628",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/holy-cross-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Holy Family School",
+      "city": "South Bend",
+      "zip": "46619",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/holy-family-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Indiana Individualized Learning Academy (INDILA)",
+      "city": "South Bend",
+      "zip": "46617",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/indiana-individualized-learning-academy-indila-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Michiana Christian Academy, Inc.",
+      "city": "South Bend",
+      "zip": "46614",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/michiana-christian-academy-inc-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Our Lady Of Hungary School",
+      "city": "South Bend",
+      "zip": "46613",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/our-lady-of-hungary-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Resurrection Lutheran Academy",
+      "city": "South Bend",
+      "zip": "46628",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/resurrection-lutheran-academy-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "River Montessori High School",
+      "city": "South Bend",
+      "zip": "46601",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/river-montessori-high-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Adalbert School",
+      "city": "South Bend",
+      "zip": "46619",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-adalbert-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Anthony De Padua School",
+      "city": "South Bend",
+      "zip": "46615",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-anthony-de-padua-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Saint John The Baptist School",
+      "city": "South Bend",
+      "zip": "46628",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-john-the-baptist-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Joseph High School",
+      "city": "South Bend",
+      "zip": "46617",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-joseph-high-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Joseph School",
+      "city": "South Bend",
+      "zip": "46617",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-joseph-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Jude Catholic School",
+      "city": "South Bend",
+      "zip": "46614",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-jude-catholic-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Matthew Cathedral School",
+      "city": "South Bend",
+      "zip": "46613",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-matthew-cathedral-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Thomas More Academy",
+      "city": "South Bend",
+      "zip": "46601",
+      "grades": "PK-4",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-thomas-more-academy-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "South Bend Hebrew Day School",
+      "city": "South Bend",
+      "zip": "46614",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/south-bend-hebrew-day-school-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "South Bend Junior Academy",
+      "city": "South Bend",
+      "zip": "46614",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/south-bend-junior-academy-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "The Willows Academy",
+      "city": "South Bend",
+      "zip": "46628",
+      "grades": "K-5",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/the-willows-academy-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Trinity School at Greenlawn",
+      "city": "South Bend",
+      "zip": "46601",
+      "grades": "6-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/trinity-school-at-greenlawn-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Yeshiva of South Bend",
+      "city": "South Bend",
+      "zip": "46614",
+      "grades": "9-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/yeshiva-of-south-bend-south-bend/",
+      "tuition": []
+    },
+    {
+      "name": "Crown Point Christian School",
+      "city": "St. John",
+      "zip": "46373",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/crown-point-christian-school-st-john/",
+      "tuition": []
+    },
+    {
+      "name": "Saint John Evangelist School",
+      "city": "St. John",
+      "zip": "46373",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-john-evangelist-school-st-john/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Nicholas School",
+      "city": "Sunman",
+      "zip": "47041",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-nicholas-school-sunman/",
+      "tuition": []
+    },
+    {
+      "name": "Eastside Christian Academy",
+      "city": "Terre Haute",
+      "zip": "47802",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/eastside-christian-academy-terre-haute/",
+      "tuition": []
+    },
+    {
+      "name": "Life Academy",
+      "city": "Terre Haute",
+      "zip": "47803",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/life-academy-terre-haute/",
+      "tuition": []
+    },
+    {
+      "name": "St. Patrick School of Terre Haute",
+      "city": "Terre Haute",
+      "zip": "47803",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/st-patrick-school-of-terre-haute-terre-haute/",
+      "tuition": []
+    },
+    {
+      "name": "Emmanuel Baptist Academy",
+      "city": "Valparaiso",
+      "zip": "46385",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/emmanuel-baptist-academy-valparaiso/",
+      "tuition": []
+    },
+    {
+      "name": "Immanuel Lutheran School",
+      "city": "Valparaiso",
+      "zip": "46383",
+      "grades": "K-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/immanuel-lutheran-school-valparaiso/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Paul Catholic School",
+      "city": "Valparaiso",
+      "zip": "46385",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-paul-catholic-school-valparaiso/",
+      "tuition": []
+    },
+    {
+      "name": "Victory Christian Academy",
+      "city": "Valparaiso",
+      "zip": "46383",
+      "grades": "5-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/victory-christian-academy-valparaiso/",
+      "tuition": []
+    },
+    {
+      "name": "Flaget Elementary School",
+      "city": "Vincennes",
+      "zip": "47591",
+      "grades": "PK-5",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/flaget-elementary-school-vincennes/",
+      "tuition": []
+    },
+    {
+      "name": "Rivet Middle & High School",
+      "city": "Vincennes",
+      "zip": "47591",
+      "grades": "6-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/rivet-middle-and-high-school-vincennes/",
+      "tuition": []
+    },
+    {
+      "name": "Emmanuel Christian School",
+      "city": "Wabash",
+      "zip": "46992",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/emmanuel-christian-school-wabash/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Bernard Elementary School",
+      "city": "Wabash",
+      "zip": "46992",
+      "grades": "PK-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-bernard-elementary-school-wabash/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Wendel School",
+      "city": "Wadesville",
+      "zip": "47638",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-wendel-school-wadesville/",
+      "tuition": []
+    },
+    {
+      "name": "Sacred Heart School",
+      "city": "Warsaw",
+      "zip": "46580",
+      "grades": "PK-6",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/sacred-heart-school-warsaw/",
+      "tuition": []
+    },
+    {
+      "name": "Washington Catholic Schools",
+      "city": "Washington",
+      "zip": "47501",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/washington-catholic-schools-washington/",
+      "tuition": []
+    },
+    {
+      "name": "Union Bible Academy",
+      "city": "Westfield",
+      "zip": "46074",
+      "grades": "K-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/union-bible-academy-westfield/",
+      "tuition": []
+    },
+    {
+      "name": "Boone Prairie School Inc.",
+      "city": "Whitestown",
+      "zip": "46075",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/boone-prairie-school-inc-whitestown/",
+      "tuition": []
+    },
+    {
+      "name": "Traders Point Christian Schools",
+      "city": "Whitestown",
+      "zip": "46075",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/traders-point-christian-schools-whitestown/",
+      "tuition": []
+    },
+    {
+      "name": "Saint John the Baptist School",
+      "city": "Whiting",
+      "zip": "46394",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-john-the-baptist-school-whiting/",
+      "tuition": []
+    },
+    {
+      "name": "Lakeland Christian Academy",
+      "city": "Winona Lake",
+      "zip": "46590",
+      "grades": "PK-12",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/lakeland-christian-academy-winona-lake/",
+      "tuition": []
+    },
+    {
+      "name": "Woodburn Lutheran School",
+      "city": "Woodburn",
+      "zip": "46797",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/woodburn-lutheran-school-woodburn/",
+      "tuition": []
+    },
+    {
+      "name": "Saint Aloysius Catholic School",
+      "city": "Yoder",
+      "zip": "46798",
+      "grades": "PK-8",
+      "programs": [
+        "Indiana Choice Scholarship Program",
+        "School Scholarship Tax Credit Program"
+      ],
+      "profile": "https://schoolchoicecompass.com/indiana/schools/saint-aloysius-catholic-school-yoder/",
+      "tuition": []
+    }
+  ]
+}

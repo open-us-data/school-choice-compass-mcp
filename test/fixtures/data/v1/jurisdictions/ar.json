@@ -1,0 +1,124 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ar.json",
+    "html": "https://schoolchoicecompass.com/arkansas/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "AR",
+  "name": "Arkansas",
+  "page": "https://schoolchoicecompass.com/arkansas/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 2,
+    "programs_with_page": 2,
+    "schools_on_list": 128,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Arkansas Education Freedom Account Program",
+      "short_name": "EFA",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/arkansas/efa/",
+      "amount": {
+        "text": "For 2026-27, the account holds $7,208 a year, paid as $1,802 each quarter. Students who came from the Succeed Scholarship get $8,011 a year. These are the amounts after fees, so families can spend all of it.",
+        "sources": [
+          "https://docs.google.com/document/d/1oQaCgoDd71N1dQIvCdlNAWC8gqzzbreRb-L-6feGKLE/edit"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Any Arkansas student who can enroll in kindergarten to 12th grade in an Arkansas public school. There is no income limit. Applications are handled in priority order, starting with students already in the program.",
+        "sources": [
+          "https://drive.google.com/file/d/1Wm9kR7GKA_n4N0zngBc63_cRh2tF0qNp/view"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "Applications for 2026-27 opened on March 9, 2026, and June 1, 2026 was the last date for a full year of funding. Later applications could be waitlisted or funded from mid-year. The 2027-28 application opens in March 2027.",
+        "sources": [
+          "https://drive.google.com/file/d/1Wm9kR7GKA_n4N0zngBc63_cRh2tF0qNp/view"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://dese.ade.arkansas.gov/Offices/office-of-school-choice-and-parent-empowerment/education-freedom-accounts",
+      "schools_on_list": 128,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Philanthropic Investment in Arkansas Kids Scholarship Program",
+      "short_name": "AKS/PIAK",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/arkansas/piak-scholarship/",
+      "amount": {
+        "text": "Each scholarship-granting organization sets its own awards. On average, scholarships can't be more than 80% of last year's state foundation funding per student for kindergarten to 8th grade, or 90% for 9th to 12th grade.",
+        "sources": [
+          "https://arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2F&file=904.pdf&ddBienniumSession=2021%2F2021R"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Students who can attend an Arkansas public school and whose family income is at or below 200% of the federal poverty guidelines, and who attended an Arkansas public school full time last year, are starting school in Arkansas, had this scholarship last year or moved from another state.",
+        "sources": [
+          "https://arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2F&file=904.pdf&ddBienniumSession=2021%2F2021R"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2F&file=904.pdf&ddBienniumSession=2021%2F2021R",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 128,
+    "source": {
+      "publisher": "Arkansas Department of Education (Office of School Choice and Parent Empowerment)",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://docs.google.com/spreadsheets/d/1d4GaWjCxLvDXNRvxNaAVtePq0_HtJGbJibT8Y6rGHgM/export?format=xlsx",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/arkansas/schools/",
+    "school_profiles_indexed": 0,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ar/schools.json"
+  },
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

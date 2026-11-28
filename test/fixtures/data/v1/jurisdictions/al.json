@@ -1,0 +1,218 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/al.json",
+    "html": "https://schoolchoicecompass.com/alabama/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "AL",
+  "name": "Alabama",
+  "page": "https://schoolchoicecompass.com/alabama/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 3,
+    "programs_with_page": 3,
+    "schools_on_list": 355,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 8
+  },
+  "programs": [
+    {
+      "name": "CHOOSE Act Education Savings Account",
+      "short_name": "CHOOSE",
+      "type": "tax-credit ESA",
+      "type_label": "Tax-credit education savings account",
+      "kind": "esa",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/alabama/choose-act/",
+      "amount": {
+        "text": "$7,000 per student at a participating private school. Homeschooled students get $2,000 each, up to $4,000 per family.",
+        "sources": [
+          "https://www.classwallet.com/alchoose"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Alabama students from kindergarten to 12th grade who live in Alabama. There is no income limit; income is used only to decide who is funded first. Awards depend on available funding.",
+        "sources": [
+          "https://www.classwallet.com/alchoose"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "Applications for 2026-27 closed on March 31, 2026, and families were notified from April 15, 2026. The 2027-28 application is open from January 4 to March 31, 2027.",
+        "sources": [
+          "https://www.classwallet.com/alchoose"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://www.classwallet.com/alchoose",
+      "schools_on_list": 308,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Alabama Accountability Act Education Scholarship Program",
+      "short_name": "AAA SGO",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/alabama/accountability-act-scholarship/",
+      "amount": {
+        "text": "A scholarship from a scholarship-granting organization pays all or part of tuition and required fees, up to $10,000 per student per school year.",
+        "sources": [
+          "https://www.revenue.alabama.gov/wp-content/uploads/2024/10/Act2023-418.pdf"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Students whose family income last year was at or below 250% of the federal poverty level and who attended an Alabama public school the semester before or are starting school in Alabama for the first time. Students who already have a scholarship stay eligible up to 350% of the poverty level. Each scholarship organization decides who gets an award.",
+        "sources": [
+          "https://www.revenue.alabama.gov/wp-content/uploads/2024/10/Act2023-418.pdf"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://www.revenue.alabama.gov/individual-corporate/alabama-accountability-act/",
+      "schools_on_list": 161,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Alabama Accountability Act Parent-Taxpayer Refundable Tax Credit",
+      "short_name": "AAA Sec. 8",
+      "type": "refundable tax credit",
+      "type_label": "Refundable tax credit for families",
+      "kind": "credit",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/alabama/accountability-act-parent-tax-credit/",
+      "amount": {
+        "text": "A refundable Alabama income tax credit of 80% of the average yearly state cost of a public school student, or the new school's actual tuition and required fees if that is lower.",
+        "sources": [
+          "https://www.revenue.alabama.gov/wp-content/uploads/2024/10/Act2023-418.pdf"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Parents of a student enrolled in or zoned for a school the state lists as a priority school (formerly called a failing school) who move the student to another public school that is not on that list or to a private school.",
+        "sources": [
+          "https://www.revenue.alabama.gov/wp-content/uploads/2024/10/Act2023-418.pdf"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://www.revenue.alabama.gov/individual-corporate/alabama-accountability-act/",
+      "schools_on_list": 161,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 355,
+    "source": {
+      "publisher": "Alabama Department of Revenue",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://www.revenue.alabama.gov/wp-content/uploads/2022/06/Participating_Non-Public_Schools.xlsx",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/alabama/schools/",
+    "school_profiles_indexed": 0,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/al/schools.json"
+  },
+  "scholarship_organizations": {
+    "source": {
+      "publisher": "Alabama Department of Revenue",
+      "school_year": null,
+      "retrieved": "2026-11-26",
+      "original": "https://www.revenue.alabama.gov/wp-content/uploads/2021/10/Qualified_Scholarship_Granting_Organizations.pdf",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/alabama/#scholarship-organizations",
+    "organizations": [
+      {
+        "name": "Alabama Opportunity Scholarship Fund",
+        "city": "Birmingham",
+        "state": "AL",
+        "phone": "205-206-7801",
+        "website": null
+      },
+      {
+        "name": "Arete Scholars Fund, Inc.",
+        "city": "Suwanee",
+        "state": "GA",
+        "phone": "504-710-1132",
+        "website": null
+      },
+      {
+        "name": "C2 Opportunity Scholarships LLC",
+        "city": "Birmingham",
+        "state": "AL",
+        "phone": "205-206-7801",
+        "website": null
+      },
+      {
+        "name": "Children's Tuition Fund of Alabama (ACSI)",
+        "city": "Colorado Springs",
+        "state": "CO",
+        "phone": "719-867-5273",
+        "website": null
+      },
+      {
+        "name": "Deontaye V. Caple Scholarship",
+        "city": "Phenix City",
+        "state": "AL",
+        "phone": "706-593-3979",
+        "website": null
+      },
+      {
+        "name": "Renaissance Scholarships, Inc.",
+        "city": "Birmingham",
+        "state": "AL",
+        "phone": "205-259-2066",
+        "website": null
+      },
+      {
+        "name": "Rocket City Scholarship Granting Organization, Inc.",
+        "city": "Huntsville",
+        "state": "AL",
+        "phone": "256-369-3927",
+        "website": null
+      },
+      {
+        "name": "Scholarships for Kids, Inc",
+        "city": "Birmingham",
+        "state": "AL",
+        "phone": "205-421-3343",
+        "website": null
+      }
+    ]
+  },
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": "https://schoolchoicecompass.com/federal-tax-credit/alabama/"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/wy.json",
+    "html": "https://schoolchoicecompass.com/wyoming/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "WY",
+  "name": "Wyoming",
+  "page": "https://schoolchoicecompass.com/wyoming/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 1,
+    "programs_with_page": 1,
+    "schools_on_list": 121,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Wyoming Education Savings Account Program (Steamboat Legacy Scholarship)",
+      "short_name": "ESA / Steamboat Legacy Scholarship",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/wyoming/steamboat-legacy-scholarship/",
+      "amount": {
+        "text": "$7,000 a year per student for education costs such as private school tuition, curriculum and tutoring. Students approved for 2025-26 can roll the fourth-quarter payment of $1,750 into 2026-27.",
+        "sources": [
+          "https://edu.wyoming.gov/parents/education-savings-accounts/"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2025-26",
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Wyoming residents aged 4 and in pre-kindergarten to 12th grade who are not enrolled in a public school. Pre-kindergarten students also need a household income at or below 250% of the federal poverty level.",
+        "sources": [
+          "https://edu.wyoming.gov/parents/education-savings-accounts/"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "The main 2026-27 application has closed. A supplemental window ran from October 27 to October 29, 2026; approved families had to opt in by November 22, and funding begins December 10. There is no waitlist for 2026-27, and 2027-28 dates are not yet announced.",
+        "sources": [
+          "https://edu.wyoming.gov/parents/education-savings-accounts/"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://edu.wyoming.gov/parents/education-savings-accounts/",
+      "schools_on_list": 121,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 121,
+    "source": {
+      "publisher": "Wyoming Department of Education",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://edu.wyoming.gov/wp-content/uploads/2025/05/ESA-Registered-Schools.pdf",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/wyoming/schools/",
+    "school_profiles_indexed": 0,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/wy/schools.json"
+  },
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

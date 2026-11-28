@@ -1,0 +1,236 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/in.json",
+    "html": "https://schoolchoicecompass.com/indiana/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "IN",
+  "name": "Indiana",
+  "page": "https://schoolchoicecompass.com/indiana/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 3,
+    "programs_with_page": 3,
+    "schools_on_list": 468,
+    "school_profiles_indexed": 368,
+    "scholarship_organizations": 9
+  },
+  "programs": [
+    {
+      "name": "Indiana Choice Scholarship Program",
+      "short_name": "Choice",
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/indiana/choice-scholarship/",
+      "amount": {
+        "text": "The scholarship pays the lower of the school's tuition and fees or an amount set for the public school district where the student lives. For 2026-27, these estimated full-year amounts range from $6,033.32 to $8,328.56. Students approved in the second application period get a half-year award.",
+        "sources": [
+          "https://www.in.gov/doe/files/4-Estimated-Award-Amounts-2026-2027.pdf"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Students who have legal settlement in Indiana and are at least 5 and under 22 years old by October 1 of the school year. The participating school submits the application with documents from the family.",
+        "sources": [
+          "https://www.in.gov/doe/students/indiana-choice-scholarship-program/"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "Full-year awards are for students approved between March 1 and September 1. Half-year awards are for students approved between November 1 and January 15.",
+        "sources": [
+          "https://www.in.gov/doe/files/4-Estimated-Award-Amounts-2026-2027.pdf"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://www.in.gov/doe/students/indiana-choice-scholarship-program/",
+      "schools_on_list": 437,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Indiana Education Scholarship Account Program",
+      "short_name": "INESA",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/indiana/esa/",
+      "amount": {
+        "text": "The yearly amount depends on the public school district where the student has legal settlement and on the student's level of disability. The state publishes a 2026-27 table of these amounts.",
+        "sources": [
+          "https://secure.in.gov/doe/files/2026-2027-ESA-Funding-Levels-by-Disability.pdf"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Indiana students aged 5 to 22 by October 1 with an active Indiana IEP (individualized education program), SP (service plan) or CSEP (choice special education plan) can apply. Siblings of eligible students may also qualify.",
+        "sources": [
+          "https://secure.in.gov/doe/files/2026-2027-ESA-Funding-Levels-by-Disability.pdf"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "Applications open each year on March 1.",
+        "sources": [
+          "https://secure.in.gov/doe/files/2026-2027-ESA-Funding-Levels-by-Disability.pdf"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://www.in.gov/doe/eoq/esa",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "School Scholarship Tax Credit Program",
+      "short_name": "SGO",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/indiana/sgo-tax-credit/",
+      "amount": {
+        "text": "Each scholarship granting organization sets its own award amounts. State law sets no minimum or maximum award.",
+        "sources": [
+          "https://www.in.gov/doe/eoq/files/Scholarship-Granting-Organizations-SGO-FAQ-2026-2027-School-Year.pdf"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Students with legal settlement in Indiana who are at least 4 and under 22 years old on August 1 of the application year and attend a participating school. Household income must be below 400% of the National School Lunch Program income limit and is checked again every year. Each organization may add its own rules.",
+        "sources": [
+          "https://www.in.gov/doe/eoq/files/Scholarship-Granting-Organizations-SGO-FAQ-2026-2027-School-Year.pdf"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://www.in.gov/doe/eoq/sgo",
+      "schools_on_list": 393,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 468,
+    "source": {
+      "publisher": "Indiana Department of Education",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://spreadsheets.google.com/feeds/download/spreadsheets/Export?key=1zxpMDUIQ6g3RcFGuiwncMlz6kYg-jiGC2u1uFpoULo0&exportFormat=xlsx&pli=1",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/indiana/schools/",
+    "school_profiles_indexed": 368,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/in/schools.json"
+  },
+  "scholarship_organizations": {
+    "source": {
+      "publisher": "Indiana Department of Education",
+      "school_year": null,
+      "retrieved": "2026-11-26",
+      "original": "https://www.in.gov/doe/eoq/files/School-Scholarship-Tax-Credit-Program-Certified-Scholarship-Organizations.pdf",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/indiana/#scholarship-organizations",
+    "organizations": [
+      {
+        "name": "Community Foundation of Elkhart County",
+        "city": "Elkhart",
+        "state": "IN",
+        "phone": null,
+        "website": "https://www.inspiringgood.org"
+      },
+      {
+        "name": "Indiana Foundation for Education Advancement",
+        "city": "Zionsville",
+        "state": "IN",
+        "phone": null,
+        "website": "https://www.indianafea.org"
+      },
+      {
+        "name": "Institute for Quality Education, Inc.",
+        "city": "Indianapolis",
+        "state": "IN",
+        "phone": null,
+        "website": "https://www.i4qed.org"
+      },
+      {
+        "name": "Legacy Foundation",
+        "city": "Merrillville",
+        "state": "IN",
+        "phone": null,
+        "website": "https://www.legacyfdn.org"
+      },
+      {
+        "name": "Professional Athletes of Indiana",
+        "city": "Indianapolis",
+        "state": "IN",
+        "phone": null,
+        "website": "https://www.proathletesndiana.org"
+      },
+      {
+        "name": "Sagamore Institute Scholarships for Education",
+        "city": "Indianapolis",
+        "state": "IN",
+        "phone": null,
+        "website": "https://www.scholarshipsforeducationchoice.com"
+      },
+      {
+        "name": "Scholarship Granting Organization of Northeast Indiana, Inc.",
+        "city": "Fort Wayne",
+        "state": "IN",
+        "phone": null,
+        "website": "https://www.sgonei.org"
+      },
+      {
+        "name": "Sheves Achim, Inc.",
+        "city": "Centerville",
+        "state": "IN",
+        "phone": null,
+        "website": "https://yiddishamerica.org"
+      },
+      {
+        "name": "The Lutheran Scholarship Granting Organization of Indiana, Inc.",
+        "city": "Fort Wayne",
+        "state": "IN",
+        "phone": null,
+        "website": "https://www.lutheransgo.org"
+      }
+    ]
+  },
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": "https://schoolchoicecompass.com/federal-tax-credit/indiana/"
+  }
+}

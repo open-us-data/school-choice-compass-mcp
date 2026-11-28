@@ -1,0 +1,124 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/nh.json",
+    "html": "https://schoolchoicecompass.com/new-hampshire/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "NH",
+  "name": "New Hampshire",
+  "page": "https://schoolchoicecompass.com/new-hampshire/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 3,
+    "programs_with_page": 2,
+    "schools_on_list": null,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Education Freedom Accounts",
+      "short_name": "EFA",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/new-hampshire/efa/",
+      "amount": {
+        "text": "The program page does not list a set amount. Grant amounts are explained in the administrator's parent handbook, and awards are prorated by when the application is completed and verified.",
+        "sources": [
+          "https://nh.scholarshipfund.org/apply/nh-education-freedom-accounts/"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "New Hampshire residents in kindergarten through 12th grade who are at least 5 by September 30 and eligible to enroll in public school. Students who attend their local public or charter school full time cannot get an account. Current recipients, their siblings, students with disabilities and families at or below 350% of the federal poverty level come first.",
+        "sources": [
+          "https://nh.scholarshipfund.org/apply/nh-education-freedom-accounts/"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "Applications for 2026-27 are open and rolling. Applications completed and verified by July 15 get a full-year account, and families can apply through February for a prorated account. If space is full, families outside the priority groups may go on a waiting list.",
+        "sources": [
+          "https://nh.scholarshipfund.org/apply/nh-education-freedom-accounts/"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://nh.scholarshipfund.org/apply/nh-education-freedom-accounts/",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Education Tax Credit Program",
+      "short_name": null,
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/new-hampshire/education-tax-credit/",
+      "amount": {
+        "text": "Each scholarship organization sets its awards, which cannot be more than tuition. The average scholarship of an organization may not exceed $2,500, adjusted each year for inflation, and students in special education get at least 175% of that average.",
+        "sources": [
+          "https://gc.nh.gov/rsa/html/V/77-G/77-G-mrg.htm"
+        ],
+        "checked": "2026-11-26",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "New Hampshire residents aged 5 to 20 who have not finished high school, with household income at or below 300% of the federal poverty guidelines.",
+        "sources": [
+          "https://gc.nh.gov/rsa/html/V/77-G/77-G-mrg.htm"
+        ],
+        "checked": "2026-11-26"
+      },
+      "application_window": null,
+      "official_site": "https://nh.scholarshipfund.org/donate/education-tax-credits/",
+      "schools_on_list": null,
+      "checked": "2026-11-26"
+    },
+    {
+      "name": "Town Tuitioning Program",
+      "short_name": null,
+      "type": "town tuitioning",
+      "type_label": "Town tuitioning",
+      "kind": null,
+      "run_by_government": true,
+      "confirmed": false,
+      "page": null,
+      "amount": null,
+      "eligibility": null,
+      "application_window": null,
+      "official_site": null,
+      "schools_on_list": null,
+      "checked": "2026-11-11"
+    }
+  ],
+  "school_list": null,
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": "https://schoolchoicecompass.com/federal-tax-credit/new-hampshire/"
+  }
+}

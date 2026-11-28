@@ -1,0 +1,731 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions.json",
+    "html": "https://schoolchoicecompass.com/states/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "kinds": {
+    "esa": "Education savings accounts",
+    "voucher": "Vouchers and state scholarships",
+    "tcs": "Tax-credit scholarships",
+    "credit": "Family tax credits and deductions"
+  },
+  "jurisdictions": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "page": "https://schoolchoicecompass.com/alabama/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/al.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/al/schools.json",
+      "kinds": [
+        "esa",
+        "tcs",
+        "credit"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 3,
+        "programs_with_page": 3,
+        "schools_on_list": 355,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 8
+      }
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "page": "https://schoolchoicecompass.com/alaska/",
+      "page_indexed": false,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ak.json",
+      "schools_file": null,
+      "kinds": [],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 0,
+        "schools_on_list": null,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "page": "https://schoolchoicecompass.com/arizona/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/az.json",
+      "schools_file": null,
+      "kinds": [
+        "esa",
+        "tcs"
+      ],
+      "federal_credit_participant": false,
+      "counts": {
+        "programs": 5,
+        "programs_with_page": 2,
+        "schools_on_list": null,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "page": "https://schoolchoicecompass.com/arkansas/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ar.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ar/schools.json",
+      "kinds": [
+        "esa",
+        "tcs"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 2,
+        "programs_with_page": 2,
+        "schools_on_list": 128,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "page": "https://schoolchoicecompass.com/district-of-columbia/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/dc.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/dc/schools.json",
+      "kinds": [
+        "voucher"
+      ],
+      "federal_credit_participant": false,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": 35,
+        "school_profiles_indexed": 26,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "page": "https://schoolchoicecompass.com/florida/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/fl.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/fl/schools.json",
+      "kinds": [
+        "tcs",
+        "esa"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 4,
+        "programs_with_page": 4,
+        "schools_on_list": 2764,
+        "school_profiles_indexed": 27,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "page": "https://schoolchoicecompass.com/georgia/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ga.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ga/schools.json",
+      "kinds": [
+        "esa",
+        "voucher",
+        "tcs"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 3,
+        "programs_with_page": 1,
+        "schools_on_list": 363,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "page": "https://schoolchoicecompass.com/idaho/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/id.json",
+      "schools_file": null,
+      "kinds": [
+        "credit"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": null,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "page": "https://schoolchoicecompass.com/indiana/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/in.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/in/schools.json",
+      "kinds": [
+        "voucher",
+        "esa",
+        "tcs"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 3,
+        "programs_with_page": 3,
+        "schools_on_list": 468,
+        "school_profiles_indexed": 368,
+        "scholarship_organizations": 9
+      }
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "page": "https://schoolchoicecompass.com/iowa/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ia.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ia/schools.json",
+      "kinds": [
+        "esa",
+        "tcs",
+        "credit"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 3,
+        "programs_with_page": 3,
+        "schools_on_list": 235,
+        "school_profiles_indexed": 190,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "page": "https://schoolchoicecompass.com/kansas/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ks.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ks/schools.json",
+      "kinds": [
+        "tcs"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": 152,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 16
+      }
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "page": "https://schoolchoicecompass.com/louisiana/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/la.json",
+      "schools_file": null,
+      "kinds": [
+        "esa",
+        "voucher",
+        "tcs",
+        "credit"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 4,
+        "programs_with_page": 3,
+        "schools_on_list": null,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "page": "https://schoolchoicecompass.com/maine/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/me.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/me/schools.json",
+      "kinds": [],
+      "federal_credit_participant": false,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": 27,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "page": "https://schoolchoicecompass.com/maryland/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/md.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/md/schools.json",
+      "kinds": [
+        "voucher"
+      ],
+      "federal_credit_participant": false,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": 178,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "page": "https://schoolchoicecompass.com/minnesota/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/mn.json",
+      "schools_file": null,
+      "kinds": [
+        "credit"
+      ],
+      "federal_credit_participant": false,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": null,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "page": "https://schoolchoicecompass.com/mississippi/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ms.json",
+      "schools_file": null,
+      "kinds": [
+        "esa",
+        "voucher"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 3,
+        "programs_with_page": 2,
+        "schools_on_list": null,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "page": "https://schoolchoicecompass.com/missouri/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/mo.json",
+      "schools_file": null,
+      "kinds": [
+        "esa"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": null,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "page": "https://schoolchoicecompass.com/montana/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/mt.json",
+      "schools_file": null,
+      "kinds": [
+        "esa",
+        "tcs"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 2,
+        "programs_with_page": 2,
+        "schools_on_list": null,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "page": "https://schoolchoicecompass.com/nevada/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/nv.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/nv/schools.json",
+      "kinds": [
+        "tcs"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": 99,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 5
+      }
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "page": "https://schoolchoicecompass.com/new-hampshire/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/nh.json",
+      "schools_file": null,
+      "kinds": [
+        "esa",
+        "tcs"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 3,
+        "programs_with_page": 2,
+        "schools_on_list": null,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "page": "https://schoolchoicecompass.com/north-carolina/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/nc.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/nc/schools.json",
+      "kinds": [
+        "voucher",
+        "esa"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 2,
+        "programs_with_page": 2,
+        "schools_on_list": 821,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "page": "https://schoolchoicecompass.com/ohio/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/oh.json",
+      "schools_file": null,
+      "kinds": [
+        "voucher",
+        "credit"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 6,
+        "programs_with_page": 6,
+        "schools_on_list": null,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "page": "https://schoolchoicecompass.com/oklahoma/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ok.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ok/schools.json",
+      "kinds": [
+        "credit",
+        "voucher",
+        "tcs"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 3,
+        "programs_with_page": 1,
+        "schools_on_list": 116,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "page": "https://schoolchoicecompass.com/pennsylvania/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/pa.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/pa/schools.json",
+      "kinds": [
+        "tcs"
+      ],
+      "federal_credit_participant": false,
+      "counts": {
+        "programs": 2,
+        "programs_with_page": 2,
+        "schools_on_list": 405,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 228
+      }
+    },
+    {
+      "code": "PR",
+      "name": "Puerto Rico",
+      "page": "https://schoolchoicecompass.com/puerto-rico/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/pr.json",
+      "schools_file": null,
+      "kinds": [
+        "voucher"
+      ],
+      "federal_credit_participant": false,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": null,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "page": "https://schoolchoicecompass.com/rhode-island/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ri.json",
+      "schools_file": null,
+      "kinds": [
+        "tcs"
+      ],
+      "federal_credit_participant": false,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": null,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "page": "https://schoolchoicecompass.com/south-carolina/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/sc.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/sc/schools.json",
+      "kinds": [
+        "esa",
+        "tcs",
+        "credit"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 3,
+        "programs_with_page": 3,
+        "schools_on_list": 115,
+        "school_profiles_indexed": 115,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "page": "https://schoolchoicecompass.com/south-dakota/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/sd.json",
+      "schools_file": null,
+      "kinds": [
+        "tcs"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": null,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 1
+      }
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "page": "https://schoolchoicecompass.com/tennessee/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/tn.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/tn/schools.json",
+      "kinds": [
+        "esa"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 3,
+        "programs_with_page": 2,
+        "schools_on_list": 294,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "page": "https://schoolchoicecompass.com/texas/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/tx.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/tx/schools.json",
+      "kinds": [
+        "esa"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": 2791,
+        "school_profiles_indexed": 2363,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "page": "https://schoolchoicecompass.com/utah/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ut.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ut/schools.json",
+      "kinds": [
+        "esa",
+        "voucher"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 3,
+        "programs_with_page": 3,
+        "schools_on_list": 83,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "page": "https://schoolchoicecompass.com/vermont/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/vt.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/vt/schools.json",
+      "kinds": [],
+      "federal_credit_participant": false,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": 46,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "page": "https://schoolchoicecompass.com/virginia/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/va.json",
+      "schools_file": null,
+      "kinds": [
+        "tcs"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": null,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 40
+      }
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "page": "https://schoolchoicecompass.com/west-virginia/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/wv.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/wv/schools.json",
+      "kinds": [
+        "esa"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": 219,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "page": "https://schoolchoicecompass.com/wisconsin/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/wi.json",
+      "schools_file": null,
+      "kinds": [
+        "voucher",
+        "credit"
+      ],
+      "federal_credit_participant": false,
+      "counts": {
+        "programs": 5,
+        "programs_with_page": 5,
+        "schools_on_list": 464,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "page": "https://schoolchoicecompass.com/wyoming/",
+      "page_indexed": true,
+      "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/wy.json",
+      "schools_file": "https://schoolchoicecompass.com/data/v1/jurisdictions/wy/schools.json",
+      "kinds": [
+        "esa"
+      ],
+      "federal_credit_participant": true,
+      "counts": {
+        "programs": 1,
+        "programs_with_page": 1,
+        "schools_on_list": 121,
+        "school_profiles_indexed": 0,
+        "scholarship_organizations": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ga.json",
+    "html": "https://schoolchoicecompass.com/georgia/",
+    "updated": "2026-11-26",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "GA",
+  "name": "Georgia",
+  "page": "https://schoolchoicecompass.com/georgia/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 3,
+    "programs_with_page": 1,
+    "schools_on_list": 363,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Georgia Promise Scholarship Program",
+      "short_name": "Promise",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/georgia/promise-scholarship/",
+      "amount": {
+        "text": "For 2026-27, the scholarship is worth up to $6,500 per student, paid in four quarterly payments. The state authority that runs it may keep up to 5% for administration.",
+        "sources": [
+          "https://mygeorgiapromise.org/"
+        ],
+        "checked": "2026-11-11",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Students who have attended a Georgia public school for two semesters in a row, or are starting kindergarten, and who live in the attendance zone of a public school in the lowest-performing 25% of the state. Parents must have lived in Georgia for at least one year. Families with income at or below 400% of the federal poverty level get priority when there are more applicants than funding.",
+        "sources": [
+          "https://mygeorgiapromise.org/"
+        ],
+        "checked": "2026-11-11"
+      },
+      "application_window": {
+        "text": "The two application windows for 2026-27 are August 1 to 31 and November 1 to 30, 2026. Current students must recertify by May 31 each year. Dates for 2027-28 have not been announced.",
+        "sources": [
+          "https://mygeorgiapromise.org/"
+        ],
+        "checked": "2026-11-11",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://mygeorgiapromise.org/",
+      "schools_on_list": 363,
+      "checked": "2026-11-11"
+    },
+    {
+      "name": "Georgia Special Needs Scholarship Program",
+      "short_name": "GSNS",
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": false,
+      "page": null,
+      "amount": null,
+      "eligibility": {
+        "text": "Georgia public school students who had an Individualized Education Program (IEP) or a 504 Plan in specified areas during the previous school year and meet the program requirements; funds go toward a participating private school",
+        "sources": [
+          "https://gadoe.org/parent-family-resources/georgia-special-needs-scholarship/"
+        ],
+        "checked": "2026-11-26"
+      },
+      "application_window": null,
+      "official_site": "https://gadoe.org/parent-family-resources/georgia-special-needs-scholarship/",
+      "schools_on_list": null,
+      "checked": "2026-11-26"
+    },
+    {
+      "name": "Qualified Education Expense Tax Credit",
+      "short_name": "QEE / GOAL",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": false,
+      "page": null,
+      "amount": null,
+      "eligibility": null,
+      "application_window": null,
+      "official_site": "https://dor.georgia.gov/qualified-education-expense-tax-credit-0",
+      "schools_on_list": null,
+      "checked": "2026-11-11"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 363,
+    "source": {
+      "publisher": "Georgia Promise Scholarship (Georgia Education Savings Authority / GOSA)",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://mygeorgiapromise.org/wp-content/uploads/2026/04/Year-2-List-GESA-2026-04-23.pdf",
+      "archive_copy": true
+    },
+    "page": "https://schoolchoicecompass.com/georgia/schools/",
+    "school_profiles_indexed": 0,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ga/schools.json"
+  },
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

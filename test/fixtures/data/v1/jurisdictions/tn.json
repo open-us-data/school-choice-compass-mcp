@@ -1,0 +1,162 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/tn.json",
+    "html": "https://schoolchoicecompass.com/tennessee/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "TN",
+  "name": "Tennessee",
+  "page": "https://schoolchoicecompass.com/tennessee/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 3,
+    "programs_with_page": 2,
+    "schools_on_list": 294,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Education Freedom Scholarship Program",
+      "short_name": "EFS",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/tennessee/education-freedom-scholarship/",
+      "amount": {
+        "text": "$7,530 per student for 2026-27.",
+        "sources": [
+          "https://www.tn.gov/education/news/2026/5/7/tdoe-celebrates-education-freedom-scholarship-program-expansion-.html"
+        ],
+        "checked": "2026-11-11",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Any Tennessee child who can enroll in a public school. For 2026-27 the program has 35,000 places. Renewing students come first, then students from lower-income households (up to 300% of the federal poverty level) and students eligible for Tennessee's other education savings programs, then other public school students and children starting kindergarten.",
+        "sources": [
+          "https://www.tn.gov/content/dam/tn/education/efs/2026-27_Education_Freedom_Scholarship_FAQs.pdf"
+        ],
+        "checked": "2026-11-11"
+      },
+      "application_window": {
+        "text": "Families applied from January 13, 2026 (renewals from December 9, 2025) until February 6, 2026: 56,440 students applied and 17,735 were placed on the waitlist. Schools can register for 2027-28 from November 16, 2026 to April 30, 2027. For 2027-28, renewal applications open December 8, 2026 at 12 p.m. Central, new applications open January 12, 2027 at 12 p.m. Central, and all applications close January 29, 2027 at 4 p.m. Central.",
+        "sources": [
+          "https://www.tn.gov/education/efs/schools-and-service-providers.html"
+        ],
+        "checked": "2026-11-11",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://www.tn.gov/education/efs.html",
+      "schools_on_list": 294,
+      "checked": "2026-11-11"
+    },
+    {
+      "name": "Education Savings Account Program",
+      "short_name": "ESA",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/tennessee/esa/",
+      "amount": {
+        "text": "For 2026-27 a full-year account holds $10,093.89 for students zoned to Hamilton County Schools and $10,132.54 for students zoned to Metro Nashville or Memphis-Shelby County Schools. Students who join for the second semester get $5,104.96 (Hamilton County), $5,473.90 (Metro Nashville) or $5,123.84 (Memphis-Shelby County), to use in quarters 3 and 4 only.",
+        "sources": [
+          "https://www.tn.gov/education/esa.html"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Students from low-income households who are zoned to Memphis-Shelby County Schools, Metro Nashville Public Schools, Hamilton County Schools, or a school that was in the Achievement School District on May 24, 2019. The income limit is set in the program's family handbook.",
+        "sources": [
+          "https://www.tn.gov/content/dam/tn/education/esa/ESA_2026_27_Family_and_Schools_Handbook.pdf"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "Applications for the full 2026-27 school year have closed. The 2027-28 application opens February 2, 2027 at 12 p.m. Central time and closes April 15, 2027 at 4 p.m. Central time.",
+        "sources": [
+          "https://www.tn.gov/education/esa.html"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://www.tn.gov/education/esa.html",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Individualized Education Account Program",
+      "short_name": "IEA",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": false,
+      "page": null,
+      "amount": null,
+      "eligibility": {
+        "text": "K-12 students with IEP in listed disability categories (autism, intellectual disability, etc.) meeting prior-enrollment rules",
+        "sources": [
+          "https://www.tn.gov/content/dam/tn/education/iea/2026-27_IEA_Program_Handbook.pdf"
+        ],
+        "checked": "2026-11-11"
+      },
+      "application_window": {
+        "text": "see 'Key Dates & Program Deadlines 2026-27' on IEA Resources page; schools accepted year-round",
+        "sources": [
+          "https://www.tn.gov/education/iea/iea-resources.html"
+        ],
+        "checked": "2026-11-11",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://www.tn.gov/education/iea/iea-resources.html",
+      "schools_on_list": null,
+      "checked": "2026-11-11"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 294,
+    "source": {
+      "publisher": "Tennessee Department of Education",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://www.tn.gov/education/efs/parents-and-students.html",
+      "archive_copy": true
+    },
+    "page": "https://schoolchoicecompass.com/tennessee/schools/",
+    "school_profiles_indexed": 0,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/tn/schools.json"
+  },
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

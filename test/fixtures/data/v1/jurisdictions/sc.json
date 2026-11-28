@@ -1,0 +1,161 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/sc.json",
+    "html": "https://schoolchoicecompass.com/south-carolina/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "SC",
+  "name": "South Carolina",
+  "page": "https://schoolchoicecompass.com/south-carolina/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 3,
+    "programs_with_page": 3,
+    "schools_on_list": 115,
+    "school_profiles_indexed": 115,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Education Scholarship Trust Fund Program",
+      "short_name": "ESTF",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/south-carolina/education-scholarship-trust-fund/",
+      "amount": {
+        "text": "For 2026-27, the scholarship is $7,634 per student, up from $7,500 in 2025-26. It is paid in quarterly installments.",
+        "sources": [
+          "https://ed.sc.gov/newsroom/estf-faq/"
+        ],
+        "checked": "2026-11-11",
+        "school_years_named": [
+          "2026-27",
+          "2025-26"
+        ]
+      },
+      "eligibility": {
+        "text": "South Carolina students in kindergarten to 12th grade, under age 22, with household income at or below 300% of the federal poverty guidelines or on Medicaid, who are not attending their assigned public school. These are the rules published for 2025-26. Students who got an Exceptional SC grant and homeschooled students cannot take part.",
+        "sources": [
+          "https://classwallet.com/programs/southcarolinaestf/"
+        ],
+        "checked": "2026-11-11"
+      },
+      "application_window": {
+        "text": "Applications for 2026-27 closed when the program reached its legal limit of 15,000 students. Dates for 2027-28 have not been published.",
+        "sources": [
+          "https://ed.sc.gov/newsroom/strategic-engagement/education-scholarship-trust-fund-program"
+        ],
+        "checked": "2026-11-11",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://ed.sc.gov/newsroom/strategic-engagement/education-scholarship-trust-fund-program",
+      "schools_on_list": null,
+      "checked": "2026-11-11"
+    },
+    {
+      "name": "Educational Credit for Exceptional Needs Children",
+      "short_name": "ECENC / Exceptional SC",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/south-carolina/exceptional-needs-scholarship/",
+      "amount": {
+        "text": "A grant of up to $11,000 a year, or the school's full yearly tuition if that is lower. The check goes to the school in the student's name.",
+        "sources": [
+          "https://www.scstatehouse.gov/code/t12c006.php"
+        ],
+        "checked": "2026-11-11",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "South Carolina children, from kindergarten up, who were found eligible for special education or were diagnosed in the last three years with a disability or condition that makes learning much harder, and who attend an eligible independent school.",
+        "sources": [
+          "https://www.scstatehouse.gov/code/t12c006.php"
+        ],
+        "checked": "2026-11-11"
+      },
+      "application_window": {
+        "text": "Schools had to apply to the Education Oversight Committee by February 28, 2026 to take part in 2026-27. Families apply through Exceptional SC.",
+        "sources": [
+          "https://www.eoc.sc.gov/sites/eoc/files/Documents/ECENC%20Application%20to%20Participate%20Form%2C%202026-27.docx"
+        ],
+        "checked": "2026-11-11",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://dor.sc.gov/exceptional-sc",
+      "schools_on_list": 115,
+      "checked": "2026-11-11"
+    },
+    {
+      "name": "Refundable Educational Credit for Exceptional Needs Children",
+      "short_name": null,
+      "type": "refundable tax credit",
+      "type_label": "Refundable tax credit for families",
+      "kind": "credit",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/south-carolina/exceptional-needs-tuition-credit/",
+      "amount": {
+        "text": "A refundable South Carolina income tax credit for tuition paid to an eligible school, up to $11,000 per child. If the child also gets an Exceptional SC grant, the credit is $11,000 or the tuition, whichever is lower, minus the grant. All of these credits together are capped at $2 million a year unless the state budget raises the limit.",
+        "sources": [
+          "https://www.scstatehouse.gov/code/t12c006.php"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Parents or guardians who pay tuition at an eligible independent school for a child in their care who lives in South Carolina, can enroll in public school at kindergarten or above, and was found eligible for special education or diagnosed in the last three years with a disability or condition that makes learning much harder.",
+        "sources": [
+          "https://www.scstatehouse.gov/code/t12c006.php"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://dor.sc.gov/exceptional-sc",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 115,
+    "source": {
+      "publisher": "South Carolina Education Oversight Committee",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://www.eoc.sc.gov/sites/eoc/files/Documents/Act%20247%20List%20of%20Qualifying%20Schools%2C%202026-27%20as%20of%20July%2022%2C%202026.pdf",
+      "archive_copy": true
+    },
+    "page": "https://schoolchoicecompass.com/south-carolina/schools/",
+    "school_profiles_indexed": 115,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/sc/schools.json"
+  },
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": "https://schoolchoicecompass.com/federal-tax-credit/south-carolina/"
+  }
+}

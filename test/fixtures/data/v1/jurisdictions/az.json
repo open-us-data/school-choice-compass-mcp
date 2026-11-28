@@ -1,0 +1,156 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/az.json",
+    "html": "https://schoolchoicecompass.com/arizona/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "AZ",
+  "name": "Arizona",
+  "page": "https://schoolchoicecompass.com/arizona/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 5,
+    "programs_with_page": 2,
+    "schools_on_list": null,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Empowerment Scholarship Account Program",
+      "short_name": "ESA",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": false,
+      "page": null,
+      "amount": {
+        "text": "The account receives 90% of the state funding a charter school would get for the same student (the base support level plus additional assistance), as set in Arizona law (A.R.S. 15-2402).",
+        "sources": [
+          "https://www.azleg.gov/ars/15/02402.htm"
+        ],
+        "checked": "2026-11-26",
+        "school_years_named": []
+      },
+      "eligibility": null,
+      "application_window": null,
+      "official_site": "https://www.azed.gov/esa",
+      "schools_on_list": null,
+      "checked": "2026-11-26"
+    },
+    {
+      "name": "Original Individual Income Tax Credit Scholarship Program",
+      "short_name": "STO-I",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/arizona/original-sto-tax-credit/",
+      "amount": {
+        "text": "Each school tuition organization sets its own scholarship amounts. It must spend at least 90% of donations on scholarships, and any part of a scholarship above the school's tuition goes back to the organization.",
+        "sources": [
+          "https://www.azleg.gov/ars/43/01603.htm"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Students at a qualified Arizona private school chosen by their parents. Organizations must consider financial need and can't limit scholarships to students of one school.",
+        "sources": [
+          "https://www.azleg.gov/ars/43/01603.htm"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://www.azleg.gov/ars/43/01603.htm",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Switcher Individual Income Tax Credit Scholarship Program",
+      "short_name": "Switcher",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/arizona/switcher-sto-tax-credit/",
+      "amount": {
+        "text": "Each school tuition organization sets its own amounts. At least 90% of these donations must go to scholarships, and any part above the school's tuition goes back to the organization.",
+        "sources": [
+          "https://www.azleg.gov/ars/43/01603.htm"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Students who switch from an Arizona public school after at least 90 days there last year, start kindergarten or a preschool program for students with disabilities, have a parent in the military stationed in Arizona, were homeschooled, moved from another state, left an Arizona ESA (empowerment scholarship account) to take this scholarship, meet the foster-care conditions of the law, or already had such a scholarship and stay at a qualified school.",
+        "sources": [
+          "https://www.azleg.gov/ars/43/01603.htm"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://www.azleg.gov/ars/43/01603.htm",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Corporate Low-Income Tax Credit Scholarship Program",
+      "short_name": "STO-C",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": false,
+      "page": null,
+      "amount": null,
+      "eligibility": null,
+      "application_window": null,
+      "official_site": null,
+      "schools_on_list": null,
+      "checked": "2026-11-11"
+    },
+    {
+      "name": "Lexie's Law: Disabled/Displaced Students Corporate Tax Credit Scholarship Program",
+      "short_name": "Lexie's Law",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": false,
+      "page": null,
+      "amount": null,
+      "eligibility": null,
+      "application_window": null,
+      "official_site": null,
+      "schools_on_list": null,
+      "checked": "2026-11-11"
+    }
+  ],
+  "school_list": null,
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": false,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

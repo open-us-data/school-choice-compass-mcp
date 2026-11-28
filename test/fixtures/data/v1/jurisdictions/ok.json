@@ -1,0 +1,138 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ok.json",
+    "html": "https://schoolchoicecompass.com/oklahoma/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "OK",
+  "name": "Oklahoma",
+  "page": "https://schoolchoicecompass.com/oklahoma/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 3,
+    "programs_with_page": 1,
+    "schools_on_list": 116,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Parental Choice Tax Credit",
+      "short_name": "PCTC",
+      "type": "refundable tax credit",
+      "type_label": "Refundable tax credit for families",
+      "kind": "credit",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/oklahoma/parental-choice-tax-credit/",
+      "amount": {
+        "text": "A refundable Oklahoma income tax credit of $5,000 to $7,500 per student, set by the parents' federal adjusted gross income: $7,500 up to $75,000; $7,000 from $75,001 to $150,000; $6,500 from $150,001 to $225,000; $6,000 from $225,001 to $250,000; and $5,000 above $250,000. It is for tuition and fees paid to an eligible private school.",
+        "sources": [
+          "https://oklahoma.gov/tax/individuals/parental-choice-tax-credit/pctc-taxpayers.html"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Oklahoma residents from pre-kindergarten to 12th grade who could enroll in a public school and attend, or plan to attend, an accredited private school in Oklahoma that has registered for the program. The child must be 4 years old by September 1. A parent, grandparent, aunt, uncle, legal guardian or another person with legal authority for the student can claim the credit.",
+        "sources": [
+          "https://oklahoma.gov/tax/individuals/parental-choice-tax-credit/pctc-taxpayers.html"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "Applications for 2027-28 open March 15, 2027 at 9 a.m. and close June 15, 2027 at 11:59 p.m., with no late submissions. Applications sent in the first 60 days get priority: first families with a federal adjusted gross income of $150,000 or less, then families who received the credit the year before.",
+        "sources": [
+          "https://oklahoma.gov/tax/individuals/parental-choice-tax-credit/pctc-taxpayers.html"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://oklahoma.gov/tax/individuals/parental-choice-tax-credit/pctc-taxpayers.html",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Lindsey Nicole Henry Scholarships for Students with Disabilities",
+      "short_name": "LNH",
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": false,
+      "page": null,
+      "amount": null,
+      "eligibility": {
+        "text": "Students in PK3-12 who meet one of: IEP or ISP from a public school or found eligible for special education under IDEA; DHS Individualized Service Plan; child of military parent transferring under PCS orders; out-of-home placement with DHS or Office of Juvenile Affairs; adopted from DHS permanent custody; enrolled in a school exclusively serving students experiencing homelessness. Applications due December 1 of the school year; renewal yearly",
+        "sources": [
+          "https://oklahoma.gov/education/services/school-choice/lnh-scholarship.html"
+        ],
+        "checked": "2026-11-26"
+      },
+      "application_window": null,
+      "official_site": "https://oklahoma.gov/education/services/school-choice/lnh-scholarship.html",
+      "schools_on_list": 116,
+      "checked": "2026-11-26"
+    },
+    {
+      "name": "Oklahoma Equal Opportunity Education Scholarships",
+      "short_name": "EOES",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": false,
+      "page": null,
+      "amount": {
+        "text": "Each scholarship granting organization sets its own scholarship amounts. Donors get an Oklahoma income tax credit of 50% of their gift, or 75% if they commit in writing to give the same amount a second year, up to $1,000 for a single filer, $2,000 for a joint return and $100,000 for a business. Unused credit carries forward for 3 years.",
+        "sources": [
+          "https://oklahoma.gov/tax/individuals/scholarship-granting-organizations.html"
+        ],
+        "checked": "2026-11-26",
+        "school_years_named": []
+      },
+      "eligibility": null,
+      "application_window": null,
+      "official_site": "https://oklahoma.gov/tax/individuals/scholarship-granting-organizations.html",
+      "schools_on_list": null,
+      "checked": "2026-11-26"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 116,
+    "source": {
+      "publisher": "Oklahoma State Department of Education",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://oklahoma.gov/content/dam/ok/en/osde/documents/services/special-education/lnh-scholarship/LNH%20Approved%20Private%20Schools%20by%20Area%2020261028.pdf",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/oklahoma/schools/",
+    "school_profiles_indexed": 0,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/ok/schools.json"
+  },
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

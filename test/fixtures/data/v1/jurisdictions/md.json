@@ -1,0 +1,93 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/md.json",
+    "html": "https://schoolchoicecompass.com/maryland/",
+    "updated": "2026-11-11",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "MD",
+  "name": "Maryland",
+  "page": "https://schoolchoicecompass.com/maryland/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 1,
+    "programs_with_page": 1,
+    "schools_on_list": 178,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Broadening Options and Opportunities for Students Today (BOOST) Scholarship Program",
+      "short_name": "BOOST",
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/maryland/boost-scholarship/",
+      "amount": {
+        "text": "The award depends on household income, the student's grade and any financial aid the school gives. The BOOST Advisory Board sets the amounts. The award can't be more than the tuition the family owes, and the check is sent to the school.",
+        "sources": [
+          "https://marylandpublicschools.org/pages/boost/index.aspx"
+        ],
+        "checked": "2026-11-11",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Students who qualify for free or reduced-price school meals, are entering kindergarten to 12th grade (pre-kindergarten is not included) and are enrolled or accepted at a participating private school. Funding is limited, so students who had a BOOST award the year before, and their brothers and sisters, come first.",
+        "sources": [
+          "https://marylandpublicschools.org/pages/boost/index.aspx"
+        ],
+        "checked": "2026-11-11"
+      },
+      "application_window": {
+        "text": "Parents applied for 2026-27 from March 9 to May 8, 2026. Dates for 2027-28 have not been published.",
+        "sources": [
+          "https://marylandpublicschools.org/pages/boost/index.aspx"
+        ],
+        "checked": "2026-11-11",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://marylandpublicschools.org/pages/boost/index.aspx",
+      "schools_on_list": 178,
+      "checked": "2026-11-11"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 178,
+    "source": {
+      "publisher": "Maryland State Department of Education",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://www.marylandpublicschools.org/Documents/boost/20232024/BOOST-Scholarship-Program-List-of-Participating-Nonpublic-Schools-A.pdf",
+      "archive_copy": true
+    },
+    "page": "https://schoolchoicecompass.com/maryland/schools/",
+    "school_profiles_indexed": 0,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/md/schools.json"
+  },
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": false,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

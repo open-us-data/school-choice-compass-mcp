@@ -1,0 +1,1178 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/fl/schools.json",
+    "html": "https://schoolchoicecompass.com/florida/schools/",
+    "updated": "2026-11-11",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "FL",
+  "name": "Florida",
+  "schools_on_list": 2764,
+  "count": 27,
+  "scope": "Schools of the official list that have an indexed profile page. The list page names every school on the list.",
+  "source": {
+    "publisher": "Florida Department of Education",
+    "school_year": null,
+    "retrieved": "2026-11-11",
+    "original": "https://web09.fldoe.org/PrivateSchoolDirectory/DownloadSchools",
+    "archive_copy": false
+  },
+  "note": "Being on the list means the state accepted the school for a program; it says nothing about quality. Tuition is what the school published on its own website on the date shown; confirm with the school.",
+  "schools": [
+    {
+      "name": "Bhaktivedanta Academy",
+      "city": "Alachua",
+      "zip": "32615",
+      "grades": "PK-10",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/bhaktivedanta-academy-alachua/",
+      "tuition": [
+        {
+          "item": "Tuition",
+          "grade_band": "Pre-K, age 3, part day",
+          "value": "$9,055 per year",
+          "school_year": "2026-27",
+          "source": "https://www.bhaktischool.org/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "Pre-K, age 4, full day",
+          "value": "$10,650 per year",
+          "school_year": "2026-27",
+          "source": "https://www.bhaktischool.org/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "Kindergarten (full day)",
+          "value": "$10,870 per year",
+          "school_year": "2026-27",
+          "source": "https://www.bhaktischool.org/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "1st–6th",
+          "value": "$10,870 per year",
+          "school_year": "2026-27",
+          "source": "https://www.bhaktischool.org/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "7th–10th (Middle Years Programme)",
+          "value": "$11,855 per year",
+          "school_year": "2026-27",
+          "source": "https://www.bhaktischool.org/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Application fee",
+          "grade_band": null,
+          "value": "$100 for new students",
+          "school_year": "2026-27",
+          "source": "https://www.bhaktischool.org/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Registration or enrollment fee",
+          "grade_band": null,
+          "value": "$225 (waived for each additional sibling)",
+          "school_year": "2026-27",
+          "source": "https://www.bhaktischool.org/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Sibling discount",
+          "grade_band": null,
+          "value": "5% for each additional child",
+          "school_year": "2026-27",
+          "source": "https://www.bhaktischool.org/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://www.bhaktischool.org/admissions/financial-aid",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Annunciation Catholic Academy",
+      "city": "Altamonte Springs",
+      "zip": "32714",
+      "grades": "PK-08",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/annunciation-catholic-academy-altamonte-springs/",
+      "tuition": [
+        {
+          "item": "Tuition",
+          "grade_band": "Active parishioner rate",
+          "value": "$9,735 per year",
+          "school_year": "2026-27",
+          "source": "https://www.annunciationacademy.org/tuition-tuition-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "General community rate",
+          "value": "$11,910 per year",
+          "school_year": "2026-27",
+          "source": "https://www.annunciationacademy.org/tuition-tuition-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://www.annunciationacademy.org/tuition-tuition-assistance",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "St. Mary Magdalen Catholic School",
+      "city": "Altamonte Springs",
+      "zip": "32701",
+      "grades": "PK-08",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/st-mary-magdalen-catholic-school-altamonte-springs/",
+      "tuition": [
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://www.smmschool.org/register-now",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Advent Lutheran School",
+      "city": "Boca Raton",
+      "zip": "33431",
+      "grades": "PK-08",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/advent-lutheran-school-boca-raton/",
+      "tuition": [
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://adventschoolboca.org/admissions/scholarships/",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Boca Raton Christian School",
+      "city": "Boca Raton",
+      "zip": "33432",
+      "grades": "PK-12",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/boca-raton-christian-school-boca-raton/",
+      "tuition": [
+        {
+          "item": "Tuition",
+          "grade_band": "Pre-K 3 and Pre-K 4, full day",
+          "value": "$11,660 per year",
+          "school_year": "2026-27",
+          "source": "https://www.bocachristian.org/admissions/tuition-fees-financial-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "Pre-K 3, half day",
+          "value": "$8,900 per year",
+          "school_year": "2026-27",
+          "source": "https://www.bocachristian.org/admissions/tuition-fees-financial-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "Kindergarten",
+          "value": "$14,190 per year",
+          "school_year": "2026-27",
+          "source": "https://www.bocachristian.org/admissions/tuition-fees-financial-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "1st–5th",
+          "value": "$15,290 per year",
+          "school_year": "2026-27",
+          "source": "https://www.bocachristian.org/admissions/tuition-fees-financial-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "6th–8th",
+          "value": "$16,830 per year",
+          "school_year": "2026-27",
+          "source": "https://www.bocachristian.org/admissions/tuition-fees-financial-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "9th–12th",
+          "value": "$19,360 per year",
+          "school_year": "2026-27",
+          "source": "https://www.bocachristian.org/admissions/tuition-fees-financial-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://www.bocachristian.org/admissions/tuition-fees-financial-assistance",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Donna Klein Jewish Academy",
+      "city": "Boca Raton",
+      "zip": "33428",
+      "grades": "KG-12",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/donna-klein-jewish-academy-boca-raton/",
+      "tuition": [
+        {
+          "item": "Tuition",
+          "grade_band": "K–4th",
+          "value": "$30,940 per year",
+          "school_year": "2026-27",
+          "source": "https://www.dkja.net/admissions/tuition--fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "5th–8th",
+          "value": "$32,835 per year",
+          "school_year": "2026-27",
+          "source": "https://www.dkja.net/admissions/tuition--fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "9th–12th",
+          "value": "$35,060 per year",
+          "school_year": "2026-27",
+          "source": "https://www.dkja.net/admissions/tuition--fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Application fee",
+          "grade_band": null,
+          "value": "$200 application and testing fee",
+          "school_year": "2026-27",
+          "source": "https://www.dkja.net/admissions/tuition--fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Registration or enrollment fee",
+          "grade_band": null,
+          "value": "$1,500 for new students",
+          "school_year": "2026-27",
+          "source": "https://www.dkja.net/admissions/tuition--fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Sibling discount",
+          "grade_band": null,
+          "value": "$1,000 per child for families with 4 or more children",
+          "school_year": "2026-27",
+          "source": "https://www.dkja.net/admissions/tuition--fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://dkja.myschoolapp.com/page/admissions/affording-dkja?siteId=1224&pending=true&cached=false",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "French American School of Boca Raton",
+      "city": "Boca Raton",
+      "zip": "33431",
+      "grades": "KG-08",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/french-american-school-of-boca-raton-boca-raton/",
+      "tuition": [
+        {
+          "item": "Tuition",
+          "grade_band": "Elementary school",
+          "value": "$14,000 per year",
+          "school_year": "2026-27",
+          "source": "https://faisbr.org/admissions/",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "Middle school, international track",
+          "value": "$14,500 per year",
+          "school_year": "2026-27",
+          "source": "https://faisbr.org/admissions/",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "Middle school, CNED track",
+          "value": "$14,900 per year",
+          "school_year": "2026-27",
+          "source": "https://faisbr.org/admissions/",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Application fee",
+          "grade_band": null,
+          "value": "$110",
+          "school_year": "2026-27",
+          "source": "https://faisbr.org/admissions/",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Registration or enrollment fee",
+          "grade_band": null,
+          "value": "One-time enrollment fee: $700 (new elementary student), $900 (new middle school student)",
+          "school_year": "2026-27",
+          "source": "https://faisbr.org/admissions/",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Fusion Academy Boca Raton",
+      "city": "Boca Raton",
+      "zip": "33431",
+      "grades": "04-12",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities",
+        "Personalized Education Program (PEP)"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/fusion-academy-boca-raton-boca-raton/",
+      "tuition": [
+        {
+          "item": "Accepts (school statement)",
+          "grade_band": null,
+          "value": "FES-EO, FTC",
+          "school_year": null,
+          "source": "https://www.fusionacademy.com/campuses/boca-raton/?crnt=boca-raton",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Katz Hillel Day School of Boca Raton",
+      "city": "Boca Raton",
+      "zip": "33428",
+      "grades": "PK-08",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/katz-hillel-day-school-of-boca-raton-boca-raton/",
+      "tuition": [
+        {
+          "item": "Application fee",
+          "grade_band": null,
+          "value": "$175 for new students",
+          "school_year": null,
+          "source": "https://www.hilleldayschool.org/admissions/tuition/",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://www.hilleldayschool.org/admissions/tuition-assistance/",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Palm Beach International Academy Ses",
+      "city": "Boca Raton",
+      "zip": "33431",
+      "grades": "05-12",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/palm-beach-international-academy-ses-boca-raton/",
+      "tuition": [
+        {
+          "item": "Tuition",
+          "grade_band": "Half day",
+          "value": "$19,500 per year",
+          "school_year": null,
+          "source": "https://pbiacademy.org/admissions/tuition/",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "Full day",
+          "value": "$29,500 per year",
+          "school_year": null,
+          "source": "https://pbiacademy.org/admissions/tuition/",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Application fee",
+          "grade_band": null,
+          "value": "$50 for full-time applicants",
+          "school_year": null,
+          "source": "https://pbiacademy.org/admissions/tuition/",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Registration or enrollment fee",
+          "grade_band": null,
+          "value": "$400",
+          "school_year": null,
+          "source": "https://pbiacademy.org/admissions/tuition/",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Salt Academy",
+      "city": "Boca Raton",
+      "zip": "33433",
+      "grades": "KG-12",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/salt-academy-boca-raton/",
+      "tuition": [
+        {
+          "item": "Tuition",
+          "grade_band": "K–8th",
+          "value": "$26,992.90 per year",
+          "school_year": "2026-27",
+          "source": "https://www.saltacademy.org/tuition",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "High school",
+          "value": "$32,230.36 per year",
+          "school_year": "2025-26",
+          "source": "https://www.saltacademy.org/tuition",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Registration or enrollment fee",
+          "grade_band": null,
+          "value": "$250",
+          "school_year": null,
+          "source": "https://www.saltacademy.org/tuition",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Spanish River Christian",
+      "city": "Boca Raton",
+      "zip": "33431",
+      "grades": "PK-08",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/spanish-river-christian-boca-raton/",
+      "tuition": [
+        {
+          "item": "Application fee",
+          "grade_band": null,
+          "value": "$75 for preschool, $175 for grades K–7",
+          "school_year": "2027-28",
+          "source": "https://www.spanishriverchristianschool.com/admissionprocess",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://www.spanishriverchristianschool.com/scholarships",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Bradenton Christian School",
+      "city": "Bradenton",
+      "zip": "34209",
+      "grades": "PK-12",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/bradenton-christian-school-bradenton/",
+      "tuition": [
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://www.bcspanthers.org/admissions/tuition-affordability",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Community Christian School",
+      "city": "Bradenton",
+      "zip": "34203",
+      "grades": "PK-12",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/community-christian-school-bradenton/",
+      "tuition": [
+        {
+          "item": "Tuition",
+          "grade_band": "K5–12th",
+          "value": "$9,000 per year",
+          "school_year": "2026-27",
+          "source": "https://communitychristianfl.org/Admissions/Tuition-Fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "Preschool, 6–12 months",
+          "value": "$1,400 per month",
+          "school_year": "2026-27",
+          "source": "https://communitychristianfl.org/Admissions/Tuition-Fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "Preschool, 12–24 months",
+          "value": "$1,100 per month",
+          "school_year": "2026-27",
+          "source": "https://communitychristianfl.org/Admissions/Tuition-Fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "K2–K3, full day",
+          "value": "$850 per month",
+          "school_year": "2026-27",
+          "source": "https://communitychristianfl.org/Admissions/Tuition-Fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Registration or enrollment fee",
+          "grade_band": null,
+          "value": "$150",
+          "school_year": "2026-27",
+          "source": "https://communitychristianfl.org/Admissions/Tuition-Fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://communitychristianfl.org/Admissions/Financial-Aid",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Brandon Classical Christian School",
+      "city": "Brandon",
+      "zip": "33511",
+      "grades": "KG-02",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/brandon-classical-christian-school-brandon/",
+      "tuition": [
+        {
+          "item": "Accepts (school statement)",
+          "grade_band": null,
+          "value": "Step Up For Students scholarships",
+          "school_year": null,
+          "source": "https://www.wpcbrandon.org/bccs",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Immanuel Lutheran School",
+      "city": "Brandon",
+      "zip": "33511",
+      "grades": "PK-08",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/immanuel-lutheran-school-brandon/",
+      "tuition": [
+        {
+          "item": "Accepts (school statement)",
+          "grade_band": null,
+          "value": "Step Up For Students scholarships",
+          "school_year": null,
+          "source": "https://ilsbrandon.com/admissions/",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "The Geneva School Inc.",
+      "city": "Casselberry",
+      "zip": "32707",
+      "grades": "PK-12",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/the-geneva-school-inc-casselberry/",
+      "tuition": [
+        {
+          "item": "Tuition",
+          "grade_band": "K4",
+          "value": "$11,000 per year",
+          "school_year": "2026-27",
+          "source": "https://www.genevaschool.org/tuition",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "Kindergarten",
+          "value": "$18,230 per year",
+          "school_year": "2026-27",
+          "source": "https://www.genevaschool.org/tuition",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "1st–6th",
+          "value": "$23,850 per year",
+          "school_year": "2026-27",
+          "source": "https://www.genevaschool.org/tuition",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "7th–12th",
+          "value": "$24,165 per year",
+          "school_year": "2026-27",
+          "source": "https://www.genevaschool.org/tuition",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Application fee",
+          "grade_band": null,
+          "value": "$125 for new students",
+          "school_year": "2026-27",
+          "source": "https://www.genevaschool.org/tuition",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Registration or enrollment fee",
+          "grade_band": null,
+          "value": "Enrollment fee $410 (K4), $855 (K–6th), $915 (7th–12th)",
+          "school_year": "2026-27",
+          "source": "https://www.genevaschool.org/tuition",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://www.genevaschool.org/tuition",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Accepts (school statement)",
+          "grade_band": null,
+          "value": "Step Up For Students scholarships",
+          "school_year": null,
+          "source": "https://www.genevaschool.org/tuition",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Delphi Academy of Florida",
+      "city": "Clearwater",
+      "zip": "33765",
+      "grades": "PK-12",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/delphi-academy-of-florida-clearwater/",
+      "tuition": [
+        {
+          "item": "Application fee",
+          "grade_band": null,
+          "value": "$125",
+          "school_year": null,
+          "source": "https://delphifl.org/admissions/",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://delphifl.org/wp-content/uploads/2026_2027-Financial-Aid-Information.pdf",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "The North Broward Preparatory Schools",
+      "city": "Coconut Creek",
+      "zip": "33073",
+      "grades": "PK-12",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/the-north-broward-preparatory-schools-coconut-creek/",
+      "tuition": [
+        {
+          "item": "Tuition",
+          "grade_band": "Pre-K",
+          "value": "$32,050 per year (day student)",
+          "school_year": null,
+          "source": "https://www.nordangliaeducation.com/nbps-florida/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "Kindergarten",
+          "value": "$33,600 per year (day student)",
+          "school_year": null,
+          "source": "https://www.nordangliaeducation.com/nbps-florida/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "1st–5th",
+          "value": "$38,100 per year (day student)",
+          "school_year": null,
+          "source": "https://www.nordangliaeducation.com/nbps-florida/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "6th–8th",
+          "value": "$40,950 per year (day student)",
+          "school_year": null,
+          "source": "https://www.nordangliaeducation.com/nbps-florida/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "9th–12th",
+          "value": "$45,520 per year (day student)",
+          "school_year": null,
+          "source": "https://www.nordangliaeducation.com/nbps-florida/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://www.nordangliaeducation.com/nbps-florida/admissions/scholarships-and-aid",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Riviera Schools",
+      "city": "Coral Gables",
+      "zip": "33146",
+      "grades": "PK-05",
+      "programs": [
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/riviera-schools-coral-gables/",
+      "tuition": [
+        {
+          "item": "Tuition",
+          "grade_band": "Preschool (ages 3–4)",
+          "value": "10 installments of $2,502",
+          "school_year": null,
+          "source": "https://www.rivieraschools.com/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "Kindergarten",
+          "value": "10 installments of $2,630",
+          "school_year": null,
+          "source": "https://www.rivieraschools.com/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "1st–5th",
+          "value": "10 installments of $3,226",
+          "school_year": null,
+          "source": "https://www.rivieraschools.com/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Application fee",
+          "grade_band": null,
+          "value": "$55 (preschool and kindergarten); $155 (grades 1–5)",
+          "school_year": null,
+          "source": "https://www.rivieraschools.com/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Registration or enrollment fee",
+          "grade_band": null,
+          "value": "$1,534 enrollment fee for new students",
+          "school_year": null,
+          "source": "https://www.rivieraschools.com/admissions/tuition-fees",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://www.rivieraschools.com/admissions/financial-aid",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Divine Savior Academy - Delray",
+      "city": "Delray Beach",
+      "zip": "33446",
+      "grades": "PK-08",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/divine-savior-academy-delray-delray-beach/",
+      "tuition": [
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://delraybeach.divinesavioracademy.com/admissions/tuition-financial-aid",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Divine Savior Lutheran Academy",
+      "city": "Doral",
+      "zip": "33178",
+      "grades": "PK-12",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/divine-savior-lutheran-academy-doral/",
+      "tuition": [
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://www.divinesavioracademy.com/admissions/tuition-financial-aid",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Gulf Stream School",
+      "city": "Gulf Stream",
+      "zip": "33483",
+      "grades": "PK-08",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/gulf-stream-school-gulf-stream/",
+      "tuition": [
+        {
+          "item": "Tuition",
+          "grade_band": "PK1",
+          "value": "$27,705 per year",
+          "school_year": "2026-27",
+          "source": "https://www.gulfstreamschool.org/admission/tuition-and-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "PK2 and PK3",
+          "value": "$24,265 per year",
+          "school_year": "2026-27",
+          "source": "https://www.gulfstreamschool.org/admission/tuition-and-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "PK4",
+          "value": "$27,400 per year",
+          "school_year": "2026-27",
+          "source": "https://www.gulfstreamschool.org/admission/tuition-and-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "Kindergarten",
+          "value": "$33,000 per year",
+          "school_year": "2026-27",
+          "source": "https://www.gulfstreamschool.org/admission/tuition-and-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "1st–2nd",
+          "value": "$36,000 per year",
+          "school_year": "2026-27",
+          "source": "https://www.gulfstreamschool.org/admission/tuition-and-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "3rd–5th",
+          "value": "$37,200 per year",
+          "school_year": "2026-27",
+          "source": "https://www.gulfstreamschool.org/admission/tuition-and-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "6th–8th",
+          "value": "$39,300 per year",
+          "school_year": "2026-27",
+          "source": "https://www.gulfstreamschool.org/admission/tuition-and-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Application fee",
+          "grade_band": null,
+          "value": "$100",
+          "school_year": "2026-27",
+          "source": "https://www.gulfstreamschool.org/admission/tuition-and-assistance",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://www.gulfstreamschool.org/admission/tuition-and-assistance",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Al-Furqan Academy",
+      "city": "Jacksonville",
+      "zip": "32246",
+      "grades": "PK-04",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/al-furqan-academy-jacksonville/",
+      "tuition": [
+        {
+          "item": "Tuition",
+          "grade_band": "K–12th",
+          "value": "$9,300 per year",
+          "school_year": "2025-26",
+          "source": "https://www.alfurqanacademy.org/tuition--fees.html",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Jupiter Christian School",
+      "city": "Jupiter",
+      "zip": "33458",
+      "grades": "PK-01",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/jupiter-christian-school-jupiter/",
+      "tuition": [
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://www.jupiterchristian.org/admissions/tuition-financial-aid",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Jupiter Christian School",
+      "city": "Jupiter",
+      "zip": "33458",
+      "grades": "02-12",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/jupiter-christian-school-jupiter-33458/",
+      "tuition": [
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://www.jupiterchristian.org/admissions/tuition-financial-aid",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Academy at the Lakes",
+      "city": "Land O Lakes",
+      "zip": "34639",
+      "grades": "PK-12",
+      "programs": [
+        "Florida Tax Credit Scholarship Program",
+        "Family Empowerment Scholarship for Educational Options",
+        "Family Empowerment Scholarship for Students with Unique Abilities"
+      ],
+      "profile": "https://schoolchoicecompass.com/florida/schools/academy-at-the-lakes-land-o-lakes/",
+      "tuition": [
+        {
+          "item": "Tuition",
+          "grade_band": "Early childhood (PK3, junior and senior kindergarten)",
+          "value": "$20,950 per year",
+          "school_year": "2026-27",
+          "source": "https://academyatthelakes.org/admissions/tuition-fees/",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "1st–4th",
+          "value": "$22,600 per year",
+          "school_year": "2026-27",
+          "source": "https://academyatthelakes.org/admissions/tuition-fees/",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "5th–6th",
+          "value": "$26,600 per year",
+          "school_year": "2026-27",
+          "source": "https://academyatthelakes.org/admissions/tuition-fees/",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "7th–8th",
+          "value": "$27,900 per year",
+          "school_year": "2026-27",
+          "source": "https://academyatthelakes.org/admissions/tuition-fees/",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "Tuition",
+          "grade_band": "9th–12th",
+          "value": "$32,650 per year",
+          "school_year": "2026-27",
+          "source": "https://academyatthelakes.org/admissions/tuition-fees/",
+          "checked": "2026-11-26"
+        },
+        {
+          "item": "School's own financial aid",
+          "grade_band": null,
+          "value": "Offered",
+          "school_year": null,
+          "source": "https://academyatthelakes.org/admissions/financial-aid/",
+          "checked": "2026-11-26"
+        }
+      ]
+    }
+  ]
+}

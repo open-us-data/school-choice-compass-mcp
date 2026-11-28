@@ -1,0 +1,363 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/va.json",
+    "html": "https://schoolchoicecompass.com/virginia/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "VA",
+  "name": "Virginia",
+  "page": "https://schoolchoicecompass.com/virginia/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 1,
+    "programs_with_page": 1,
+    "schools_on_list": null,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 40
+  },
+  "programs": [
+    {
+      "name": "Education Improvement Scholarships Tax Credits Program",
+      "short_name": "EISTC",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/virginia/eistc/",
+      "amount": {
+        "text": "Each scholarship foundation sets its own amounts. All scholarships for one student in a year cannot be more than the student's school costs or the state's per-pupil share of public school funding in their school division, whichever is lower; for a student with a disability at a school for students with disabilities the cap can be up to three times that amount, and for pre-kindergarten it is the state share of the Virginia Preschool Initiative grant. Donors get a Virginia tax credit of 65% of what they give.",
+        "sources": [
+          "https://law.lis.virginia.gov/vacodefull/title58.1/chapter3/article13.3/"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Students whose household income is at or below 300% of the federal poverty guidelines, or up to 400% for a student with a disability who has an IEP (individualized education program). At-risk 4-year-olds in a private pre-kindergarten program can also qualify. Foundations may not limit scholarships to students of one school.",
+        "sources": [
+          "https://law.lis.virginia.gov/vacodefull/title58.1/chapter3/article13.3/"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://law.lis.virginia.gov/vacodefull/title58.1/chapter3/article13.3/",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": null,
+  "scholarship_organizations": {
+    "source": {
+      "publisher": "Virginia Department of Education",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://www.doe.virginia.gov/home/showpublisheddocument/78498/639204860908130000",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/virginia/#scholarship-organizations",
+    "organizations": [
+      {
+        "name": "Anabaptist Scholarship Foundation of Virginia",
+        "city": "Harrisonburg",
+        "state": "VA",
+        "phone": "540-820-8633",
+        "website": "https://www.asfva.org"
+      },
+      {
+        "name": "Anna Julia Cooper Scholarship Foundation",
+        "city": "Richmond",
+        "state": "VA",
+        "phone": "804-477-5163",
+        "website": "https://www.ajces.org/scholarship"
+      },
+      {
+        "name": "Association of Christian Schools International (ACSI Children's Tuition Fund)",
+        "city": "Colorado Springs",
+        "state": "CO",
+        "phone": "719-867-0247",
+        "website": "https://www.ChildrensTuitionFund.org"
+      },
+      {
+        "name": "Atlantic Shores Tuition Foundation",
+        "city": "Virginia Beach",
+        "state": "VA",
+        "phone": "757-479-9598",
+        "website": "https://www.shoreschristian.org"
+      },
+      {
+        "name": "Autism Envisioned Foundation",
+        "city": "Vienna",
+        "state": "VA",
+        "phone": "703-828-5614",
+        "website": "https://www.autismenvisioned.com"
+      },
+      {
+        "name": "Boys Home of Virginia",
+        "city": "Covington",
+        "state": "VA",
+        "phone": "540-965-7715",
+        "website": "https://www.boyshomeofva.org"
+      },
+      {
+        "name": "Carlisle School",
+        "city": "Martinsville",
+        "state": "VA",
+        "phone": "276-632-7288",
+        "website": "https://www.carlisleschool.org"
+      },
+      {
+        "name": "Commonwealth Opportunity Scholars",
+        "city": "Alexandria",
+        "state": "VA",
+        "phone": "571-212-0058",
+        "website": null
+      },
+      {
+        "name": "Diocese of Arlington Scholarship Foundation, Inc.",
+        "city": "Arlington",
+        "state": "VA",
+        "phone": "703-841-3896",
+        "website": "https://www.arlingtondiocese.org"
+      },
+      {
+        "name": "Dunlap Garrick Christian Community Foundation",
+        "city": "Norfolk",
+        "state": "VA",
+        "phone": "757-333-7377",
+        "website": null
+      },
+      {
+        "name": "Elijah House Academy",
+        "city": "Richmond",
+        "state": "VA",
+        "phone": "804-755-7051",
+        "website": "https://elijahhouseacademy.org/"
+      },
+      {
+        "name": "Empowerment Center for Children, Youth, and Families",
+        "city": "Norfolk",
+        "state": "VA",
+        "phone": "757-949-3531",
+        "website": "https://Launchcommunity.org"
+      },
+      {
+        "name": "Fishburne-Hudgins Educational Foundation",
+        "city": "Waynesboro",
+        "state": "VA",
+        "phone": "540-946-7700",
+        "website": "https://www.fishburne.org"
+      },
+      {
+        "name": "Fork Union Military Academy Foundation",
+        "city": "Fork Union",
+        "state": "VA",
+        "phone": "434-824-4374",
+        "website": "https://www.forkunion.com/"
+      },
+      {
+        "name": "Foundation for Educational & Developmental Opportunity",
+        "city": "Bristol",
+        "state": "VA",
+        "phone": "276-669-2823",
+        "website": "https://www.morrisonschool.org"
+      },
+      {
+        "name": "Great Aspirations Scholarship Program (GRASP)",
+        "city": "Glen Allen",
+        "state": "VA",
+        "phone": "804-527-7718",
+        "website": "https://www.grasp4va.org"
+      },
+      {
+        "name": "Hague School Foundation",
+        "city": "Norfolk",
+        "state": "VA",
+        "phone": "646-283-2521",
+        "website": "https://Thehagueschoolfoundation.org"
+      },
+      {
+        "name": "Hampton Roads International Montessori School",
+        "city": "Newport News",
+        "state": "VA",
+        "phone": "757-873-8950",
+        "website": "https://www.hrimontessori.org"
+      },
+      {
+        "name": "Hargrave Foundation",
+        "city": "Chatham",
+        "state": "VA",
+        "phone": "434-432-2583",
+        "website": null
+      },
+      {
+        "name": "Imago Dei Scholarship Foundation",
+        "city": "Richmond",
+        "state": "VA",
+        "phone": "804-716-7265",
+        "website": "https://www.imagodeirichmond.org/"
+      },
+      {
+        "name": "Jackson-Feild Homes",
+        "city": "Jarratt",
+        "state": "VA",
+        "phone": "804-354-6929",
+        "website": "https://www.jacksonfeild.org"
+      },
+      {
+        "name": "Liberty Christian Academy, Inc.",
+        "city": "Lynchburg",
+        "state": "VA",
+        "phone": "434-592-4960",
+        "website": "https://www.lcabulldogs.com"
+      },
+      {
+        "name": "Lunenburg-Nottoway Educational Foundation",
+        "city": "Blackstone",
+        "state": "VA",
+        "phone": "434-292-7218",
+        "website": "https://www.kenston.org"
+      },
+      {
+        "name": "McMahon-Parater Foundation for Education",
+        "city": "Richmond",
+        "state": "VA",
+        "phone": "804-359-5661",
+        "website": "https://www.mcmahonparater.org"
+      },
+      {
+        "name": "New Covenant Schools",
+        "city": "Lynchburg",
+        "state": "VA",
+        "phone": "434-847-8313",
+        "website": "https://www.newcovenantschools.org"
+      },
+      {
+        "name": "North Cross School",
+        "city": "Roanoke",
+        "state": "VA",
+        "phone": "540-989-6641",
+        "website": "https://www.northcross.org"
+      },
+      {
+        "name": "Potomac Conference Education Fund",
+        "city": "Staunton",
+        "state": "VA",
+        "phone": "540-886-0771",
+        "website": null
+      },
+      {
+        "name": "RENEWANATION",
+        "city": "Roanoke",
+        "state": "VA",
+        "phone": "540-890-8900",
+        "website": "https://www.renewanation.org"
+      },
+      {
+        "name": "Richmond Jewish Foundation",
+        "city": "Richmond",
+        "state": "VA",
+        "phone": "804-545-8656",
+        "website": "https://www.rjfoundation.org"
+      },
+      {
+        "name": "Rise Academy",
+        "city": "Richmond",
+        "state": "VA",
+        "phone": "804-236-4964",
+        "website": "https://www.riserichmond.org"
+      },
+      {
+        "name": "ScholarStreet SGO",
+        "city": "Arlington",
+        "state": "VA",
+        "phone": "703-967-9989",
+        "website": "https://www.scholarstreet.org"
+      },
+      {
+        "name": "St. Andrew's School",
+        "city": "Richmond",
+        "state": "VA",
+        "phone": "804-648-4952",
+        "website": "https://www.st-andrews-school.org"
+      },
+      {
+        "name": "The Community Foundation of Harrisonburg and Rockingham County",
+        "city": "Harrisonburg",
+        "state": "VA",
+        "phone": "540-432-3863",
+        "website": "https://www.tcfhr.org"
+      },
+      {
+        "name": "The Community Foundation of the Rappahannock River Region",
+        "city": "Fredericksburg",
+        "state": "VA",
+        "phone": "540-373-9292",
+        "website": "https://www.cfrrr.org"
+      },
+      {
+        "name": "The Hunter School Foundation",
+        "city": "Henrico",
+        "state": "VA",
+        "phone": "804-708-0048",
+        "website": "https://www.hunterclassicalchristian.org"
+      },
+      {
+        "name": "The Nansemond-Suffolk Academy Educational Foundation",
+        "city": "Suffolk",
+        "state": "VA",
+        "phone": "757-539-8789",
+        "website": null
+      },
+      {
+        "name": "Tidewater Jewish Foundation, Inc.",
+        "city": "Virginia Beach",
+        "state": "VA",
+        "phone": "757-965-6111",
+        "website": "https://www.JewishVA.org"
+      },
+      {
+        "name": "Torah Education Scholarship Foundation",
+        "city": "Glen Allen",
+        "state": "VA",
+        "phone": "804-433-1512",
+        "website": null
+      },
+      {
+        "name": "UP RVA",
+        "city": "Richmond",
+        "state": "VA",
+        "phone": "804-390-3151",
+        "website": "https://www.uprva.com"
+      },
+      {
+        "name": "Virginia Foundation for LD Students",
+        "city": "Virginia Beach",
+        "state": "VA",
+        "phone": "757-747-1674",
+        "website": "https://www.vflds.org"
+      }
+    ]
+  },
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": "https://schoolchoicecompass.com/federal-tax-credit/virginia/"
+  }
+}

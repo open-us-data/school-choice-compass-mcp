@@ -1,0 +1,95 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/wv.json",
+    "html": "https://schoolchoicecompass.com/west-virginia/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "WV",
+  "name": "West Virginia",
+  "page": "https://schoolchoicecompass.com/west-virginia/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 1,
+    "programs_with_page": 1,
+    "schools_on_list": 219,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Hope Scholarship Program",
+      "short_name": "Hope Scholarship",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/west-virginia/hope-scholarship/",
+      "amount": {
+        "text": "For 2026-27 the full award is $5,435.62. Families who apply later in the school year get 75%, 50% or 25% of the award, depending on the application date.",
+        "sources": [
+          "https://wvtreasury.gov/About/Press-Releases/details/treasurer-pack-reminds-families-to-apply-for-hope-scholarship-before-full-funding-deadline-closes-for-2026-2027-school-year"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "All West Virginia children in kindergarten to 12th grade, including students already in private school or homeschooling.",
+        "sources": [
+          "https://wvtreasury.gov/About/Press-Releases/details/treasurer-pack-reminds-families-to-apply-for-hope-scholarship-before-full-funding-deadline-closes-for-2026-2027-school-year"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "Applications are open all year. Applications sent from March 2 to June 15, 2026 got the full award; from June 16 to September 15, 75%; from September 16 to November 30, 50%; from December 1, 2026 to February 28, 2027, 25%.",
+        "sources": [
+          "https://wvtreasury.gov/About/Press-Releases/details/treasurer-pack-reminds-families-to-apply-for-hope-scholarship-before-full-funding-deadline-closes-for-2026-2027-school-year"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://hopescholarshipwv.gov/",
+      "schools_on_list": 219,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 219,
+    "source": {
+      "publisher": "West Virginia Hope Scholarship",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://hopescholarshipwv.gov/Home/Schools/Participating-Schools?udt_2338_param_orderby=Type&udt_2338_param_direction=descending&udt_2338_param_page=1",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/west-virginia/schools/",
+    "school_profiles_indexed": 0,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/wv/schools.json"
+  },
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

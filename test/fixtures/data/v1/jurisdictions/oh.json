@@ -1,0 +1,242 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/oh.json",
+    "html": "https://schoolchoicecompass.com/ohio/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "OH",
+  "name": "Ohio",
+  "page": "https://schoolchoicecompass.com/ohio/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 6,
+    "programs_with_page": 6,
+    "schools_on_list": null,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "EdChoice Scholarship Program",
+      "short_name": "EdChoice",
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/ohio/edchoice/",
+      "amount": {
+        "text": "For 2026-27, the scholarship pays up to $6,166 for kindergarten to 8th grade and up to $8,408 for 9th to 12th grade.",
+        "sources": [
+          "https://education.ohio.gov/Topics/Other-Resources/Scholarships/EdChoice-Scholarship"
+        ],
+        "checked": "2026-11-11",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Students assigned to a designated low-performing public school building can apply. Other Ohio students may look at the income-based EdChoice Expansion scholarship.",
+        "sources": [
+          "https://education.ohio.gov/Topics/Other-Resources/Scholarships/EdChoice-Scholarship"
+        ],
+        "checked": "2026-11-11"
+      },
+      "application_window": {
+        "text": "Applications for 2026-27 run from February 1, 2026 to June 30, 2027.",
+        "sources": [
+          "https://education.ohio.gov/getattachment/Topics/Other-Resources/Scholarships/EdChoice-Scholarship/EdChoice-Resources/FY27-EdChoice-Fact-Sheet-SP.pdf.aspx?lang=en-US"
+        ],
+        "checked": "2026-11-11",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://education.ohio.gov/Topics/Other-Resources/Scholarships/EdChoice-Scholarship",
+      "schools_on_list": null,
+      "checked": "2026-11-11"
+    },
+    {
+      "name": "EdChoice Expansion Scholarship",
+      "short_name": "EdChoice Expansion",
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/ohio/edchoice-expansion/",
+      "amount": {
+        "text": "The amount follows a sliding scale based on household income compared with the federal poverty level, up to $6,166 for kindergarten to 8th grade and $8,408 for 9th to 12th grade in 2026-27.",
+        "sources": [
+          "https://education.ohio.gov/Topics/Other-Resources/Scholarships/EdChoice-Expansion"
+        ],
+        "checked": "2026-11-11",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Any Ohio student in kindergarten through 12th grade who does not qualify for the Cleveland Scholarship can apply. The amount depends on income and household size.",
+        "sources": [
+          "https://education.ohio.gov/Topics/Other-Resources/Scholarships/EdChoice-Expansion"
+        ],
+        "checked": "2026-11-11"
+      },
+      "application_window": {
+        "text": "Applications for 2026-27 run from February 1, 2026 to June 30, 2027.",
+        "sources": [
+          "https://education.ohio.gov/getattachment/Topics/Other-Resources/Scholarships/EdChoice-Expansion/EdChoice-Expansion-Resources/FY27-Expansion-Fact-Sheet-SO.pdf.aspx?lang=en-US"
+        ],
+        "checked": "2026-11-11",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://education.ohio.gov/Topics/Other-Resources/Scholarships/EdChoice-Expansion",
+      "schools_on_list": null,
+      "checked": "2026-11-11"
+    },
+    {
+      "name": "Cleveland Scholarship Program",
+      "short_name": "CSP",
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/ohio/cleveland-scholarship/",
+      "amount": {
+        "text": "The scholarship pays the lower of the school's net tuition or $5,500 for kindergarten to 8th grade and $7,500 for 9th to 12th grade. These caps rise each year with the state's average base cost per student, and students with disabilities can get more.",
+        "sources": [
+          "https://codes.ohio.gov/ohio-revised-code/section-3317.022"
+        ],
+        "checked": "2026-11-26",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Students who live in the Cleveland Metropolitan School District.",
+        "sources": [
+          "https://codes.ohio.gov/ohio-revised-code/section-3313.978"
+        ],
+        "checked": "2026-11-26"
+      },
+      "application_window": {
+        "text": "Applications open February 1 for the next school year.",
+        "sources": [
+          "https://codes.ohio.gov/ohio-revised-code/section-3313.978"
+        ],
+        "checked": "2026-11-26",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://education.ohio.gov/Topics/Other-Resources/Scholarships",
+      "schools_on_list": null,
+      "checked": "2026-11-26"
+    },
+    {
+      "name": "Jon Peterson Special Needs Scholarship Program",
+      "short_name": "JPSN",
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/ohio/jon-peterson-scholarship/",
+      "amount": {
+        "text": "The scholarship pays the lowest of the provider's fees, $34,000, or $7,190 plus an amount for the child's disability category (from $2,855 to $31,932). These amounts rise each year.",
+        "sources": [
+          "https://codes.ohio.gov/ohio-revised-code/section-3317.022"
+        ],
+        "checked": "2026-11-26",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Children aged 3 to 21 whom their school district has identified as having a disability and who have an IEP (individualized education program). The child must have been enrolled in the district the year before or be eligible to enter it. There is no income test, and scholarships are capped at 5% of Ohio students with disabilities.",
+        "sources": [
+          "https://codes.ohio.gov/ohio-revised-code/section-3310.51"
+        ],
+        "checked": "2026-11-26"
+      },
+      "application_window": null,
+      "official_site": "https://education.ohio.gov/Topics/Other-Resources/Scholarships",
+      "schools_on_list": null,
+      "checked": "2026-11-26"
+    },
+    {
+      "name": "Autism Scholarship Program",
+      "short_name": "ASP",
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/ohio/autism-scholarship/",
+      "amount": {
+        "text": "The scholarship pays the lower of the tuition for the child's special education program or $34,000 a year.",
+        "sources": [
+          "https://codes.ohio.gov/ohio-revised-code/section-3317.022"
+        ],
+        "checked": "2026-11-26",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Children aged 3 to 21 identified as autistic by their school district, with an IEP (individualized education program) that includes autism services, or diagnosed as autistic by a physician or psychologist. The child must be enrolled in or eligible to enter the district where they live, from preschool to 12th grade. There is no income test.",
+        "sources": [
+          "https://codes.ohio.gov/ohio-revised-code/section-3310.41"
+        ],
+        "checked": "2026-11-26"
+      },
+      "application_window": null,
+      "official_site": "https://education.ohio.gov/Topics/Other-Resources/Scholarships",
+      "schools_on_list": null,
+      "checked": "2026-11-26"
+    },
+    {
+      "name": "Scholarship Granting Organization Tax Credit",
+      "short_name": "Ohio SGO credit",
+      "type": "individual tax credit/deduction",
+      "type_label": "Tax credit or deduction for families",
+      "kind": "credit",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/ohio/sgo-tax-credit/",
+      "amount": {
+        "text": "Donors get an Ohio income tax credit equal to the cash they give to a certified scholarship granting organization, up to $750 per person or $1,500 for a married couple filing jointly. The credit cannot be larger than the tax owed, and the donor needs a receipt from the organization.",
+        "sources": [
+          "https://codes.ohio.gov/ohio-revised-code/section-5747.73"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Each scholarship granting organization certified by the Ohio Attorney General sets its own scholarships. These organizations must mainly award K-12 scholarships and give priority to low-income students.",
+        "sources": [
+          "https://codes.ohio.gov/ohio-revised-code/section-5747.73"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://codes.ohio.gov/ohio-revised-code/section-5747.73",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": null,
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

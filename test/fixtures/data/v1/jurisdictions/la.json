@@ -1,0 +1,155 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/la.json",
+    "html": "https://schoolchoicecompass.com/louisiana/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "LA",
+  "name": "Louisiana",
+  "page": "https://schoolchoicecompass.com/louisiana/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 4,
+    "programs_with_page": 3,
+    "schools_on_list": null,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Giving All True Opportunity to Rise (LA GATOR) Scholarship Program",
+      "short_name": "LA GATOR",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/louisiana/gator-scholarship/",
+      "amount": {
+        "text": "Award amounts for 2025-26 are a share of Louisiana's average state and local per-student funding: up to $15,253 for students with a verified disability, $7,626 for students from families at or below 250% of the federal poverty level, and $5,243 for all other eligible students.",
+        "sources": [
+          "https://doe.louisiana.gov/topic-pages/louisiana-school-choice/la-gator"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2025-26"
+        ]
+      },
+      "eligibility": {
+        "text": "Louisiana residents aged 5 to 21 by September 30, 2026 can apply if they used LA GATOR last year, are entering kindergarten, were in a public school on October 1 and February 1 of 2025-26, or come from a family at or below 250% of the federal poverty level. Eligibility is checked every year. If money runs short, current LA GATOR students come first, then students with a disability or lower family income.",
+        "sources": [
+          "https://doe.louisiana.gov/topic-pages/louisiana-school-choice/la-gator"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "The 2026-27 application window ran from March 1 (9 a.m. Central) to March 16, 2026 (11:59 p.m. Central).",
+        "sources": [
+          "https://doe.louisiana.gov/topic-pages/louisiana-school-choice/la-gator"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://doe.louisiana.gov/topic-pages/louisiana-school-choice/la-gator",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "School Choice Program for Certain Students with Exceptionalities",
+      "short_name": null,
+      "type": "voucher",
+      "type_label": "Voucher or state scholarship",
+      "kind": "voucher",
+      "run_by_government": true,
+      "confirmed": false,
+      "page": null,
+      "amount": null,
+      "eligibility": null,
+      "application_window": null,
+      "official_site": null,
+      "schools_on_list": null,
+      "checked": "2026-11-11"
+    },
+    {
+      "name": "Tuition Donation Credit Program",
+      "short_name": "TDRP / STO credit",
+      "type": "tax-credit scholarship",
+      "type_label": "Tax-credit scholarship",
+      "kind": "tcs",
+      "run_by_government": false,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/louisiana/tuition-donation-credit/",
+      "amount": {
+        "text": "Each school tuition organization sets its scholarship. It cannot be more than the school's tuition and required fees, or more than 80% of the state's average per-student funding for elementary and middle school students (90% for high school students), whichever is lower.",
+        "sources": [
+          "https://doe.louisiana.gov/topic-pages/louisiana-school-choice/tuition-donation-credit-program"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Louisiana students from families at or below 250% of the federal poverty line who were in a public school on October 1 and February 1 of the last school year, are entering kindergarten for the first time, or took part in the Louisiana Scholarship Program or Tuition Donation Program last year. Families apply to a school tuition organization.",
+        "sources": [
+          "https://doe.louisiana.gov/topic-pages/louisiana-school-choice/tuition-donation-credit-program"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://doe.louisiana.gov/topic-pages/louisiana-school-choice/tuition-donation-credit-program",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    },
+    {
+      "name": "Elementary and Secondary School Tuition Deduction",
+      "short_name": null,
+      "type": "individual tax credit/deduction",
+      "type_label": "Tax credit or deduction for families",
+      "kind": "credit",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/louisiana/tuition-deduction/",
+      "amount": {
+        "text": "This is a deduction from Louisiana taxable income, not a tax credit. Families can deduct the tuition and fees they actually paid for each child at a qualifying nonpublic school, up to $6,000 per child.",
+        "sources": [
+          "https://revenue.louisiana.gov/individuals/general-resources/school-expense-deduction/"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": []
+      },
+      "eligibility": {
+        "text": "Louisiana residents who claim the student as a dependent can take it; part-year residents only for costs paid while living in Louisiana. Nonresidents cannot claim it. The school must meet the state's requirements for nonpublic schools.",
+        "sources": [
+          "https://revenue.louisiana.gov/individuals/general-resources/school-expense-deduction/"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": null,
+      "official_site": "https://revenue.louisiana.gov/individuals/general-resources/school-expense-deduction/",
+      "schools_on_list": null,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": null,
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

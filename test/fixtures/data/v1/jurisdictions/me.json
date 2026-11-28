@@ -1,0 +1,88 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/me.json",
+    "html": "https://schoolchoicecompass.com/maine/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "ME",
+  "name": "Maine",
+  "page": "https://schoolchoicecompass.com/maine/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 1,
+    "programs_with_page": 1,
+    "schools_on_list": 27,
+    "school_profiles_indexed": 0,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Town Tuitioning Program",
+      "short_name": "Town tuitioning",
+      "type": "town tuitioning",
+      "type_label": "Town tuitioning",
+      "kind": null,
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/maine/town-tuitioning/",
+      "amount": {
+        "text": "The town pays the private school's tuition up to the state limits. For 2025-26, the state average public tuition was $13,077.51 for elementary grades (kindergarten to 8th) and $15,055.22 for high school (9th to 12th). New rates are posted after the state has the previous year's final school finance data.",
+        "sources": [
+          "https://www.maine.gov/doe/funding/reports/tuition"
+        ],
+        "checked": "2026-11-11",
+        "school_years_named": [
+          "2025-26"
+        ]
+      },
+      "eligibility": {
+        "text": "Children who live in a Maine town that does not run its own school for their grade and does not contract with one specific school. The town then pays tuition to a public school or to a private school approved by the Maine Department of Education. Ask your town's superintendent of schools whether your town offers this choice.",
+        "sources": [
+          "https://www.maine.gov/doe/funding/reports/tuition/faqs"
+        ],
+        "checked": "2026-11-11"
+      },
+      "application_window": null,
+      "official_site": "https://www.maine.gov/doe/funding/reports/tuition",
+      "schools_on_list": 27,
+      "checked": "2026-11-11"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 27,
+    "source": {
+      "publisher": "Maine Department of Education",
+      "school_year": "2026-27",
+      "retrieved": "2026-11-27",
+      "original": "https://www.maine.gov/doe/funding/reports/tuition",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/maine/schools/",
+    "school_profiles_indexed": 0,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/me/schools.json"
+  },
+  "scholarship_organizations": null,
+  "tuition": null,
+  "federal_credit": {
+    "participant": false,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}

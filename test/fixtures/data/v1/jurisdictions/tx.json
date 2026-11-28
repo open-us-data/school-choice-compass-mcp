@@ -1,0 +1,104 @@
+{
+  "about": {
+    "dataset": "School Choice Compass open data",
+    "format_version": "1.0.0",
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/tx.json",
+    "html": "https://schoolchoicecompass.com/texas/",
+    "updated": "2026-11-27",
+    "documentation": "https://schoolchoicecompass.com/open-data/",
+    "use": {
+      "attribution": "Cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.",
+      "licence": {
+        "compilation": "not yet chosen",
+        "facts": "Program facts and school lists come from public state and federal government sources; each record links its source."
+      },
+      "terms": "https://schoolchoicecompass.com/terms/",
+      "sources": "https://schoolchoicecompass.com/sources/",
+      "not_advice": "General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting."
+    }
+  },
+  "code": "TX",
+  "name": "Texas",
+  "page": "https://schoolchoicecompass.com/texas/",
+  "page_indexed": true,
+  "checked": "2026-11-11",
+  "counts": {
+    "programs": 1,
+    "programs_with_page": 1,
+    "schools_on_list": 2791,
+    "school_profiles_indexed": 2363,
+    "scholarship_organizations": 0
+  },
+  "programs": [
+    {
+      "name": "Texas Education Freedom Accounts (TEFA)",
+      "short_name": "TEFA",
+      "type": "ESA",
+      "type_label": "Education savings account",
+      "kind": "esa",
+      "run_by_government": true,
+      "confirmed": true,
+      "page": "https://schoolchoicecompass.com/texas/tefa/",
+      "amount": {
+        "text": "For 2026-27, accounts hold $10,474 for students at an accredited private school. Students with a disability and an IEP (individualized education program) on file can get up to $30,000. Homeschooled and other accepted students get $2,000.",
+        "sources": [
+          "https://comptroller.texas.gov/economy/fiscal-notes/government/2026/esa-ftd/"
+        ],
+        "checked": "2026-11-27",
+        "school_years_named": [
+          "2026-27"
+        ]
+      },
+      "eligibility": {
+        "text": "Texas students can apply. When more families apply than funding allows, low- and middle-income students with disabilities come first, then students from low-income households; a lottery decides the remaining awards and the waitlist order.",
+        "sources": [
+          "https://comptroller.texas.gov/about/media-center/news/20260402-texas-comptrollers-office-releases-comprehensive-overview-of-texas-education-freedom-account-applications-1775142014682"
+        ],
+        "checked": "2026-11-27"
+      },
+      "application_window": {
+        "text": "Families applied from February 4 to March 31, 2026, and more than 274,000 students applied. Dates for 2027-28 are not yet announced.",
+        "sources": [
+          "https://comptroller.texas.gov/about/media-center/news/20260402-texas-comptrollers-office-releases-comprehensive-overview-of-texas-education-freedom-account-applications-1775142014682"
+        ],
+        "checked": "2026-11-27",
+        "school_year": "2026-27"
+      },
+      "official_site": "https://educationfreedom.texas.gov/",
+      "schools_on_list": 2791,
+      "checked": "2026-11-27"
+    }
+  ],
+  "school_list": {
+    "shown": true,
+    "reuse": "copied",
+    "schools_on_list": 2791,
+    "source": {
+      "publisher": "Texas Education Freedom Accounts (TEFA) - Participating Schools list (Texas Comptroller of Public Accounts)",
+      "school_year": null,
+      "retrieved": "2026-11-11",
+      "original": "https://educationfreedom.texas.gov/wp-content/uploads/2026/03/TEFA-Participating-Schools.xlsx",
+      "archive_copy": false
+    },
+    "page": "https://schoolchoicecompass.com/texas/schools/",
+    "school_profiles_indexed": 2363,
+    "file": "https://schoolchoicecompass.com/data/v1/jurisdictions/tx/schools.json"
+  },
+  "scholarship_organizations": null,
+  "tuition": {
+    "schools_with_yearly_price": 45,
+    "lowest_usd": 5072,
+    "highest_usd": 31760,
+    "median_usd": 12970,
+    "median_from": 10,
+    "checked": "2026-11-26",
+    "page": "https://schoolchoicecompass.com/private-school-tuition/texas/",
+    "basis": "Yearly K-12 tuition each school publishes on its own website; a school counts with its lowest yearly price."
+  },
+  "federal_credit": {
+    "participant": true,
+    "as_of": "2026-11-13",
+    "irs_list": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+    "page": null
+  }
+}
