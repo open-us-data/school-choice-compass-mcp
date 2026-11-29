@@ -144,10 +144,9 @@ The code in this repository is MIT licensed (see `LICENSE`).
 
 The data is not part of that licence. The data files say:
 
-- Program facts and school lists come from public state and federal government sources; each record links its source. No licence has been chosen yet for the compilation as a whole.
-- Attribution: cite School Choice Compass (https://schoolchoicecompass.com/) and the official source linked in each record.
+- The compilation is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Facts are not subject to copyright; each record links its source. Tuition is what each school publishes on its own website; lists that only allow a link are not copied.
+- Attribution: cite School Choice Compass (https://schoolchoicecompass.com/) under CC BY 4.0, and the official source linked in each record.
 - General information from official sources on the dates shown, not legal, tax or financial advice. Confirm amounts, eligibility and deadlines with the program before acting.
-- Do not use the school data to send bulk messages to schools.
 
 Terms: <https://schoolchoicecompass.com/terms/>. Sources: <https://schoolchoicecompass.com/sources/>.
 
