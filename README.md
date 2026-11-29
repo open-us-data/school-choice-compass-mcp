@@ -1,5 +1,7 @@
 # school-choice-compass-mcp
 
+[![School Choice Compass MCP server](https://glama.ai/mcp/servers/open-us-data/school-choice-compass-mcp/badges/score.svg)](https://glama.ai/mcp/servers/open-us-data/school-choice-compass-mcp)
+
 An MCP server that lets AI assistants answer questions about U.S. private school choice with the open data of [School Choice Compass](https://schoolchoicecompass.com): education savings accounts, vouchers, tax-credit scholarships, family tax credits and town tuitioning in each state, the private schools on the states' official participation lists, and the federal scholarship tax credit that starts in 2027.
 
 It reads the site's static JSON files at `https://schoolchoicecompass.com/data/v1/` and nothing else. You need no key or account. Files are cached in memory for six hours, so a normal session makes a handful of requests.
